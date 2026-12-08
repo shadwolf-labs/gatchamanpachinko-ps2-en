@@ -1,0 +1,3813 @@
+[
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0037.TM2",
+  "note": "name plate (profile screen); area 100x16, rest white padding",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     100,
+     16
+    ],
+    "index": 0
+   },
+   {
+    "text": "Galactor Soldier",
+    "box": [
+     0,
+     1,
+     100,
+     16
+    ],
+    "size": 13,
+    "font": "bold",
+    "color": [
+     224,
+     224,
+     224
+    ]
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0038.TM2",
+  "note": "name plate (profile screen); area 100x16, rest white padding",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     100,
+     16
+    ],
+    "index": 0
+   },
+   {
+    "text": "Jun the Swan",
+    "box": [
+     5,
+     1,
+     97,
+     16
+    ],
+    "size": 13,
+    "font": "bold",
+    "color": [
+     224,
+     224,
+     224
+    ]
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0039.TM2",
+  "note": "name plate (profile screen); area 100x16, rest white padding",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     100,
+     16
+    ],
+    "index": 0
+   },
+   {
+    "text": "(G-3)",
+    "box": [
+     23,
+     1,
+     82,
+     16
+    ],
+    "size": 14,
+    "font": "bold",
+    "color": [
+     224,
+     224,
+     224
+    ]
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0040.TM2",
+  "note": "name plate (profile screen); area 100x16, rest white padding",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     100,
+     16
+    ],
+    "index": 0
+   },
+   {
+    "text": "Joe the Condor",
+    "box": [
+     0,
+     1,
+     100,
+     15
+    ],
+    "size": 13,
+    "font": "bold",
+    "color": [
+     224,
+     224,
+     224
+    ]
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0041.TM2",
+  "note": "name plate (profile screen); area 100x16, rest white padding",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     100,
+     16
+    ],
+    "index": 0
+   },
+   {
+    "text": "(G-2)",
+    "box": [
+     23,
+     1,
+     82,
+     16
+    ],
+    "size": 14,
+    "font": "bold",
+    "color": [
+     224,
+     224,
+     224
+    ]
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0042.TM2",
+  "note": "name plate (profile screen); area 100x16, rest white padding",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     100,
+     16
+    ],
+    "index": 0
+   },
+   {
+    "text": "Berg Katse",
+    "box": [
+     0,
+     1,
+     100,
+     15
+    ],
+    "size": 13,
+    "font": "bold",
+    "color": [
+     224,
+     224,
+     224
+    ]
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0044.TM2",
+  "note": "name plate (profile screen); area 100x16, rest white padding",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     100,
+     16
+    ],
+    "index": 0
+   },
+   {
+    "text": "Science Ninja Team",
+    "box": [
+     11,
+     1,
+     90,
+     16
+    ],
+    "size": 11,
+    "font": "bold",
+    "color": [
+     224,
+     224,
+     224
+    ]
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0045.TM2",
+  "note": "name plate (profile screen); area 100x16, rest white padding",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     100,
+     16
+    ],
+    "index": 0
+   },
+   {
+    "text": "Ken the Eagle",
+    "box": [
+     18,
+     1,
+     82,
+     16
+    ],
+    "size": 12,
+    "font": "bold",
+    "color": [
+     224,
+     224,
+     224
+    ]
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0046.TM2",
+  "note": "name plate (profile screen); area 100x16, rest white padding",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     100,
+     16
+    ],
+    "index": 0
+   },
+   {
+    "text": "(G-1)",
+    "box": [
+     23,
+     1,
+     82,
+     16
+    ],
+    "size": 14,
+    "font": "bold",
+    "color": [
+     224,
+     224,
+     224
+    ]
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0047.TM2",
+  "note": "name plate (profile screen); area 100x16, rest white padding",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     100,
+     16
+    ],
+    "index": 0
+   },
+   {
+    "text": "Jinpei the Swallow",
+    "box": [
+     19,
+     1,
+     82,
+     16
+    ],
+    "size": 10,
+    "font": "bold",
+    "color": [
+     224,
+     224,
+     224
+    ]
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0048.TM2",
+  "note": "name plate (profile screen); area 100x16, rest white padding",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     100,
+     16
+    ],
+    "index": 0
+   },
+   {
+    "text": "(G-4)",
+    "box": [
+     23,
+     1,
+     82,
+     16
+    ],
+    "size": 14,
+    "font": "bold",
+    "color": [
+     224,
+     224,
+     224
+    ]
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0049.TM2",
+  "note": "name plate (profile screen); area 100x16, rest white padding",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     100,
+     16
+    ],
+    "index": 0
+   },
+   {
+    "text": "Leader X",
+    "box": [
+     26,
+     1,
+     74,
+     16
+    ],
+    "size": 12,
+    "font": "bold",
+    "color": [
+     224,
+     224,
+     224
+    ]
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0050.TM2",
+  "note": "name plate (profile screen); area 100x24, rest white padding",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     100,
+     24
+    ],
+    "index": 0
+   },
+   {
+    "text": "Dr. Nambu",
+    "box": [
+     19,
+     5,
+     82,
+     20
+    ],
+    "size": 13,
+    "font": "bold",
+    "color": [
+     224,
+     224,
+     224
+    ]
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0055.TM2",
+  "note": "name plate (profile screen); area 100x16, rest white padding",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     100,
+     16
+    ],
+    "index": 0
+   },
+   {
+    "text": "Ryu the Owl",
+    "box": [
+     4,
+     1,
+     97,
+     16
+    ],
+    "size": 13,
+    "font": "bold",
+    "color": [
+     224,
+     224,
+     224
+    ]
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0056.TM2",
+  "note": "name plate (profile screen); area 100x16, rest white padding",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     100,
+     16
+    ],
+    "index": 0
+   },
+   {
+    "text": "(G-5)",
+    "box": [
+     23,
+     1,
+     82,
+     16
+    ],
+    "size": 14,
+    "font": "bold",
+    "color": [
+     224,
+     224,
+     224
+    ]
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0058.TM2",
+  "note": "Dr. Nambu profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "Head of the Japan branch of the ISO",
+    "box": [
+     0,
+     2,
+     163,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0059.TM2",
+  "note": "Dr. Nambu profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "(Intl. Science Org.). Oxford and",
+    "box": [
+     0,
+     2,
+     144,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0060.TM2",
+  "note": "Dr. Nambu profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "Cambridge grad, Tokyo U. prof. emeritus.",
+    "box": [
+     0,
+     2,
+     179,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0061.TM2",
+  "note": "Dr. Nambu profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "A top aerospace expert versed in physics,",
+    "box": [
+     0,
+     2,
+     178,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0062.TM2",
+  "note": "Dr. Nambu profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "chemistry, astronomy, medicine. Political",
+    "box": [
+     0,
+     2,
+     178,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0063.TM2",
+  "note": "Dr. Nambu profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "& army clout.",
+    "box": [
+     0,
+     2,
+     52,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0064.TM2",
+  "note": "Dr. Nambu profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "Kozaburo Nambu.",
+    "box": [
+     0,
+     2,
+     73,
+     11
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0065.TM2",
+  "note": "Ken profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "Lives at the airfield his father left him,",
+    "box": [
+     0,
+     2,
+     178,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0066.TM2",
+  "note": "Ken profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "as a test pilot and mail courier.",
+    "box": [
+     0,
+     2,
+     133,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0067.TM2",
+  "note": "Ken profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "180 cm, 60 kg. The 18-year-old leader of",
+    "box": [
+     0,
+     2,
+     177,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0068.TM2",
+  "note": "Ken profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "the Science Ninja Team. Has pilot and",
+    "box": [
+     0,
+     2,
+     175,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0069.TM2",
+  "note": "Ken profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "A-class car licences.",
+    "box": [
+     0,
+     2,
+     85,
+     11
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0070.TM2",
+  "note": "Ken profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "Ken Washio.",
+    "box": [
+     0,
+     2,
+     57,
+     11
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0071.TM2",
+  "note": "Joe profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "Lives in a trailer home and races as a",
+    "box": [
+     0,
+     2,
+     172,
+     11
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0072.TM2",
+  "note": "Joe profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "privateer. 185 cm, 60 kg. A crack shot",
+    "box": [
+     0,
+     2,
+     164,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0073.TM2",
+  "note": "Joe profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "and knife thrower; his weapon is the",
+    "box": [
+     0,
+     2,
+     169,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0074.TM2",
+  "note": "Joe profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "feather shuriken. 18 years old, from",
+    "box": [
+     0,
+     2,
+     167,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0075.TM2",
+  "note": "Joe profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "Sicily, Italy. As a boy he saw his parents",
+    "box": [
+     0,
+     2,
+     178,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0076.TM2",
+  "note": "Joe profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "killed by a Galactor hitwoman.",
+    "box": [
+     0,
+     2,
+     125,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0077.TM2",
+  "note": "Joe profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "George Asakura.",
+    "box": [
+     0,
+     2,
+     77,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0078.TM2",
+  "note": "Jun profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "A lively, cheerful 16-year-old girl who",
+    "box": [
+     0,
+     2,
+     170,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0079.TM2",
+  "note": "Jun profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "likes rock & bikes. 160 cm, 45 kg.",
+    "box": [
+     0,
+     2,
+     143,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0080.TM2",
+  "note": "Jun profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "Has a crush on Ken. Raised by",
+    "box": [
+     0,
+     2,
+     133,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0081.TM2",
+  "note": "Jun profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "her grandma; can't recall her parents.",
+    "box": [
+     0,
+     2,
+     157,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0082.TM2",
+  "note": "Jun profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "Deft hands; a bomb-defusing ace.",
+    "box": [
+     0,
+     2,
+     149,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0083.TM2",
+  "note": "Jinpei profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "Taken in by Jun and raised as her brother.",
+    "box": [
+     0,
+     2,
+     177,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0084.TM2",
+  "note": "Jinpei profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "120 cm, 30 kg. A show-off and a bluffer,",
+    "box": [
+     0,
+     2,
+     173,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0085.TM2",
+  "note": "Jinpei profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "but charming; a 10-year-old the team",
+    "box": [
+     0,
+     2,
+     167,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0086.TM2",
+  "note": "Jinpei profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "adores. Loves Jun like a real big sister.",
+    "box": [
+     0,
+     2,
+     165,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0087.TM2",
+  "note": "Jinpei profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "Claims Iga ninja descent.",
+    "box": [
+     0,
+     2,
+     101,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0088.TM2",
+  "note": "Ryu profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "Runs a yacht harbour. 170 cm, 80 kg.",
+    "box": [
+     0,
+     2,
+     154,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0089.TM2",
+  "note": "Ryu profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "A 17-year-old strongman, ex-world heavy-",
+    "box": [
+     0,
+     2,
+     175,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0090.TM2",
+  "note": "Ryu profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "weight lifting champ. From a Tohoku",
+    "box": [
+     0,
+     2,
+     167,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0091.TM2",
+  "note": "Ryu profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "fishing village; the only one with living",
+    "box": [
+     0,
+     2,
+     166,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0092.TM2",
+  "note": "Ryu profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "parents; has a brother. Soft, rash, teary,",
+    "box": [
+     0,
+     2,
+     165,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0093.TM2",
+  "note": "Ryu profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "but solid at heart.",
+    "box": [
+     0,
+     2,
+     84,
+     11
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0094.TM2",
+  "note": "Ryu profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "Ryu Nakanishi.",
+    "box": [
+     0,
+     2,
+     57,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0095.TM2",
+  "note": "Berg Katse profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "Can be young or old, man or woman at will;",
+    "box": [
+     0,
+     2,
+     177,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0096.TM2",
+  "note": "Berg Katse profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "a figure of strange charm. By Leader X's",
+    "box": [
+     0,
+     2,
+     178,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0097.TM2",
+  "note": "Berg Katse profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "gene splicing, boy and girl twins-to-be",
+    "box": [
+     0,
+     2,
+     169,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0098.TM2",
+  "note": "Berg Katse profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "ended up in a single body.",
+    "box": [
+     0,
+     2,
+     122,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0099.TM2",
+  "note": "Berg Katse profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "A master flautist and a genius at fleeing",
+    "box": [
+     0,
+     2,
+     177,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0100.TM2",
+  "note": "Berg Katse profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "fast. Usually commands Galactor as",
+    "box": [
+     0,
+     2,
+     165,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA0101.TM2",
+  "note": "Berg Katse profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "a man.",
+    "box": [
+     0,
+     4,
+     32,
+     11
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA106.TM2",
+  "note": "Galactor Soldier profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "Soldiers of evil Galactor.",
+    "box": [
+     0,
+     2,
+     105,
+     11
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA107.TM2",
+  "note": "Galactor Soldier profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "Life before mission, so discipline is lax.",
+    "box": [
+     0,
+     2,
+     177,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA108.TM2",
+  "note": "Galactor Soldier profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "Judging by the uniform, long hair seems",
+    "box": [
+     0,
+     2,
+     171,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA109.TM2",
+  "note": "Galactor Soldier profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "required.",
+    "box": [
+     0,
+     2,
+     43,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA113.TM2",
+  "note": "Science Ninja Team profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "A secret team formed to crush the evil",
+    "box": [
+     0,
+     2,
+     173,
+     11
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA114.TM2",
+  "note": "Science Ninja Team profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "Galactor's plans.",
+    "box": [
+     0,
+     2,
+     77,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA115.TM2",
+  "note": "Science Ninja Team profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "Led by Dr. Nambu, they roam the",
+    "box": [
+     0,
+     2,
+     154,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA116.TM2",
+  "note": "Science Ninja Team profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "globe.",
+    "box": [
+     0,
+     2,
+     29,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA120.TM2",
+  "note": "Leader X profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "A mysterious being from planet Selecto,",
+    "box": [
+     0,
+     2,
+     171,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA121.TM2",
+  "note": "Leader X profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "2 million light years away in Andromeda,",
+    "box": [
+     0,
+     2,
+     178,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA122.TM2",
+  "note": "Leader X profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "come to conquer Earth. Likely an alien, but",
+    "box": [
+     0,
+     2,
+     180,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA123.TM2",
+  "note": "Leader X profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "its nature is all mystery. Even Galactor",
+    "box": [
+     0,
+     2,
+     170,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA124.TM2",
+  "note": "Leader X profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "chief Berg Katse never saw its true form",
+    "box": [
+     0,
+     2,
+     171,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA125.TM2",
+  "note": "Leader X profile strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "to the end.",
+    "box": [
+     0,
+     2,
+     51,
+     11
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA150.TM2",
+  "note": "trivia strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "Galactor's name may come from \"gala\"",
+    "box": [
+     0,
+     2,
+     172,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA151.TM2",
+  "note": "trivia strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "(galaxy), but no one knows.",
+    "box": [
+     0,
+     2,
+     122,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA152.TM2",
+  "note": "special moves strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "Specials: Tornado Fighter",
+    "box": [
+     0,
+     2,
+     119,
+     12
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA153.TM2",
+  "note": "special moves strip (white 11px pixel text on black, one line; rows 12-15 = padding)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     180,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "text": "Firebird",
+    "box": [
+     44,
+     2,
+     81,
+     11
+    ],
+    "size": 11,
+    "font": "bold",
+    "smooth": true,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA205.TM2",
+  "note": "GT medal (150 GAME): black header on gold; numbers/GAME/BONUS already English",
+  "ops": [
+   {
+    "erase": [
+     28,
+     28,
+     85,
+     46
+    ],
+    "match": [
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "tol": 100,
+    "grow": 1
+   },
+   {
+    "text": "ENDS AT",
+    "box": [
+     30,
+     30,
+     83,
+     44
+    ],
+    "size": 11,
+    "font": "bold",
+    "color": [
+     0,
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA206.TM2",
+  "note": "GT medal (500 GAME): black header on gold; numbers/GAME/BONUS already English",
+  "ops": [
+   {
+    "erase": [
+     29,
+     28,
+     86,
+     46
+    ],
+    "match": [
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "tol": 100,
+    "grow": 1
+   },
+   {
+    "text": "ENDS AT",
+    "box": [
+     31,
+     30,
+     84,
+     44
+    ],
+    "size": 11,
+    "font": "bold",
+    "color": [
+     0,
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA207.TM2",
+  "note": "GT medal (BONUS): black header on gold; numbers/GAME/BONUS already English",
+  "ops": [
+   {
+    "erase": [
+     28,
+     28,
+     85,
+     42
+    ],
+    "match": [
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "tol": 100,
+    "grow": 1
+   },
+   {
+    "text": "ENDS AT",
+    "box": [
+     30,
+     30,
+     83,
+     40
+    ],
+    "size": 11,
+    "font": "bold",
+    "color": [
+     0,
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA208.TM2",
+  "note": "GT medal (総裁X): black header on gold; numbers/GAME/BONUS already English",
+  "ops": [
+   {
+    "erase": [
+     28,
+     28,
+     84,
+     42
+    ],
+    "match": [
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "tol": 100,
+    "grow": 1
+   },
+   {
+    "text": "ENDS AT",
+    "box": [
+     30,
+     30,
+     82,
+     40
+    ],
+    "size": 11,
+    "font": "bold",
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "erase": [
+     24,
+     75,
+     92,
+     101
+    ],
+    "match": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      8,
+      0,
+      0
+     ],
+     [
+      8,
+      8,
+      0
+     ],
+     [
+      8,
+      8,
+      8
+     ],
+     [
+      16,
+      0,
+      16
+     ],
+     [
+      16,
+      8,
+      0
+     ],
+     [
+      16,
+      16,
+      8
+     ],
+     [
+      16,
+      16,
+      16
+     ],
+     [
+      24,
+      0,
+      0
+     ],
+     [
+      24,
+      16,
+      8
+     ],
+     [
+      24,
+      24,
+      24
+     ],
+     [
+      24,
+      32,
+      32
+     ],
+     [
+      32,
+      0,
+      0
+     ],
+     [
+      32,
+      24,
+      8
+     ],
+     [
+      32,
+      24,
+      24
+     ],
+     [
+      32,
+      32,
+      32
+     ],
+     [
+      40,
+      8,
+      8
+     ],
+     [
+      40,
+      32,
+      16
+     ],
+     [
+      40,
+      40,
+      48
+     ],
+     [
+      48,
+      16,
+      24
+     ],
+     [
+      48,
+      40,
+      24
+     ],
+     [
+      56,
+      0,
+      0
+     ],
+     [
+      56,
+      56,
+      56
+     ],
+     [
+      64,
+      0,
+      16
+     ],
+     [
+      64,
+      24,
+      32
+     ],
+     [
+      64,
+      48,
+      32
+     ],
+     [
+      64,
+      64,
+      64
+     ],
+     [
+      72,
+      0,
+      8
+     ],
+     [
+      72,
+      72,
+      80
+     ],
+     [
+      80,
+      0,
+      24
+     ],
+     [
+      80,
+      64,
+      40
+     ],
+     [
+      88,
+      16,
+      24
+     ],
+     [
+      88,
+      80,
+      56
+     ],
+     [
+      88,
+      80,
+      88
+     ],
+     [
+      96,
+      0,
+      64
+     ],
+     [
+      96,
+      96,
+      96
+     ],
+     [
+      104,
+      0,
+      72
+     ],
+     [
+      104,
+      0,
+      88
+     ],
+     [
+      104,
+      40,
+      40
+     ],
+     [
+      104,
+      80,
+      48
+     ],
+     [
+      104,
+      96,
+      72
+     ],
+     [
+      112,
+      0,
+      88
+     ],
+     [
+      112,
+      0,
+      96
+     ],
+     [
+      112,
+      104,
+      88
+     ],
+     [
+      112,
+      112,
+      104
+     ],
+     [
+      120,
+      0,
+      96
+     ],
+     [
+      120,
+      8,
+      96
+     ],
+     [
+      120,
+      8,
+      104
+     ],
+     [
+      120,
+      16,
+      96
+     ],
+     [
+      120,
+      48,
+      56
+     ],
+     [
+      120,
+      120,
+      128
+     ],
+     [
+      128,
+      64,
+      64
+     ],
+     [
+      128,
+      112,
+      96
+     ],
+     [
+      136,
+      16,
+      112
+     ],
+     [
+      136,
+      32,
+      112
+     ],
+     [
+      136,
+      56,
+      96
+     ],
+     [
+      136,
+      128,
+      128
+     ],
+     [
+      144,
+      72,
+      72
+     ],
+     [
+      144,
+      136,
+      112
+     ],
+     [
+      144,
+      144,
+      144
+     ],
+     [
+      152,
+      88,
+      88
+     ],
+     [
+      152,
+      88,
+      112
+     ],
+     [
+      152,
+      104,
+      104
+     ],
+     [
+      152,
+      152,
+      152
+     ],
+     [
+      152,
+      160,
+      136
+     ],
+     [
+      160,
+      120,
+      120
+     ],
+     [
+      160,
+      144,
+      120
+     ],
+     [
+      160,
+      160,
+      120
+     ],
+     [
+      160,
+      160,
+      160
+     ],
+     [
+      168,
+      144,
+      144
+     ],
+     [
+      176,
+      152,
+      160
+     ],
+     [
+      176,
+      168,
+      168
+     ],
+     [
+      184,
+      176,
+      176
+     ],
+     [
+      200,
+      192,
+      192
+     ],
+     [
+      208,
+      208,
+      208
+     ],
+     [
+      224,
+      224,
+      216
+     ]
+    ],
+    "tol": 6,
+    "grow": 1
+   },
+   {
+    "text": "LEADER X",
+    "box": [
+     26,
+     77,
+     90,
+     97
+    ],
+    "size": 16,
+    "font": "bold",
+    "color": [
+     16,
+     0,
+     16
+    ],
+    "outline": [
+     248,
+     248,
+     248
+    ],
+    "ow": 2
+   },
+   {
+    "text": "LEADER X",
+    "box": [
+     26,
+     77,
+     90,
+     97
+    ],
+    "size": 16,
+    "font": "bold",
+    "color": [
+     136,
+     24,
+     120
+    ],
+    "outline": [
+     16,
+     0,
+     16
+    ],
+    "ow": 1
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA212.TM2",
+  "note": "GT medal (150 GAME): black header on silver; numbers/GAME/BONUS already English",
+  "ops": [
+   {
+    "erase": [
+     28,
+     29,
+     85,
+     43
+    ],
+    "match": [
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "tol": 100,
+    "grow": 1
+   },
+   {
+    "text": "ENDS AT",
+    "box": [
+     30,
+     31,
+     83,
+     41
+    ],
+    "size": 11,
+    "font": "bold",
+    "color": [
+     0,
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA213.TM2",
+  "note": "GT medal (500 GAME): black header on silver; numbers/GAME/BONUS already English",
+  "ops": [
+   {
+    "erase": [
+     29,
+     29,
+     86,
+     43
+    ],
+    "match": [
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "tol": 100,
+    "grow": 1
+   },
+   {
+    "text": "ENDS AT",
+    "box": [
+     31,
+     31,
+     84,
+     41
+    ],
+    "size": 11,
+    "font": "bold",
+    "color": [
+     0,
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA214.TM2",
+  "note": "GT medal (BONUS): black header on silver; numbers/GAME/BONUS already English",
+  "ops": [
+   {
+    "erase": [
+     28,
+     29,
+     85,
+     44
+    ],
+    "match": [
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "tol": 100,
+    "grow": 1
+   },
+   {
+    "text": "ENDS AT",
+    "box": [
+     30,
+     31,
+     83,
+     42
+    ],
+    "size": 11,
+    "font": "bold",
+    "color": [
+     0,
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA215.TM2",
+  "note": "GT medal (総裁X): black header on silver; numbers/GAME/BONUS already English",
+  "ops": [
+   {
+    "erase": [
+     28,
+     29,
+     85,
+     44
+    ],
+    "match": [
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "tol": 100,
+    "grow": 1
+   },
+   {
+    "text": "ENDS AT",
+    "box": [
+     30,
+     31,
+     83,
+     42
+    ],
+    "size": 11,
+    "font": "bold",
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "erase": [
+     24,
+     75,
+     92,
+     101
+    ],
+    "match": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      8,
+      0,
+      8
+     ],
+     [
+      8,
+      8,
+      8
+     ],
+     [
+      16,
+      16,
+      16
+     ],
+     [
+      24,
+      0,
+      16
+     ],
+     [
+      24,
+      24,
+      24
+     ],
+     [
+      32,
+      16,
+      32
+     ],
+     [
+      32,
+      32,
+      32
+     ],
+     [
+      40,
+      0,
+      32
+     ],
+     [
+      40,
+      40,
+      40
+     ],
+     [
+      48,
+      0,
+      40
+     ],
+     [
+      48,
+      16,
+      40
+     ],
+     [
+      48,
+      32,
+      40
+     ],
+     [
+      48,
+      48,
+      48
+     ],
+     [
+      56,
+      0,
+      48
+     ],
+     [
+      56,
+      8,
+      48
+     ],
+     [
+      56,
+      8,
+      56
+     ],
+     [
+      56,
+      16,
+      48
+     ],
+     [
+      56,
+      56,
+      56
+     ],
+     [
+      64,
+      0,
+      56
+     ],
+     [
+      64,
+      8,
+      56
+     ],
+     [
+      64,
+      16,
+      56
+     ],
+     [
+      64,
+      24,
+      56
+     ],
+     [
+      64,
+      64,
+      64
+     ],
+     [
+      72,
+      0,
+      56
+     ],
+     [
+      72,
+      0,
+      64
+     ],
+     [
+      72,
+      8,
+      64
+     ],
+     [
+      72,
+      16,
+      64
+     ],
+     [
+      72,
+      48,
+      64
+     ],
+     [
+      80,
+      0,
+      64
+     ],
+     [
+      80,
+      0,
+      72
+     ],
+     [
+      80,
+      16,
+      72
+     ],
+     [
+      88,
+      0,
+      72
+     ],
+     [
+      88,
+      0,
+      80
+     ],
+     [
+      88,
+      8,
+      72
+     ],
+     [
+      88,
+      24,
+      80
+     ],
+     [
+      96,
+      0,
+      80
+     ],
+     [
+      96,
+      8,
+      80
+     ],
+     [
+      96,
+      8,
+      88
+     ],
+     [
+      96,
+      16,
+      80
+     ],
+     [
+      96,
+      48,
+      80
+     ],
+     [
+      104,
+      0,
+      88
+     ],
+     [
+      104,
+      8,
+      88
+     ],
+     [
+      104,
+      40,
+      88
+     ],
+     [
+      112,
+      0,
+      96
+     ],
+     [
+      112,
+      8,
+      96
+     ],
+     [
+      112,
+      24,
+      96
+     ],
+     [
+      112,
+      32,
+      96
+     ],
+     [
+      120,
+      0,
+      104
+     ],
+     [
+      120,
+      16,
+      104
+     ],
+     [
+      120,
+      56,
+      104
+     ],
+     [
+      128,
+      24,
+      112
+     ],
+     [
+      128,
+      32,
+      112
+     ],
+     [
+      136,
+      40,
+      120
+     ],
+     [
+      136,
+      48,
+      120
+     ],
+     [
+      136,
+      80,
+      120
+     ],
+     [
+      144,
+      64,
+      128
+     ],
+     [
+      144,
+      104,
+      136
+     ],
+     [
+      152,
+      72,
+      136
+     ],
+     [
+      152,
+      80,
+      136
+     ],
+     [
+      152,
+      88,
+      144
+     ],
+     [
+      160,
+      96,
+      144
+     ],
+     [
+      168,
+      112,
+      152
+     ],
+     [
+      176,
+      120,
+      160
+     ],
+     [
+      176,
+      136,
+      168
+     ],
+     [
+      184,
+      144,
+      168
+     ],
+     [
+      224,
+      224,
+      224
+     ]
+    ],
+    "tol": 6,
+    "grow": 1
+   },
+   {
+    "text": "LEADER X",
+    "box": [
+     26,
+     77,
+     90,
+     97
+    ],
+    "size": 16,
+    "font": "bold",
+    "color": [
+     16,
+     0,
+     16
+    ],
+    "outline": [
+     248,
+     248,
+     248
+    ],
+    "ow": 2
+   },
+   {
+    "text": "LEADER X",
+    "box": [
+     26,
+     77,
+     90,
+     97
+    ],
+    "size": 16,
+    "font": "bold",
+    "color": [
+     136,
+     24,
+     120
+    ],
+    "outline": [
+     16,
+     0,
+     16
+    ],
+    "ow": 1
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA216.TM2",
+  "note": "big outlined message line shown when GT starts (grey letters, dark blue outline)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     384,
+     48
+    ],
+    "index": 204
+   },
+   {
+    "text": "GATCHAMAN TIME",
+    "box": [
+     2,
+     4,
+     358,
+     45
+    ],
+    "size": 42,
+    "font": "bold",
+    "color": [
+     224,
+     224,
+     224
+    ],
+    "outline": [
+     48,
+     80,
+     104
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BB",
+  "pic": "BA217.TM2",
+  "note": "big outlined message line shown when GT starts (grey letters, dark blue outline)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     384,
+     48
+    ],
+    "index": 205
+   },
+   {
+    "text": "Please enjoy!",
+    "box": [
+     28,
+     4,
+     347,
+     44
+    ],
+    "size": 38,
+    "font": "bold",
+    "color": [
+     224,
+     224,
+     224
+    ],
+    "outline": [
+     48,
+     80,
+     104
+    ],
+    "ow": 2
+   }
+  ]
+ }
+]

@@ -1,0 +1,12066 @@
+[
+ {
+  "arc": "GAME_MN",
+  "pic": "AUTOPLAY_FONT.TM2",
+  "note": "two whole captions (not a character set): autoplay on / bonus being skipped",
+  "ops": [
+   {
+    "fill": [
+     10,
+     0,
+     246,
+     40
+    ],
+    "index": 0
+   },
+   {
+    "text": "AUTOPLAY",
+    "box": [
+     16,
+     1,
+     240,
+     33
+    ],
+    "size": 30,
+    "color": [
+     153,
+     51,
+     30
+    ],
+    "align": "center",
+    "outline": [
+     49,
+     62,
+     102
+    ],
+    "ow": 5
+   },
+   {
+    "text": "AUTOPLAY",
+    "box": [
+     16,
+     1,
+     240,
+     33
+    ],
+    "size": 30,
+    "color": [
+     153,
+     51,
+     30
+    ],
+    "align": "center",
+    "outline": [
+     115,
+     145,
+     245
+    ],
+    "ow": 3
+   },
+   {
+    "text": "AUTOPLAY",
+    "box": [
+     16,
+     1,
+     240,
+     33
+    ],
+    "size": 30,
+    "color": [
+     230,
+     90,
+     30
+    ],
+    "align": "center",
+    "outline": [
+     110,
+     30,
+     20
+    ],
+    "ow": 1
+   },
+   {
+    "text": "AUTOPLAY",
+    "box": [
+     16,
+     8,
+     240,
+     26
+    ],
+    "size": 30,
+    "color": [
+     254,
+     141,
+     39
+    ],
+    "align": "center"
+   },
+   {
+    "text": "AUTOPLAY",
+    "box": [
+     16,
+     13,
+     240,
+     21
+    ],
+    "size": 30,
+    "color": [
+     254,
+     178,
+     38
+    ],
+    "align": "center"
+   },
+   {
+    "fill": [
+     10,
+     40,
+     246,
+     80
+    ],
+    "index": 0
+   },
+   {
+    "text": "BONUS SKIP",
+    "box": [
+     16,
+     41,
+     240,
+     73
+    ],
+    "size": 30,
+    "color": [
+     153,
+     51,
+     30
+    ],
+    "align": "center",
+    "outline": [
+     49,
+     62,
+     102
+    ],
+    "ow": 5
+   },
+   {
+    "text": "BONUS SKIP",
+    "box": [
+     16,
+     41,
+     240,
+     73
+    ],
+    "size": 30,
+    "color": [
+     153,
+     51,
+     30
+    ],
+    "align": "center",
+    "outline": [
+     115,
+     145,
+     245
+    ],
+    "ow": 3
+   },
+   {
+    "text": "BONUS SKIP",
+    "box": [
+     16,
+     41,
+     240,
+     73
+    ],
+    "size": 30,
+    "color": [
+     230,
+     90,
+     30
+    ],
+    "align": "center",
+    "outline": [
+     110,
+     30,
+     20
+    ],
+    "ow": 1
+   },
+   {
+    "text": "BONUS SKIP",
+    "box": [
+     16,
+     48,
+     240,
+     66
+    ],
+    "size": 30,
+    "color": [
+     254,
+     141,
+     39
+    ],
+    "align": "center"
+   },
+   {
+    "text": "BONUS SKIP",
+    "box": [
+     16,
+     53,
+     240,
+     61
+    ],
+    "size": 30,
+    "color": [
+     254,
+     178,
+     38
+    ],
+    "align": "center"
+   }
+  ]
+ },
+ {
+  "arc": "GAME_MN",
+  "pic": "OP02.TM2",
+  "note": "data panel labels (24-px rows, cream plates, left)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     91,
+     24
+    ],
+    "index": 0
+   },
+   {
+    "text": "Bonus Log",
+    "box": [
+     2,
+     1,
+     90,
+     21
+    ],
+    "size": 12,
+    "color": [
+     254,
+     252,
+     219
+    ],
+    "align": "left",
+    "outline": [
+     182,
+     162,
+     104
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Bonus Log",
+    "box": [
+     3,
+     1,
+     90,
+     21
+    ],
+    "size": 12,
+    "color": [
+     254,
+     252,
+     219
+    ],
+    "align": "left",
+    "outline": [
+     254,
+     252,
+     219
+    ],
+    "ow": 2
+   },
+   {
+    "text": "Bonus Log",
+    "box": [
+     5,
+     1,
+     90,
+     21
+    ],
+    "size": 12,
+    "color": [
+     49,
+     33,
+     2
+    ],
+    "align": "left"
+   },
+   {
+    "fill": [
+     0,
+     24,
+     74,
+     48
+    ],
+    "index": 0
+   },
+   {
+    "text": "Hit Flag",
+    "box": [
+     2,
+     25,
+     73,
+     45
+    ],
+    "size": 12,
+    "color": [
+     254,
+     252,
+     219
+    ],
+    "align": "left",
+    "outline": [
+     182,
+     162,
+     104
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Hit Flag",
+    "box": [
+     3,
+     25,
+     73,
+     45
+    ],
+    "size": 12,
+    "color": [
+     254,
+     252,
+     219
+    ],
+    "align": "left",
+    "outline": [
+     254,
+     252,
+     219
+    ],
+    "ow": 2
+   },
+   {
+    "text": "Hit Flag",
+    "box": [
+     5,
+     25,
+     73,
+     45
+    ],
+    "size": 12,
+    "color": [
+     49,
+     33,
+     2
+    ],
+    "align": "left"
+   },
+   {
+    "fill": [
+     0,
+     48,
+     72,
+     72
+    ],
+    "index": 0
+   },
+   {
+    "text": "Invested",
+    "box": [
+     1,
+     48,
+     72,
+     66
+    ],
+    "size": 13,
+    "color": [
+     254,
+     252,
+     219
+    ],
+    "align": "left",
+    "outline": [
+     182,
+     162,
+     104
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Invested",
+    "box": [
+     2,
+     48,
+     72,
+     66
+    ],
+    "size": 13,
+    "color": [
+     254,
+     252,
+     219
+    ],
+    "align": "left",
+    "outline": [
+     254,
+     252,
+     219
+    ],
+    "ow": 2
+   },
+   {
+    "text": "Invested",
+    "box": [
+     4,
+     48,
+     72,
+     66
+    ],
+    "size": 13,
+    "color": [
+     49,
+     33,
+     2
+    ],
+    "align": "left"
+   },
+   {
+    "fill": [
+     0,
+     72,
+     76,
+     96
+    ],
+    "index": 0
+   },
+   {
+    "text": "Medals Won",
+    "box": [
+     1,
+     72,
+     76,
+     90
+    ],
+    "size": 13,
+    "color": [
+     254,
+     252,
+     219
+    ],
+    "align": "left",
+    "outline": [
+     182,
+     162,
+     104
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Medals Won",
+    "box": [
+     2,
+     72,
+     75,
+     90
+    ],
+    "size": 13,
+    "color": [
+     254,
+     252,
+     219
+    ],
+    "align": "left",
+    "outline": [
+     254,
+     252,
+     219
+    ],
+    "ow": 2
+   },
+   {
+    "text": "Medals Won",
+    "box": [
+     3,
+     72,
+     73,
+     90
+    ],
+    "size": 13,
+    "color": [
+     49,
+     33,
+     2
+    ],
+    "align": "left"
+   },
+   {
+    "fill": [
+     0,
+     96,
+     59,
+     120
+    ],
+    "index": 0
+   },
+   {
+    "text": "Games",
+    "box": [
+     2,
+     97,
+     58,
+     115
+    ],
+    "size": 13,
+    "color": [
+     254,
+     252,
+     219
+    ],
+    "align": "left",
+    "outline": [
+     182,
+     162,
+     104
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Games",
+    "box": [
+     3,
+     97,
+     58,
+     115
+    ],
+    "size": 13,
+    "color": [
+     254,
+     252,
+     219
+    ],
+    "align": "left",
+    "outline": [
+     254,
+     252,
+     219
+    ],
+    "ow": 2
+   },
+   {
+    "text": "Games",
+    "box": [
+     5,
+     97,
+     58,
+     115
+    ],
+    "size": 13,
+    "color": [
+     49,
+     33,
+     2
+    ],
+    "align": "left"
+   },
+   {
+    "fill": [
+     0,
+     120,
+     74,
+     144
+    ],
+    "index": 0
+   },
+   {
+    "text": "Since Bonus",
+    "box": [
+     2,
+     121,
+     73,
+     137
+    ],
+    "size": 13,
+    "color": [
+     254,
+     252,
+     219
+    ],
+    "align": "left",
+    "outline": [
+     182,
+     162,
+     104
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Since Bonus",
+    "box": [
+     3,
+     121,
+     73,
+     137
+    ],
+    "size": 13,
+    "color": [
+     254,
+     252,
+     219
+    ],
+    "align": "left",
+    "outline": [
+     254,
+     252,
+     219
+    ],
+    "ow": 2
+   },
+   {
+    "text": "Since Bonus",
+    "box": [
+     4,
+     121,
+     71,
+     137
+    ],
+    "size": 13,
+    "color": [
+     49,
+     33,
+     2
+    ],
+    "align": "left"
+   },
+   {
+    "fill": [
+     0,
+     144,
+     44,
+     168
+    ],
+    "index": 0
+   },
+   {
+    "text": "Mode",
+    "box": [
+     1,
+     145,
+     43,
+     161
+    ],
+    "size": 13,
+    "color": [
+     254,
+     252,
+     219
+    ],
+    "align": "left",
+    "outline": [
+     182,
+     162,
+     104
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Mode",
+    "box": [
+     2,
+     145,
+     42,
+     161
+    ],
+    "size": 13,
+    "color": [
+     254,
+     252,
+     219
+    ],
+    "align": "left",
+    "outline": [
+     254,
+     252,
+     219
+    ],
+    "ow": 2
+   },
+   {
+    "text": "Mode",
+    "box": [
+     4,
+     145,
+     41,
+     161
+    ],
+    "size": 13,
+    "color": [
+     49,
+     33,
+     2
+    ],
+    "align": "left"
+   },
+   {
+    "fill": [
+     0,
+     168,
+     39,
+     192
+    ],
+    "index": 0
+   },
+   {
+    "text": "Ctrl",
+    "box": [
+     1,
+     169,
+     38,
+     185
+    ],
+    "size": 13,
+    "color": [
+     254,
+     252,
+     219
+    ],
+    "align": "left",
+    "outline": [
+     182,
+     162,
+     104
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Ctrl",
+    "box": [
+     2,
+     169,
+     38,
+     185
+    ],
+    "size": 13,
+    "color": [
+     254,
+     252,
+     219
+    ],
+    "align": "left",
+    "outline": [
+     254,
+     252,
+     219
+    ],
+    "ow": 2
+   },
+   {
+    "text": "Ctrl",
+    "box": [
+     4,
+     169,
+     38,
+     185
+    ],
+    "size": 13,
+    "color": [
+     49,
+     33,
+     2
+    ],
+    "align": "left"
+   },
+   {
+    "fill": [
+     0,
+     240,
+     71,
+     264
+    ],
+    "index": 0
+   },
+   {
+    "text": "Win Log",
+    "box": [
+     1,
+     240,
+     71,
+     262
+    ],
+    "size": 13,
+    "color": [
+     254,
+     252,
+     219
+    ],
+    "align": "left",
+    "outline": [
+     182,
+     162,
+     104
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Win Log",
+    "box": [
+     2,
+     240,
+     71,
+     262
+    ],
+    "size": 13,
+    "color": [
+     254,
+     252,
+     219
+    ],
+    "align": "left",
+    "outline": [
+     254,
+     252,
+     219
+    ],
+    "ow": 2
+   },
+   {
+    "text": "Win Log",
+    "box": [
+     4,
+     240,
+     71,
+     262
+    ],
+    "size": 13,
+    "color": [
+     49,
+     33,
+     2
+    ],
+    "align": "left"
+   },
+   {
+    "fill": [
+     0,
+     264,
+     111,
+     288
+    ],
+    "index": 0
+   },
+   {
+    "text": "RT Games Left",
+    "box": [
+     2,
+     265,
+     110,
+     281
+    ],
+    "size": 13,
+    "color": [
+     254,
+     252,
+     219
+    ],
+    "align": "left",
+    "outline": [
+     182,
+     162,
+     104
+    ],
+    "ow": 3
+   },
+   {
+    "text": "RT Games Left",
+    "box": [
+     3,
+     265,
+     109,
+     281
+    ],
+    "size": 13,
+    "color": [
+     254,
+     252,
+     219
+    ],
+    "align": "left",
+    "outline": [
+     254,
+     252,
+     219
+    ],
+    "ow": 2
+   },
+   {
+    "text": "RT Games Left",
+    "box": [
+     5,
+     265,
+     107,
+     281
+    ],
+    "size": 13,
+    "color": [
+     49,
+     33,
+     2
+    ],
+    "align": "left"
+   },
+   {
+    "fill": [
+     0,
+     288,
+     74,
+     312
+    ],
+    "index": 0
+   },
+   {
+    "text": "Force Flag",
+    "box": [
+     1,
+     288,
+     74,
+     310
+    ],
+    "size": 13,
+    "color": [
+     254,
+     252,
+     219
+    ],
+    "align": "left",
+    "outline": [
+     182,
+     162,
+     104
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Force Flag",
+    "box": [
+     2,
+     288,
+     73,
+     310
+    ],
+    "size": 13,
+    "color": [
+     254,
+     252,
+     219
+    ],
+    "align": "left",
+    "outline": [
+     254,
+     252,
+     219
+    ],
+    "ow": 2
+   },
+   {
+    "text": "Force Flag",
+    "box": [
+     4,
+     288,
+     72,
+     310
+    ],
+    "size": 13,
+    "color": [
+     49,
+     33,
+     2
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "GAME_MN",
+  "pic": "OP0401.TM2",
+  "note": "bonus rules lines (24-px rows)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     336,
+     24
+    ],
+    "index": 0
+   },
+   {
+    "text": "After BIG BONUS: 500-game Replay Time",
+    "box": [
+     6,
+     3,
+     332,
+     21
+    ],
+    "size": 15,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "align": "left"
+   },
+   {
+    "fill": [
+     0,
+     24,
+     336,
+     48
+    ],
+    "index": 0
+   },
+   {
+    "text": "After BIG BONUS: 150-game Replay Time",
+    "box": [
+     6,
+     27,
+     332,
+     45
+    ],
+    "size": 15,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "align": "left"
+   },
+   {
+    "fill": [
+     0,
+     48,
+     336,
+     72
+    ],
+    "index": 0
+   },
+   {
+    "text": "Ends at 346+ medals paid out",
+    "box": [
+     9,
+     51,
+     189,
+     69
+    ],
+    "size": 15,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "align": "left"
+   },
+   {
+    "fill": [
+     0,
+     72,
+     336,
+     96
+    ],
+    "index": 0
+   },
+   {
+    "text": "Ends after 8 wins or 12 games",
+    "box": [
+     9,
+     75,
+     227,
+     93
+    ],
+    "size": 15,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "align": "left"
+   },
+   {
+    "fill": [
+     0,
+     96,
+     336,
+     120
+    ],
+    "index": 0
+   },
+   {
+    "text": "Replay Time end symbols",
+    "box": [
+     25,
+     98,
+     192,
+     116
+    ],
+    "size": 15,
+    "color": [
+     253,
+     253,
+     1
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "GAME_MN",
+  "pic": "PP0501.TM2",
+  "note": "strategy-mode menu (32-px rows, left)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     162,
+     32
+    ],
+    "index": 0
+   },
+   {
+    "text": "Screen Display",
+    "box": [
+     1,
+     0,
+     162,
+     32
+    ],
+    "size": 19,
+    "color": [
+     214,
+     79,
+     0
+    ],
+    "align": "left",
+    "outline": [
+     96,
+     1,
+     0
+    ],
+    "ow": 4
+   },
+   {
+    "text": "Screen Display",
+    "box": [
+     2,
+     0,
+     161,
+     32
+    ],
+    "size": 19,
+    "color": [
+     254,
+     254,
+     254
+    ],
+    "align": "left",
+    "outline": [
+     214,
+     79,
+     0
+    ],
+    "ow": 3
+   },
+   {
+    "fill": [
+     0,
+     32,
+     162,
+     64
+    ],
+    "index": 0
+   },
+   {
+    "text": "Strategy Display",
+    "box": [
+     1,
+     32,
+     162,
+     64
+    ],
+    "size": 19,
+    "color": [
+     214,
+     79,
+     0
+    ],
+    "align": "left",
+    "outline": [
+     96,
+     1,
+     0
+    ],
+    "ow": 4
+   },
+   {
+    "text": "Strategy Display",
+    "box": [
+     2,
+     32,
+     161,
+     64
+    ],
+    "size": 19,
+    "color": [
+     254,
+     254,
+     254
+    ],
+    "align": "left",
+    "outline": [
+     214,
+     79,
+     0
+    ],
+    "ow": 3
+   },
+   {
+    "fill": [
+     0,
+     64,
+     129,
+     96
+    ],
+    "index": 0
+   },
+   {
+    "text": "Data Analysis",
+    "box": [
+     3,
+     65,
+     128,
+     95
+    ],
+    "size": 19,
+    "color": [
+     214,
+     79,
+     0
+    ],
+    "align": "left",
+    "outline": [
+     96,
+     1,
+     0
+    ],
+    "ow": 4
+   },
+   {
+    "text": "Data Analysis",
+    "box": [
+     4,
+     65,
+     127,
+     95
+    ],
+    "size": 19,
+    "color": [
+     254,
+     254,
+     254
+    ],
+    "align": "left",
+    "outline": [
+     214,
+     79,
+     0
+    ],
+    "ow": 3
+   },
+   {
+    "fill": [
+     0,
+     96,
+     87,
+     128
+    ],
+    "index": 0
+   },
+   {
+    "text": "Setting",
+    "box": [
+     3,
+     97,
+     86,
+     127
+    ],
+    "size": 19,
+    "color": [
+     214,
+     79,
+     0
+    ],
+    "align": "left",
+    "outline": [
+     96,
+     1,
+     0
+    ],
+    "ow": 4
+   },
+   {
+    "text": "Setting",
+    "box": [
+     4,
+     97,
+     85,
+     127
+    ],
+    "size": 19,
+    "color": [
+     254,
+     254,
+     254
+    ],
+    "align": "left",
+    "outline": [
+     214,
+     79,
+     0
+    ],
+    "ow": 3
+   },
+   {
+    "fill": [
+     0,
+     128,
+     192,
+     160
+    ],
+    "index": 0
+   },
+   {
+    "text": "Autoplay Settings",
+    "box": [
+     2,
+     129,
+     191,
+     159
+    ],
+    "size": 19,
+    "color": [
+     214,
+     79,
+     0
+    ],
+    "align": "left",
+    "outline": [
+     96,
+     1,
+     0
+    ],
+    "ow": 4
+   },
+   {
+    "text": "Autoplay Settings",
+    "box": [
+     3,
+     129,
+     190,
+     159
+    ],
+    "size": 19,
+    "color": [
+     254,
+     254,
+     254
+    ],
+    "align": "left",
+    "outline": [
+     214,
+     79,
+     0
+    ],
+    "ow": 3
+   },
+   {
+    "fill": [
+     0,
+     160,
+     112,
+     192
+    ],
+    "index": 0
+   },
+   {
+    "text": "Options",
+    "box": [
+     1,
+     160,
+     112,
+     192
+    ],
+    "size": 19,
+    "color": [
+     214,
+     79,
+     0
+    ],
+    "align": "left",
+    "outline": [
+     96,
+     1,
+     0
+    ],
+    "ow": 4
+   },
+   {
+    "text": "Options",
+    "box": [
+     2,
+     160,
+     112,
+     192
+    ],
+    "size": 19,
+    "color": [
+     254,
+     254,
+     254
+    ],
+    "align": "left",
+    "outline": [
+     214,
+     79,
+     0
+    ],
+    "ow": 3
+   },
+   {
+    "fill": [
+     0,
+     192,
+     157,
+     224
+    ],
+    "index": 0
+   },
+   {
+    "text": "Save / Load",
+    "box": [
+     4,
+     193,
+     156,
+     219
+    ],
+    "size": 19,
+    "color": [
+     214,
+     79,
+     0
+    ],
+    "align": "left",
+    "outline": [
+     96,
+     1,
+     0
+    ],
+    "ow": 4
+   },
+   {
+    "text": "Save / Load",
+    "box": [
+     5,
+     193,
+     156,
+     219
+    ],
+    "size": 19,
+    "color": [
+     254,
+     254,
+     254
+    ],
+    "align": "left",
+    "outline": [
+     214,
+     79,
+     0
+    ],
+    "ow": 3
+   },
+   {
+    "fill": [
+     0,
+     224,
+     171,
+     256
+    ],
+    "index": 0
+   },
+   {
+    "text": "Quit Strategy Mode",
+    "box": [
+     2,
+     225,
+     170,
+     255
+    ],
+    "size": 19,
+    "color": [
+     214,
+     79,
+     0
+    ],
+    "align": "left",
+    "outline": [
+     96,
+     1,
+     0
+    ],
+    "ow": 4
+   },
+   {
+    "text": "Quit Strategy Mode",
+    "box": [
+     3,
+     225,
+     169,
+     255
+    ],
+    "size": 19,
+    "color": [
+     254,
+     254,
+     254
+    ],
+    "align": "left",
+    "outline": [
+     214,
+     79,
+     0
+    ],
+    "ow": 3
+   }
+  ]
+ },
+ {
+  "arc": "GAME_MN",
+  "pic": "PP0504.TM2",
+  "note": "options menu (32-px rows, left)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     148,
+     32
+    ],
+    "index": 0
+   },
+   {
+    "text": "Sound",
+    "box": [
+     4,
+     1,
+     147,
+     27
+    ],
+    "size": 19,
+    "color": [
+     214,
+     79,
+     0
+    ],
+    "align": "left",
+    "outline": [
+     96,
+     1,
+     0
+    ],
+    "ow": 4
+   },
+   {
+    "text": "Sound",
+    "box": [
+     5,
+     1,
+     147,
+     27
+    ],
+    "size": 19,
+    "color": [
+     254,
+     254,
+     254
+    ],
+    "align": "left",
+    "outline": [
+     214,
+     79,
+     0
+    ],
+    "ow": 3
+   },
+   {
+    "fill": [
+     0,
+     32,
+     162,
+     64
+    ],
+    "index": 0
+   },
+   {
+    "text": "Cabinet Display",
+    "box": [
+     1,
+     32,
+     162,
+     64
+    ],
+    "size": 19,
+    "color": [
+     214,
+     79,
+     0
+    ],
+    "align": "left",
+    "outline": [
+     96,
+     1,
+     0
+    ],
+    "ow": 4
+   },
+   {
+    "text": "Cabinet Display",
+    "box": [
+     2,
+     32,
+     161,
+     64
+    ],
+    "size": 19,
+    "color": [
+     254,
+     254,
+     254
+    ],
+    "align": "left",
+    "outline": [
+     214,
+     79,
+     0
+    ],
+    "ow": 3
+   },
+   {
+    "fill": [
+     0,
+     64,
+     156,
+     96
+    ],
+    "index": 0
+   },
+   {
+    "text": "Vibration",
+    "box": [
+     1,
+     64,
+     156,
+     92
+    ],
+    "size": 19,
+    "color": [
+     214,
+     79,
+     0
+    ],
+    "align": "left",
+    "outline": [
+     96,
+     1,
+     0
+    ],
+    "ow": 4
+   },
+   {
+    "text": "Vibration",
+    "box": [
+     2,
+     64,
+     156,
+     92
+    ],
+    "size": 19,
+    "color": [
+     254,
+     254,
+     254
+    ],
+    "align": "left",
+    "outline": [
+     214,
+     79,
+     0
+    ],
+    "ow": 3
+   },
+   {
+    "fill": [
+     0,
+     96,
+     131,
+     128
+    ],
+    "index": 0
+   },
+   {
+    "text": "Buttons",
+    "box": [
+     1,
+     96,
+     131,
+     124
+    ],
+    "size": 19,
+    "color": [
+     214,
+     79,
+     0
+    ],
+    "align": "left",
+    "outline": [
+     96,
+     1,
+     0
+    ],
+    "ow": 4
+   },
+   {
+    "text": "Buttons",
+    "box": [
+     2,
+     96,
+     131,
+     124
+    ],
+    "size": 19,
+    "color": [
+     254,
+     254,
+     254
+    ],
+    "align": "left",
+    "outline": [
+     214,
+     79,
+     0
+    ],
+    "ow": 3
+   }
+  ]
+ },
+ {
+  "arc": "GAME_MN",
+  "pic": "PP0700.TM2",
+  "note": "screen display settings items",
+  "ops": [
+   {
+    "fill": [
+     8,
+     0,
+     192,
+     32
+    ],
+    "index": 0
+   },
+   {
+    "text": "Medals Won",
+    "box": [
+     11,
+     1,
+     188,
+     25
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Medals Won",
+    "box": [
+     11,
+     1,
+     188,
+     25
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     8,
+     32,
+     192,
+     64
+    ],
+    "index": 0
+   },
+   {
+    "text": "Total Games",
+    "box": [
+     27,
+     34,
+     173,
+     58
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Total Games",
+    "box": [
+     27,
+     34,
+     173,
+     58
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     8,
+     64,
+     192,
+     96
+    ],
+    "index": 0
+   },
+   {
+    "text": "Games Since Bonus",
+    "box": [
+     8,
+     65,
+     191,
+     89
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Games Since Bonus",
+    "box": [
+     9,
+     65,
+     190,
+     89
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     8,
+     96,
+     192,
+     128
+    ],
+    "index": 0
+   },
+   {
+    "text": "BIG Count",
+    "box": [
+     38,
+     98,
+     161,
+     122
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "BIG Count",
+    "box": [
+     38,
+     98,
+     161,
+     122
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     8,
+     128,
+     192,
+     160
+    ],
+    "index": 0
+   },
+   {
+    "text": "REG Count",
+    "box": [
+     34,
+     130,
+     165,
+     154
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "REG Count",
+    "box": [
+     34,
+     130,
+     165,
+     154
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     8,
+     160,
+     192,
+     192
+    ],
+    "index": 0
+   },
+   {
+    "text": "Bonus Log",
+    "box": [
+     16,
+     161,
+     183,
+     191
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Bonus Log",
+    "box": [
+     16,
+     161,
+     183,
+     191
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     8,
+     192,
+     192,
+     224
+    ],
+    "index": 0
+   },
+   {
+    "text": "Small Win Log",
+    "box": [
+     33,
+     194,
+     166,
+     222
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Small Win Log",
+    "box": [
+     34,
+     194,
+     165,
+     222
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     8,
+     224,
+     192,
+     256
+    ],
+    "index": 0
+   },
+   {
+    "text": "Invested",
+    "box": [
+     33,
+     226,
+     166,
+     250
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Invested",
+    "box": [
+     33,
+     226,
+     166,
+     250
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "GAME_MN",
+  "pic": "PP0701.TM2",
+  "note": "strategy display settings items",
+  "ops": [
+   {
+    "fill": [
+     4,
+     0,
+     195,
+     32
+    ],
+    "index": 0
+   },
+   {
+    "text": "Reel Layout",
+    "box": [
+     29,
+     3,
+     172,
+     29
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Reel Layout",
+    "box": [
+     29,
+     3,
+     172,
+     29
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     4,
+     32,
+     195,
+     64
+    ],
+    "index": 0
+   },
+   {
+    "text": "Slide Count",
+    "box": [
+     25,
+     34,
+     174,
+     58
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Slide Count",
+    "box": [
+     25,
+     34,
+     174,
+     58
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     4,
+     64,
+     195,
+     96
+    ],
+    "index": 0
+   },
+   {
+    "text": "RT Games Left",
+    "box": [
+     4,
+     65,
+     194,
+     91
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "RT Games Left",
+    "box": [
+     4,
+     65,
+     194,
+     91
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     4,
+     96,
+     195,
+     128
+    ],
+    "index": 0
+   },
+   {
+    "text": "Hit Flag",
+    "box": [
+     30,
+     97,
+     170,
+     127
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Hit Flag",
+    "box": [
+     30,
+     97,
+     170,
+     127
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     4,
+     128,
+     195,
+     160
+    ],
+    "index": 0
+   },
+   {
+    "text": "Internal Mode",
+    "box": [
+     31,
+     131,
+     171,
+     155
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Internal Mode",
+    "box": [
+     32,
+     131,
+     170,
+     155
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     4,
+     160,
+     195,
+     192
+    ],
+    "index": 0
+   },
+   {
+    "text": "Control State",
+    "box": [
+     36,
+     161,
+     164,
+     185
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Control State",
+    "box": [
+     37,
+     161,
+     163,
+     185
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     4,
+     192,
+     195,
+     224
+    ],
+    "index": 0
+   },
+   {
+    "text": "Forced Flag Symbol",
+    "box": [
+     27,
+     193,
+     171,
+     221
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Forced Flag Symbol",
+    "box": [
+     27,
+     193,
+     170,
+     221
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     4,
+     224,
+     195,
+     256
+    ],
+    "index": 0
+   },
+   {
+    "text": "Forced Flag Count",
+    "box": [
+     27,
+     225,
+     173,
+     253
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Forced Flag Count",
+    "box": [
+     28,
+     225,
+     172,
+     253
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     4,
+     256,
+     195,
+     288
+    ],
+    "index": 0
+   },
+   {
+    "text": "Forced Flag",
+    "box": [
+     27,
+     257,
+     173,
+     287
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Forced Flag",
+    "box": [
+     27,
+     257,
+     173,
+     287
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "GAME_MN",
+  "pic": "PP0702.TM2",
+  "note": "data analysis items",
+  "ops": [
+   {
+    "fill": [
+     30,
+     0,
+     168,
+     32
+    ],
+    "index": 0
+   },
+   {
+    "text": "Play Data",
+    "box": [
+     40,
+     1,
+     159,
+     29
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Play Data",
+    "box": [
+     40,
+     1,
+     159,
+     29
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     30,
+     32,
+     168,
+     64
+    ],
+    "index": 0
+   },
+   {
+    "text": "Slump Graph",
+    "box": [
+     30,
+     33,
+     167,
+     61
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Slump Graph",
+    "box": [
+     31,
+     33,
+     166,
+     61
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     30,
+     64,
+     168,
+     96
+    ],
+    "index": 0
+   },
+   {
+    "text": "Reel Log",
+    "box": [
+     56,
+     67,
+     146,
+     95
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Reel Log",
+    "box": [
+     57,
+     67,
+     145,
+     95
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     30,
+     96,
+     168,
+     128
+    ],
+    "index": 0
+   },
+   {
+    "text": "Reach-me",
+    "box": [
+     61,
+     99,
+     135,
+     121
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Reach-me",
+    "box": [
+     61,
+     99,
+     134,
+     121
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     30,
+     128,
+     168,
+     160
+    ],
+    "index": 0
+   },
+   {
+    "text": "Odds Table",
+    "box": [
+     56,
+     129,
+     142,
+     153
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Odds Table",
+    "box": [
+     56,
+     129,
+     141,
+     153
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     30,
+     160,
+     168,
+     192
+    ],
+    "index": 0
+   },
+   {
+    "text": "Reel Chart",
+    "box": [
+     60,
+     163,
+     140,
+     185
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Reel Chart",
+    "box": [
+     60,
+     163,
+     139,
+     185
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     30,
+     192,
+     168,
+     224
+    ],
+    "index": 0
+   },
+   {
+    "text": "Bonus Odds",
+    "box": [
+     37,
+     193,
+     161,
+     217
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Bonus Odds",
+    "box": [
+     38,
+     193,
+     160,
+     217
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     30,
+     224,
+     168,
+     256
+    ],
+    "index": 0
+   },
+   {
+    "text": "Bonus Log",
+    "box": [
+     37,
+     225,
+     163,
+     253
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Bonus Log",
+    "box": [
+     37,
+     225,
+     163,
+     253
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "GAME_MN",
+  "pic": "PP0703.TM2",
+  "note": "machine settings items",
+  "ops": [
+   {
+    "fill": [
+     8,
+     0,
+     193,
+     32
+    ],
+    "index": 0
+   },
+   {
+    "text": "Setting",
+    "box": [
+     64,
+     2,
+     135,
+     30
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Setting",
+    "box": [
+     65,
+     2,
+     134,
+     30
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     8,
+     32,
+     193,
+     64
+    ],
+    "index": 0
+   },
+   {
+    "text": "Bonus Setting",
+    "box": [
+     36,
+     33,
+     162,
+     63
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Bonus Setting",
+    "box": [
+     37,
+     33,
+     161,
+     63
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     8,
+     64,
+     193,
+     96
+    ],
+    "index": 0
+   },
+   {
+    "text": "Reel Speed",
+    "box": [
+     50,
+     66,
+     151,
+     94
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Reel Speed",
+    "box": [
+     51,
+     66,
+     150,
+     94
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     8,
+     96,
+     193,
+     128
+    ],
+    "index": 0
+   },
+   {
+    "text": "Reel Wait",
+    "box": [
+     40,
+     98,
+     161,
+     120
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Reel Wait",
+    "box": [
+     40,
+     98,
+     161,
+     120
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     8,
+     128,
+     193,
+     160
+    ],
+    "index": 0
+   },
+   {
+    "text": "Skip Bonus Games",
+    "box": [
+     8,
+     129,
+     192,
+     157
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Skip Bonus Games",
+    "box": [
+     9,
+     129,
+     191,
+     157
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "GAME_MN",
+  "pic": "PP0704.TM2",
+  "note": "autoplay settings items",
+  "ops": [
+   {
+    "fill": [
+     12,
+     0,
+     189,
+     32
+    ],
+    "index": 0
+   },
+   {
+    "text": "Autoplay",
+    "box": [
+     42,
+     2,
+     157,
+     30
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Autoplay",
+    "box": [
+     42,
+     2,
+     157,
+     30
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     12,
+     32,
+     189,
+     64
+    ],
+    "index": 0
+   },
+   {
+    "text": "Play Style",
+    "box": [
+     67,
+     34,
+     132,
+     62
+    ],
+    "size": 17,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Play Style",
+    "box": [
+     67,
+     34,
+     131,
+     62
+    ],
+    "size": 17,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     12,
+     64,
+     189,
+     96
+    ],
+    "index": 0
+   },
+   {
+    "text": "Autoplay Speed",
+    "box": [
+     21,
+     66,
+     177,
+     94
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Autoplay Speed",
+    "box": [
+     22,
+     66,
+     176,
+     94
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     12,
+     96,
+     189,
+     128
+    ],
+    "index": 0
+   },
+   {
+    "text": "Effect Wait",
+    "box": [
+     43,
+     98,
+     156,
+     122
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Effect Wait",
+    "box": [
+     44,
+     98,
+     155,
+     122
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     12,
+     128,
+     189,
+     160
+    ],
+    "index": 0
+   },
+   {
+    "text": "Stop Rules",
+    "box": [
+     54,
+     129,
+     144,
+     157
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Stop Rules",
+    "box": [
+     55,
+     129,
+     143,
+     157
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     12,
+     160,
+     189,
+     192
+    ],
+    "index": 0
+   },
+   {
+    "text": "Stop Rule Details",
+    "box": [
+     12,
+     162,
+     188,
+     190
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Stop Rule Details",
+    "box": [
+     13,
+     162,
+     187,
+     190
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "GAME_MN",
+  "pic": "PP0705.TM2",
+  "note": "sound settings items",
+  "ops": [
+   {
+    "fill": [
+     2,
+     0,
+     197,
+     32
+    ],
+    "index": 0
+   },
+   {
+    "text": "Sound Output",
+    "box": [
+     42,
+     2,
+     155,
+     30
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Sound Output",
+    "box": [
+     43,
+     2,
+     154,
+     30
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     2,
+     32,
+     197,
+     64
+    ],
+    "index": 0
+   },
+   {
+    "text": "BGM Volume",
+    "box": [
+     33,
+     35,
+     166,
+     57
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "BGM Volume",
+    "box": [
+     34,
+     35,
+     165,
+     57
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     2,
+     64,
+     197,
+     96
+    ],
+    "index": 0
+   },
+   {
+    "text": "SE/VOICE Volume",
+    "box": [
+     6,
+     67,
+     192,
+     89
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "SE/VOICE Volume",
+    "box": [
+     6,
+     67,
+     192,
+     89
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     2,
+     96,
+     197,
+     128
+    ],
+    "index": 0
+   },
+   {
+    "text": "Medal Payout Sound",
+    "box": [
+     2,
+     97,
+     196,
+     127
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Medal Payout Sound",
+    "box": [
+     3,
+     97,
+     195,
+     127
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "GAME_MN",
+  "pic": "PP0706.TM2",
+  "note": "cabinet display items",
+  "ops": [
+   {
+    "fill": [
+     8,
+     0,
+     192,
+     32
+    ],
+    "index": 0
+   },
+   {
+    "text": "Cabinet Brightness",
+    "box": [
+     38,
+     2,
+     161,
+     30
+    ],
+    "size": 17,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Cabinet Brightness",
+    "box": [
+     38,
+     2,
+     160,
+     30
+    ],
+    "size": 17,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     8,
+     32,
+     192,
+     64
+    ],
+    "index": 0
+   },
+   {
+    "text": "Reel Brightness",
+    "box": [
+     34,
+     35,
+     166,
+     61
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Reel Brightness",
+    "box": [
+     35,
+     35,
+     165,
+     61
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     8,
+     64,
+     192,
+     96
+    ],
+    "index": 0
+   },
+   {
+    "text": "Cabinet Surroundings",
+    "box": [
+     23,
+     66,
+     176,
+     94
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Cabinet Surroundings",
+    "box": [
+     23,
+     66,
+     175,
+     94
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "GAME_MN",
+  "pic": "PP0707.TM2",
+  "note": "vibration items",
+  "ops": [
+   {
+    "fill": [
+     8,
+     0,
+     192,
+     32
+    ],
+    "index": 0
+   },
+   {
+    "text": "On Medal Payout",
+    "box": [
+     33,
+     1,
+     163,
+     29
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "On Medal Payout",
+    "box": [
+     33,
+     1,
+     162,
+     29
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     8,
+     32,
+     192,
+     64
+    ],
+    "index": 0
+   },
+   {
+    "text": "On Bonus Win",
+    "box": [
+     30,
+     33,
+     168,
+     59
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "On Bonus Win",
+    "box": [
+     31,
+     33,
+     167,
+     59
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "GAME_MN",
+  "pic": "PP0802.TM2",
+  "note": "speed values",
+  "ops": [
+   {
+    "fill": [
+     1,
+     0,
+     63,
+     32
+    ],
+    "index": 0
+   },
+   {
+    "text": "Normal",
+    "box": [
+     6,
+     2,
+     55,
+     26
+    ],
+    "size": 16,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Normal",
+    "box": [
+     6,
+     2,
+     54,
+     26
+    ],
+    "size": 16,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     1,
+     32,
+     63,
+     64
+    ],
+    "index": 0
+   },
+   {
+    "text": "Slow 1",
+    "box": [
+     4,
+     34,
+     57,
+     58
+    ],
+    "size": 16,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Slow 1",
+    "box": [
+     5,
+     34,
+     56,
+     58
+    ],
+    "size": 16,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     1,
+     64,
+     63,
+     96
+    ],
+    "index": 0
+   },
+   {
+    "text": "Slow 2",
+    "box": [
+     3,
+     66,
+     60,
+     90
+    ],
+    "size": 16,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Slow 2",
+    "box": [
+     4,
+     66,
+     59,
+     90
+    ],
+    "size": 16,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "GAME_MN",
+  "pic": "PP0803.TM2",
+  "note": "play style values",
+  "ops": [
+   {
+    "fill": [
+     4,
+     0,
+     124,
+     32
+    ],
+    "index": 0
+   },
+   {
+    "text": "No Aiming",
+    "box": [
+     16,
+     3,
+     115,
+     29
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "No Aiming",
+    "box": [
+     17,
+     3,
+     114,
+     29
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     4,
+     32,
+     124,
+     64
+    ],
+    "index": 0
+   },
+   {
+    "text": "AI Play",
+    "box": [
+     30,
+     34,
+     96,
+     60
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "AI Play",
+    "box": [
+     31,
+     34,
+     95,
+     60
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "GAME_MN",
+  "pic": "PP0804.TM2",
+  "note": "autoplay speed values",
+  "ops": [
+   {
+    "fill": [
+     1,
+     0,
+     63,
+     32
+    ],
+    "index": 0
+   },
+   {
+    "text": "Normal",
+    "box": [
+     6,
+     2,
+     55,
+     26
+    ],
+    "size": 16,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Normal",
+    "box": [
+     6,
+     2,
+     54,
+     26
+    ],
+    "size": 16,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     1,
+     32,
+     63,
+     64
+    ],
+    "index": 0
+   },
+   {
+    "text": "Double",
+    "box": [
+     8,
+     34,
+     57,
+     58
+    ],
+    "size": 16,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Double",
+    "box": [
+     8,
+     34,
+     56,
+     58
+    ],
+    "size": 16,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     1,
+     64,
+     63,
+     96
+    ],
+    "index": 0
+   },
+   {
+    "text": "Fast",
+    "box": [
+     8,
+     66,
+     57,
+     90
+    ],
+    "size": 16,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Fast",
+    "box": [
+     8,
+     66,
+     57,
+     90
+    ],
+    "size": 16,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "GAME_MN",
+  "pic": "PP0805.TM2",
+  "note": "autoplay stop conditions",
+  "ops": [
+   {
+    "fill": [
+     1,
+     0,
+     127,
+     32
+    ],
+    "index": 0
+   },
+   {
+    "text": "None",
+    "box": [
+     40,
+     2,
+     86,
+     26
+    ],
+    "size": 17,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "None",
+    "box": [
+     41,
+     2,
+     85,
+     26
+    ],
+    "size": 17,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     1,
+     32,
+     127,
+     64
+    ],
+    "index": 0
+   },
+   {
+    "text": "Medal Target",
+    "box": [
+     4,
+     33,
+     123,
+     63
+    ],
+    "size": 17,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Medal Target",
+    "box": [
+     5,
+     33,
+     122,
+     63
+    ],
+    "size": 17,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     1,
+     64,
+     127,
+     96
+    ],
+    "index": 0
+   },
+   {
+    "text": "Budget Spent",
+    "box": [
+     12,
+     66,
+     116,
+     94
+    ],
+    "size": 17,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Budget Spent",
+    "box": [
+     13,
+     66,
+     115,
+     94
+    ],
+    "size": 17,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     1,
+     96,
+     127,
+     128
+    ],
+    "index": 0
+   },
+   {
+    "text": "Game Limit",
+    "box": [
+     2,
+     98,
+     125,
+     122
+    ],
+    "size": 17,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Game Limit",
+    "box": [
+     2,
+     98,
+     125,
+     122
+    ],
+    "size": 17,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     1,
+     128,
+     127,
+     160
+    ],
+    "index": 0
+   },
+   {
+    "text": "BIG Hit",
+    "box": [
+     23,
+     131,
+     103,
+     153
+    ],
+    "size": 17,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "BIG Hit",
+    "box": [
+     23,
+     131,
+     103,
+     153
+    ],
+    "size": 17,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     1,
+     160,
+     127,
+     192
+    ],
+    "index": 0
+   },
+   {
+    "text": "BIG End",
+    "box": [
+     23,
+     162,
+     103,
+     186
+    ],
+    "size": 17,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "BIG End",
+    "box": [
+     24,
+     162,
+     102,
+     186
+    ],
+    "size": 17,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     1,
+     192,
+     127,
+     224
+    ],
+    "index": 0
+   },
+   {
+    "text": "REG Hit",
+    "box": [
+     19,
+     195,
+     107,
+     217
+    ],
+    "size": 17,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "REG Hit",
+    "box": [
+     19,
+     195,
+     107,
+     217
+    ],
+    "size": 17,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     1,
+     224,
+     127,
+     256
+    ],
+    "index": 0
+   },
+   {
+    "text": "REG End",
+    "box": [
+     19,
+     226,
+     107,
+     250
+    ],
+    "size": 17,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "REG End",
+    "box": [
+     19,
+     226,
+     107,
+     250
+    ],
+    "size": 17,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     1,
+     256,
+     127,
+     288
+    ],
+    "index": 0
+   },
+   {
+    "text": "Replay Time Start",
+    "box": [
+     5,
+     257,
+     124,
+     287
+    ],
+    "size": 17,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Replay Time Start",
+    "box": [
+     5,
+     257,
+     123,
+     287
+    ],
+    "size": 17,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     1,
+     288,
+     127,
+     320
+    ],
+    "index": 0
+   },
+   {
+    "text": "Replay Time End",
+    "box": [
+     5,
+     289,
+     123,
+     319
+    ],
+    "size": 17,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Replay Time End",
+    "box": [
+     5,
+     289,
+     122,
+     319
+    ],
+    "size": 17,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     1,
+     320,
+     127,
+     352
+    ],
+    "index": 0
+   },
+   {
+    "text": "Miss",
+    "box": [
+     29,
+     322,
+     96,
+     344
+    ],
+    "size": 17,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Miss",
+    "box": [
+     29,
+     322,
+     96,
+     344
+    ],
+    "size": 17,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "GAME_MN",
+  "pic": "PP0806.TM2",
+  "note": "sound output values",
+  "ops": [
+   {
+    "fill": [
+     8,
+     0,
+     120,
+     32
+    ],
+    "index": 0
+   },
+   {
+    "text": "Stereo",
+    "box": [
+     21,
+     3,
+     104,
+     25
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Stereo",
+    "box": [
+     21,
+     3,
+     104,
+     25
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     8,
+     32,
+     120,
+     64
+    ],
+    "index": 0
+   },
+   {
+    "text": "Mono",
+    "box": [
+     24,
+     35,
+     103,
+     57
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Mono",
+    "box": [
+     24,
+     35,
+     103,
+     57
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "GAME_MN",
+  "pic": "PP0807.TM2",
+  "note": "volume values (OFF kept)",
+  "ops": [
+   {
+    "fill": [
+     2,
+     0,
+     62,
+     32
+    ],
+    "index": 0
+   },
+   {
+    "text": "Low",
+    "box": [
+     18,
+     3,
+     45,
+     25
+    ],
+    "size": 16,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Low",
+    "box": [
+     18,
+     3,
+     44,
+     25
+    ],
+    "size": 16,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     2,
+     32,
+     62,
+     64
+    ],
+    "index": 0
+   },
+   {
+    "text": "Mid",
+    "box": [
+     20,
+     35,
+     44,
+     57
+    ],
+    "size": 15,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Mid",
+    "box": [
+     20,
+     35,
+     43,
+     57
+    ],
+    "size": 15,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     2,
+     64,
+     62,
+     96
+    ],
+    "index": 0
+   },
+   {
+    "text": "High",
+    "box": [
+     16,
+     67,
+     45,
+     93
+    ],
+    "size": 15,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "High",
+    "box": [
+     16,
+     67,
+     44,
+     93
+    ],
+    "size": 15,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "GAME_MN",
+  "pic": "PP0808.TM2",
+  "note": "brightness values",
+  "ops": [
+   {
+    "fill": [
+     1,
+     0,
+     63,
+     32
+    ],
+    "index": 0
+   },
+   {
+    "text": "Normal",
+    "box": [
+     7,
+     2,
+     55,
+     24
+    ],
+    "size": 16,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Normal",
+    "box": [
+     7,
+     2,
+     54,
+     24
+    ],
+    "size": 16,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     1,
+     32,
+     63,
+     64
+    ],
+    "index": 0
+   },
+   {
+    "text": "Bright",
+    "box": [
+     3,
+     35,
+     62,
+     61
+    ],
+    "size": 16,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Bright",
+    "box": [
+     4,
+     35,
+     61,
+     61
+    ],
+    "size": 16,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     1,
+     64,
+     63,
+     96
+    ],
+    "index": 0
+   },
+   {
+    "text": "Dark",
+    "box": [
+     9,
+     66,
+     54,
+     90
+    ],
+    "size": 16,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Dark",
+    "box": [
+     10,
+     66,
+     53,
+     90
+    ],
+    "size": 16,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "GAME_MN",
+  "pic": "PP0809.TM2",
+  "note": "button assignment values (MAX BET kept)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     128,
+     32
+    ],
+    "index": 0
+   },
+   {
+    "text": "None",
+    "box": [
+     40,
+     2,
+     86,
+     26
+    ],
+    "size": 17,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "None",
+    "box": [
+     41,
+     2,
+     85,
+     26
+    ],
+    "size": 17,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     0,
+     64,
+     128,
+     96
+    ],
+    "index": 0
+   },
+   {
+    "text": "1-BET",
+    "box": [
+     21,
+     66,
+     109,
+     90
+    ],
+    "size": 17,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "1-BET",
+    "box": [
+     21,
+     66,
+     109,
+     90
+    ],
+    "size": 17,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     0,
+     96,
+     128,
+     128
+    ],
+    "index": 0
+   },
+   {
+    "text": "Start Lever",
+    "box": [
+     3,
+     98,
+     127,
+     120
+    ],
+    "size": 17,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Start Lever",
+    "box": [
+     3,
+     98,
+     127,
+     120
+    ],
+    "size": 17,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     0,
+     128,
+     128,
+     160
+    ],
+    "index": 0
+   },
+   {
+    "text": "Left Stop",
+    "box": [
+     1,
+     129,
+     127,
+     157
+    ],
+    "size": 17,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Left Stop",
+    "box": [
+     1,
+     129,
+     127,
+     157
+    ],
+    "size": 17,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     0,
+     160,
+     128,
+     192
+    ],
+    "index": 0
+   },
+   {
+    "text": "Middle Stop",
+    "box": [
+     3,
+     161,
+     127,
+     189
+    ],
+    "size": 17,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Middle Stop",
+    "box": [
+     3,
+     161,
+     127,
+     189
+    ],
+    "size": 17,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     0,
+     192,
+     128,
+     224
+    ],
+    "index": 0
+   },
+   {
+    "text": "Right Stop",
+    "box": [
+     1,
+     193,
+     127,
+     221
+    ],
+    "size": 17,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Right Stop",
+    "box": [
+     1,
+     193,
+     127,
+     221
+    ],
+    "size": 17,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     0,
+     224,
+     128,
+     256
+    ],
+    "index": 0
+   },
+   {
+    "text": "Switch View",
+    "box": [
+     17,
+     226,
+     110,
+     250
+    ],
+    "size": 17,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Switch View",
+    "box": [
+     18,
+     226,
+     109,
+     250
+    ],
+    "size": 17,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     0,
+     256,
+     128,
+     288
+    ],
+    "index": 0
+   },
+   {
+    "text": "Open Menu",
+    "box": [
+     3,
+     258,
+     122,
+     286
+    ],
+    "size": 17,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Open Menu",
+    "box": [
+     3,
+     258,
+     122,
+     286
+    ],
+    "size": 17,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     0,
+     288,
+     128,
+     320
+    ],
+    "index": 0
+   },
+   {
+    "text": "Move Camera",
+    "box": [
+     13,
+     290,
+     112,
+     314
+    ],
+    "size": 17,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Move Camera",
+    "box": [
+     13,
+     290,
+     111,
+     314
+    ],
+    "size": 17,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     0,
+     320,
+     128,
+     352
+    ],
+    "index": 0
+   },
+   {
+    "text": "Rotate Camera",
+    "box": [
+     13,
+     323,
+     113,
+     345
+    ],
+    "size": 17,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Rotate Camera",
+    "box": [
+     13,
+     323,
+     112,
+     345
+    ],
+    "size": 17,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     0,
+     352,
+     128,
+     384
+    ],
+    "index": 0
+   },
+   {
+    "text": "Zoom+",
+    "box": [
+     39,
+     355,
+     88,
+     377
+    ],
+    "size": 17,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Zoom+",
+    "box": [
+     39,
+     355,
+     87,
+     377
+    ],
+    "size": 17,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     0,
+     384,
+     128,
+     416
+    ],
+    "index": 0
+   },
+   {
+    "text": "Zoom-",
+    "box": [
+     38,
+     386,
+     88,
+     408
+    ],
+    "size": 17,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Zoom-",
+    "box": [
+     38,
+     386,
+     87,
+     408
+    ],
+    "size": 17,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     0,
+     416,
+     128,
+     448
+    ],
+    "index": 0
+   },
+   {
+    "text": "Left Stick",
+    "box": [
+     7,
+     418,
+     120,
+     442
+    ],
+    "size": 17,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Left Stick",
+    "box": [
+     7,
+     418,
+     120,
+     442
+    ],
+    "size": 17,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     0,
+     448,
+     128,
+     480
+    ],
+    "index": 0
+   },
+   {
+    "text": "Right Stick",
+    "box": [
+     7,
+     450,
+     120,
+     478
+    ],
+    "size": 17,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Right Stick",
+    "box": [
+     7,
+     450,
+     120,
+     478
+    ],
+    "size": 17,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "GAME_MN",
+  "pic": "PP0810.TM2",
+  "note": "play data labels",
+  "ops": [
+   {
+    "fill": [
+     2,
+     0,
+     199,
+     32
+    ],
+    "index": 0
+   },
+   {
+    "text": "Play Info",
+    "box": [
+     46,
+     2,
+     156,
+     30
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Play Info",
+    "box": [
+     46,
+     2,
+     156,
+     30
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     2,
+     32,
+     199,
+     64
+    ],
+    "index": 0
+   },
+   {
+    "text": "Total Games",
+    "box": [
+     48,
+     34,
+     152,
+     58
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Total Games",
+    "box": [
+     49,
+     34,
+     151,
+     58
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     2,
+     64,
+     199,
+     96
+    ],
+    "index": 0
+   },
+   {
+    "text": "Games per 1000 Yen",
+    "box": [
+     2,
+     66,
+     198,
+     94
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Games per 1000 Yen",
+    "box": [
+     3,
+     66,
+     197,
+     94
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     2,
+     96,
+     199,
+     128
+    ],
+    "index": 0
+   },
+   {
+    "text": "BIG Count",
+    "box": [
+     59,
+     98,
+     141,
+     122
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "BIG Count",
+    "box": [
+     60,
+     98,
+     140,
+     122
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     2,
+     128,
+     199,
+     160
+    ],
+    "index": 0
+   },
+   {
+    "text": "BIG Odds",
+    "box": [
+     59,
+     130,
+     139,
+     152
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "BIG Odds",
+    "box": [
+     60,
+     130,
+     138,
+     152
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     2,
+     160,
+     199,
+     192
+    ],
+    "index": 0
+   },
+   {
+    "text": "REG Count",
+    "box": [
+     55,
+     162,
+     145,
+     186
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "REG Count",
+    "box": [
+     56,
+     162,
+     144,
+     186
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     2,
+     192,
+     199,
+     224
+    ],
+    "index": 0
+   },
+   {
+    "text": "REG Odds",
+    "box": [
+     55,
+     194,
+     143,
+     216
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "REG Odds",
+    "box": [
+     56,
+     194,
+     142,
+     216
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     2,
+     224,
+     199,
+     256
+    ],
+    "index": 0
+   },
+   {
+    "text": "Bonus Odds",
+    "box": [
+     37,
+     225,
+     161,
+     249
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Bonus Odds",
+    "box": [
+     38,
+     225,
+     160,
+     249
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     2,
+     256,
+     199,
+     288
+    ],
+    "index": 0
+   },
+   {
+    "text": "Payout %",
+    "box": [
+     66,
+     259,
+     134,
+     285
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Payout %",
+    "box": [
+     66,
+     259,
+     133,
+     285
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "GAME_MN",
+  "pic": "PP0811.TM2",
+  "note": "medal data labels",
+  "ops": [
+   {
+    "fill": [
+     2,
+     0,
+     199,
+     32
+    ],
+    "index": 0
+   },
+   {
+    "text": "Medal Info",
+    "box": [
+     44,
+     1,
+     156,
+     27
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Medal Info",
+    "box": [
+     45,
+     1,
+     155,
+     27
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     2,
+     32,
+     199,
+     64
+    ],
+    "index": 0
+   },
+   {
+    "text": "Medals In",
+    "box": [
+     56,
+     34,
+     144,
+     58
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Medals In",
+    "box": [
+     57,
+     34,
+     143,
+     58
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     2,
+     64,
+     199,
+     96
+    ],
+    "index": 0
+   },
+   {
+    "text": "Medals Out",
+    "box": [
+     54,
+     65,
+     146,
+     89
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Medals Out",
+    "box": [
+     55,
+     65,
+     145,
+     89
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     2,
+     96,
+     199,
+     128
+    ],
+    "index": 0
+   },
+   {
+    "text": "Net Medals",
+    "box": [
+     55,
+     97,
+     145,
+     121
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Net Medals",
+    "box": [
+     55,
+     97,
+     144,
+     121
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     2,
+     128,
+     199,
+     160
+    ],
+    "index": 0
+   },
+   {
+    "text": "Medals Won",
+    "box": [
+     25,
+     129,
+     175,
+     155
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Medals Won",
+    "box": [
+     25,
+     129,
+     175,
+     155
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     2,
+     160,
+     199,
+     192
+    ],
+    "index": 0
+   },
+   {
+    "text": "Invested",
+    "box": [
+     56,
+     162,
+     144,
+     186
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Invested",
+    "box": [
+     57,
+     162,
+     143,
+     186
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     2,
+     192,
+     199,
+     224
+    ],
+    "index": 0
+   },
+   {
+    "text": "Exch. Rate",
+    "box": [
+     63,
+     194,
+     134,
+     218
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Exch. Rate",
+    "box": [
+     63,
+     194,
+     133,
+     218
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     2,
+     224,
+     199,
+     256
+    ],
+    "index": 0
+   },
+   {
+    "text": "Exch. Value",
+    "box": [
+     63,
+     226,
+     134,
+     250
+    ],
+    "size": 16,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Exch. Value",
+    "box": [
+     63,
+     226,
+     133,
+     250
+    ],
+    "size": 16,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     2,
+     256,
+     199,
+     288
+    ],
+    "index": 0
+   },
+   {
+    "text": "Balance",
+    "box": [
+     64,
+     259,
+     137,
+     283
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Balance",
+    "box": [
+     65,
+     259,
+     136,
+     283
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "GAME_MN",
+  "pic": "PP0812.TM2",
+  "note": "bonus log column labels",
+  "ops": [
+   {
+    "fill": [
+     2,
+     0,
+     199,
+     32
+    ],
+    "index": 0
+   },
+   {
+    "text": "Bonus Log",
+    "box": [
+     32,
+     1,
+     167,
+     31
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Bonus Log",
+    "box": [
+     32,
+     1,
+     167,
+     31
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     2,
+     32,
+     199,
+     64
+    ],
+    "index": 0
+   },
+   {
+    "text": "Games Since Bonus",
+    "box": [
+     14,
+     33,
+     185,
+     57
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Games Since Bonus",
+    "box": [
+     15,
+     33,
+     184,
+     57
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     2,
+     64,
+     199,
+     96
+    ],
+    "index": 0
+   },
+   {
+    "text": "Win Symbol",
+    "box": [
+     53,
+     67,
+     144,
+     93
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Win Symbol",
+    "box": [
+     53,
+     67,
+     143,
+     93
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     2,
+     96,
+     199,
+     128
+    ],
+    "index": 0
+   },
+   {
+    "text": "Medals Won",
+    "box": [
+     27,
+     97,
+     171,
+     121
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Medals Won",
+    "box": [
+     27,
+     97,
+     171,
+     121
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     2,
+     128,
+     199,
+     160
+    ],
+    "index": 0
+   },
+   {
+    "text": "Log",
+    "box": [
+     74,
+     131,
+     126,
+     159
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Log",
+    "box": [
+     74,
+     131,
+     126,
+     159
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "GAME_MN",
+  "pic": "PP0813.TM2",
+  "note": "back / set",
+  "ops": [
+   {
+    "fill": [
+     2,
+     0,
+     64,
+     32
+    ],
+    "index": 0
+   },
+   {
+    "text": "Back",
+    "box": [
+     9,
+     3,
+     54,
+     25
+    ],
+    "size": 17,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Back",
+    "box": [
+     10,
+     3,
+     53,
+     25
+    ],
+    "size": 17,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     2,
+     32,
+     64,
+     64
+    ],
+    "index": 0
+   },
+   {
+    "text": "Set",
+    "box": [
+     8,
+     35,
+     57,
+     59
+    ],
+    "size": 17,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Set",
+    "box": [
+     8,
+     35,
+     57,
+     59
+    ],
+    "size": 17,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "GAME_MN",
+  "pic": "PP0814.TM2",
+  "note": "save menu",
+  "ops": [
+   {
+    "fill": [
+     30,
+     0,
+     170,
+     32
+    ],
+    "index": 0
+   },
+   {
+    "text": "Save",
+    "box": [
+     68,
+     1,
+     132,
+     25
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Save",
+    "box": [
+     68,
+     1,
+     132,
+     25
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     30,
+     32,
+     170,
+     64
+    ],
+    "index": 0
+   },
+   {
+    "text": "Load",
+    "box": [
+     73,
+     35,
+     127,
+     57
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Load",
+    "box": [
+     74,
+     35,
+     126,
+     57
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     30,
+     64,
+     170,
+     96
+    ],
+    "index": 0
+   },
+   {
+    "text": "Autosave",
+    "box": [
+     41,
+     65,
+     157,
+     89
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Autosave",
+    "box": [
+     41,
+     65,
+     157,
+     89
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "GAME_MN",
+  "pic": "PP0815.TM2",
+  "note": "confirm messages",
+  "ops": [
+   {
+    "fill": [
+     4,
+     0,
+     252,
+     32
+    ],
+    "index": 0
+   },
+   {
+    "text": "Going to the Options menu.",
+    "box": [
+     11,
+     2,
+     243,
+     30
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Going to the Options menu.",
+    "box": [
+     12,
+     2,
+     242,
+     30
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     4,
+     32,
+     252,
+     64
+    ],
+    "index": 0
+   },
+   {
+    "text": "Quitting Strategy Mode.",
+    "box": [
+     22,
+     33,
+     233,
+     61
+    ],
+    "size": 18,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Quitting Strategy Mode.",
+    "box": [
+     23,
+     33,
+     232,
+     61
+    ],
+    "size": 18,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "GAME_MN",
+  "pic": "PP0816.TM2",
+  "note": "continue / once",
+  "ops": [
+   {
+    "fill": [
+     1,
+     0,
+     63,
+     32
+    ],
+    "index": 0
+   },
+   {
+    "text": "Continue",
+    "box": [
+     7,
+     2,
+     56,
+     24
+    ],
+    "size": 14,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Continue",
+    "box": [
+     7,
+     2,
+     55,
+     24
+    ],
+    "size": 14,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     1,
+     32,
+     63,
+     64
+    ],
+    "index": 0
+   },
+   {
+    "text": "Once",
+    "box": [
+     14,
+     36,
+     50,
+     56
+    ],
+    "size": 16,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Once",
+    "box": [
+     14,
+     36,
+     49,
+     56
+    ],
+    "size": 16,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "GAME_MN",
+  "pic": "PP0817.TM2",
+  "note": "none / yes",
+  "ops": [
+   {
+    "fill": [
+     1,
+     0,
+     63,
+     32
+    ],
+    "index": 0
+   },
+   {
+    "text": "None",
+    "box": [
+     10,
+     2,
+     54,
+     24
+    ],
+    "size": 16,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "None",
+    "box": [
+     11,
+     2,
+     53,
+     24
+    ],
+    "size": 16,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     1,
+     32,
+     63,
+     64
+    ],
+    "index": 0
+   },
+   {
+    "text": "Yes",
+    "box": [
+     10,
+     34,
+     52,
+     56
+    ],
+    "size": 16,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Yes",
+    "box": [
+     10,
+     34,
+     52,
+     56
+    ],
+    "size": 16,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "GAME_MN",
+  "pic": "PP0900.TM2",
+  "note": "autoplay finished banner",
+  "ops": [
+   {
+    "fill": [
+     4,
+     0,
+     332,
+     48
+    ],
+    "index": 0
+   },
+   {
+    "text": "AUTOPLAY END",
+    "box": [
+     9,
+     1,
+     326,
+     41
+    ],
+    "size": 30,
+    "color": [
+     244,
+     5,
+     5
+    ],
+    "align": "center",
+    "outline": [
+     253,
+     204,
+     12
+    ],
+    "ow": 6
+   },
+   {
+    "text": "AUTOPLAY END",
+    "box": [
+     9,
+     1,
+     326,
+     41
+    ],
+    "size": 30,
+    "color": [
+     244,
+     5,
+     5
+    ],
+    "align": "center",
+    "outline": [
+     254,
+     235,
+     165
+    ],
+    "ow": 4
+   },
+   {
+    "text": "AUTOPLAY END",
+    "box": [
+     9,
+     1,
+     326,
+     41
+    ],
+    "size": 30,
+    "color": [
+     244,
+     5,
+     5
+    ],
+    "align": "center",
+    "outline": [
+     75,
+     10,
+     8
+    ],
+    "ow": 1
+   }
+  ]
+ },
+ {
+  "arc": "GAME_MN",
+  "pic": "PP0901.TM2",
+  "note": "autoplay end message lines (48-px rows); line 2 keeps the gap x 199-227 for the Setting digit",
+  "ops": [
+   {
+    "fill": [
+     6,
+     0,
+     330,
+     48
+    ],
+    "index": 0
+   },
+   {
+    "text": "Autoplay stop condition",
+    "box": [
+     28,
+     9,
+     307,
+     39
+    ],
+    "size": 20,
+    "color": [
+     106,
+     28,
+     1
+    ],
+    "align": "center",
+    "outline": [
+     249,
+     197,
+     1
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Autoplay stop condition",
+    "box": [
+     28,
+     9,
+     307,
+     39
+    ],
+    "size": 20,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "outline": [
+     106,
+     28,
+     1
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     6,
+     48,
+     330,
+     96
+    ],
+    "index": 0
+   },
+   {
+    "fill": [
+     6,
+     96,
+     330,
+     144
+    ],
+    "index": 0
+   },
+   {
+    "text": "Maximum games played.",
+    "box": [
+     10,
+     105,
+     325,
+     135
+    ],
+    "size": 20,
+    "color": [
+     106,
+     28,
+     1
+    ],
+    "align": "center",
+    "outline": [
+     249,
+     197,
+     1
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Maximum games played.",
+    "box": [
+     10,
+     105,
+     325,
+     135
+    ],
+    "size": 20,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "outline": [
+     106,
+     28,
+     1
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     6,
+     144,
+     330,
+     192
+    ],
+    "index": 0
+   },
+   {
+    "text": "No more play is possible.",
+    "box": [
+     11,
+     154,
+     324,
+     182
+    ],
+    "size": 20,
+    "color": [
+     106,
+     28,
+     1
+    ],
+    "align": "center",
+    "outline": [
+     249,
+     197,
+     1
+    ],
+    "ow": 3
+   },
+   {
+    "text": "No more play is possible.",
+    "box": [
+     11,
+     154,
+     324,
+     182
+    ],
+    "size": 20,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "outline": [
+     106,
+     28,
+     1
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     6,
+     192,
+     330,
+     240
+    ],
+    "index": 0
+   },
+   {
+    "text": "has been met.",
+    "box": [
+     82,
+     202,
+     253,
+     226
+    ],
+    "size": 20,
+    "color": [
+     106,
+     28,
+     1
+    ],
+    "align": "center",
+    "outline": [
+     249,
+     197,
+     1
+    ],
+    "ow": 3
+   },
+   {
+    "text": "has been met.",
+    "box": [
+     82,
+     202,
+     253,
+     226
+    ],
+    "size": 20,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "outline": [
+     106,
+     28,
+     1
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     6,
+     240,
+     330,
+     288
+    ],
+    "index": 0
+   },
+   {
+    "text": "Press the ○ button.",
+    "box": [
+     13,
+     249,
+     322,
+     275
+    ],
+    "size": 20,
+    "color": [
+     106,
+     28,
+     1
+    ],
+    "align": "center",
+    "outline": [
+     249,
+     197,
+     1
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Press the ○ button.",
+    "box": [
+     13,
+     249,
+     322,
+     275
+    ],
+    "size": 20,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "outline": [
+     106,
+     28,
+     1
+    ],
+    "ow": 2
+   },
+   {
+    "text": "The Setting was",
+    "box": [
+     25,
+     57,
+     198,
+     85
+    ],
+    "size": 20,
+    "color": [
+     106,
+     28,
+     1
+    ],
+    "align": "right",
+    "outline": [
+     249,
+     197,
+     1
+    ],
+    "ow": 3
+   },
+   {
+    "text": "The Setting was",
+    "box": [
+     26,
+     57,
+     197,
+     85
+    ],
+    "size": 20,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "align": "right",
+    "outline": [
+     106,
+     28,
+     1
+    ],
+    "ow": 2
+   },
+   {
+    "text": "this time.",
+    "box": [
+     228,
+     58,
+     311,
+     80
+    ],
+    "size": 20,
+    "color": [
+     106,
+     28,
+     1
+    ],
+    "align": "left",
+    "outline": [
+     249,
+     197,
+     1
+    ],
+    "ow": 3
+   },
+   {
+    "text": "this time.",
+    "box": [
+     229,
+     58,
+     311,
+     80
+    ],
+    "size": 20,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "align": "left",
+    "outline": [
+     106,
+     28,
+     1
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "GAME_MN",
+  "pic": "PP1000.TM2",
+  "note": "graph legend (coloured squares kept)",
+  "ops": [
+   {
+    "fill": [
+     27,
+     0,
+     116,
+     32
+    ],
+    "index": 0
+   },
+   {
+    "fill": [
+     155,
+     0,
+     254,
+     32
+    ],
+    "index": 0
+   },
+   {
+    "text": ": BIG win",
+    "box": [
+     28,
+     3,
+     114,
+     27
+    ],
+    "size": 17,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "left",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": ": BIG win",
+    "box": [
+     29,
+     3,
+     113,
+     27
+    ],
+    "size": 17,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "left",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "text": ": REG win",
+    "box": [
+     156,
+     3,
+     251,
+     27
+    ],
+    "size": 17,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "left",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": ": REG win",
+    "box": [
+     157,
+     3,
+     250,
+     27
+    ],
+    "size": 17,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "left",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   },
+   {
+    "fill": [
+     0,
+     32,
+     256,
+     64
+    ],
+    "index": 0
+   },
+   {
+    "text": "Only in-order stops, bonus pending",
+    "box": [
+     5,
+     35,
+     236,
+     63
+    ],
+    "size": 15,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "left",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "Only in-order stops, bonus pending",
+    "box": [
+     6,
+     35,
+     235,
+     63
+    ],
+    "size": 15,
+    "color": [
+     246,
+     240,
+     215
+    ],
+    "align": "left",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "GAME_MS",
+  "pic": "MP1202.TM2",
+  "note": "mission result labels (successful games / aim success rate)",
+  "ops": [
+   {
+    "fill": [
+     24,
+     0,
+     232,
+     40
+    ],
+    "index": 0
+   },
+   {
+    "text": "SUCCESSES",
+    "box": [
+     30,
+     1,
+     226,
+     33
+    ],
+    "size": 28,
+    "color": [
+     244,
+     244,
+     244
+    ],
+    "align": "center",
+    "outline": [
+     244,
+     244,
+     244
+    ],
+    "ow": 4
+   },
+   {
+    "text": "SUCCESSES",
+    "box": [
+     30,
+     1,
+     226,
+     33
+    ],
+    "size": 28,
+    "color": [
+     230,
+     100,
+     10
+    ],
+    "align": "center",
+    "outline": [
+     32,
+     32,
+     32
+    ],
+    "ow": 2
+   },
+   {
+    "text": "SUCCESSES",
+    "box": [
+     30,
+     9,
+     226,
+     25
+    ],
+    "size": 28,
+    "color": [
+     245,
+     150,
+     20
+    ],
+    "align": "center"
+   },
+   {
+    "text": "SUCCESSES",
+    "box": [
+     30,
+     14,
+     226,
+     20
+    ],
+    "size": 28,
+    "color": [
+     250,
+     210,
+     50
+    ],
+    "align": "center"
+   },
+   {
+    "fill": [
+     22,
+     40,
+     234,
+     80
+    ],
+    "index": 0
+   },
+   {
+    "text": "SUCCESS RATE",
+    "box": [
+     28,
+     41,
+     228,
+     71
+    ],
+    "size": 28,
+    "color": [
+     244,
+     244,
+     244
+    ],
+    "align": "center",
+    "outline": [
+     244,
+     244,
+     244
+    ],
+    "ow": 4
+   },
+   {
+    "text": "SUCCESS RATE",
+    "box": [
+     29,
+     41,
+     226,
+     71
+    ],
+    "size": 28,
+    "color": [
+     230,
+     100,
+     10
+    ],
+    "align": "center",
+    "outline": [
+     32,
+     32,
+     32
+    ],
+    "ow": 2
+   },
+   {
+    "text": "SUCCESS RATE",
+    "box": [
+     31,
+     48,
+     224,
+     64
+    ],
+    "size": 28,
+    "color": [
+     245,
+     150,
+     20
+    ],
+    "align": "center"
+   },
+   {
+    "text": "SUCCESS RATE",
+    "box": [
+     31,
+     53,
+     224,
+     59
+    ],
+    "size": 28,
+    "color": [
+     250,
+     210,
+     50
+    ],
+    "align": "center"
+   }
+  ]
+ },
+ {
+  "arc": "GAME_MS",
+  "pic": "MP1303.TM2",
+  "note": "mission text: [N] games to win / [M] medals! (numbers drawn before each line)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     256,
+     30
+    ],
+    "index": 0
+   },
+   {
+    "fill": [
+     0,
+     30,
+     256,
+     60
+    ],
+    "index": 0
+   },
+   {
+    "text": "games to win",
+    "box": [
+     3,
+     2,
+     120,
+     28
+    ],
+    "size": 20,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left",
+    "outline": [
+     8,
+     8,
+     8
+    ],
+    "ow": 1
+   },
+   {
+    "text": "medals!",
+    "box": [
+     4,
+     32,
+     192,
+     54
+    ],
+    "size": 20,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left",
+    "outline": [
+     8,
+     8,
+     8
+    ],
+    "ow": 1
+   }
+  ]
+ },
+ {
+  "arc": "GAME_MS",
+  "pic": "MP1304.TM2",
+  "note": "mission text; Berg Katse in red as in the original",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     256,
+     30
+    ],
+    "index": 0
+   },
+   {
+    "fill": [
+     0,
+     30,
+     256,
+     60
+    ],
+    "index": 0
+   },
+   {
+    "text": "Hit all the set aims",
+    "box": [
+     2,
+     3,
+     254,
+     23
+    ],
+    "size": 20,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left",
+    "outline": [
+     8,
+     8,
+     8
+    ],
+    "ow": 1
+   },
+   {
+    "text": "to defeat",
+    "box": [
+     16,
+     33,
+     112,
+     53
+    ],
+    "size": 20,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "right",
+    "outline": [
+     8,
+     8,
+     8
+    ],
+    "ow": 1
+   },
+   {
+    "text": "Berg Katse!",
+    "box": [
+     118,
+     33,
+     239,
+     57
+    ],
+    "size": 20,
+    "color": [
+     248,
+     0,
+     0
+    ],
+    "align": "left",
+    "outline": [
+     56,
+     0,
+     0
+    ],
+    "ow": 1
+   }
+  ]
+ },
+ {
+  "arc": "GAME_MS",
+  "pic": "MP1306.TM2",
+  "note": "mission text: ... / [N] sec to line up! (number drawn before line 2)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     256,
+     30
+    ],
+    "index": 0
+   },
+   {
+    "fill": [
+     0,
+     30,
+     256,
+     60
+    ],
+    "index": 0
+   },
+   {
+    "text": "Memorize the set symbols",
+    "box": [
+     2,
+     1,
+     252,
+     29
+    ],
+    "size": 20,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left",
+    "outline": [
+     8,
+     8,
+     8
+    ],
+    "ow": 1
+   },
+   {
+    "text": "sec to line up!",
+    "box": [
+     4,
+     32,
+     179,
+     58
+    ],
+    "size": 20,
+    "color": [
+     248,
+     248,
+     248
+    ],
+    "align": "left",
+    "outline": [
+     8,
+     8,
+     8
+    ],
+    "ow": 1
+   }
+  ]
+ },
+ {
+  "arc": "GAME_MS",
+  "pic": "MP1600.TM2",
+  "note": "mission complete / mission failed banners",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     256,
+     60
+    ],
+    "index": 255
+   },
+   {
+    "text": "MISSION COMPLETE",
+    "box": [
+     2,
+     2,
+     254,
+     50
+    ],
+    "size": 34,
+    "color": [
+     254,
+     254,
+     254
+    ],
+    "align": "center",
+    "outline": [
+     254,
+     254,
+     254
+    ],
+    "ow": 4
+   },
+   {
+    "text": "MISSION COMPLETE",
+    "box": [
+     3,
+     2,
+     252,
+     50
+    ],
+    "size": 34,
+    "color": [
+     200,
+     10,
+     2
+    ],
+    "align": "center",
+    "outline": [
+     50,
+     2,
+     6
+    ],
+    "ow": 2
+   },
+   {
+    "text": "MISSION COMPLETE",
+    "box": [
+     4,
+     16,
+     251,
+     36
+    ],
+    "size": 34,
+    "color": [
+     235,
+     50,
+     8
+    ],
+    "align": "center"
+   },
+   {
+    "text": "MISSION COMPLETE",
+    "box": [
+     4,
+     19,
+     251,
+     33
+    ],
+    "size": 34,
+    "color": [
+     250,
+     110,
+     15
+    ],
+    "align": "center"
+   },
+   {
+    "text": "MISSION COMPLETE",
+    "box": [
+     4,
+     21,
+     251,
+     31
+    ],
+    "size": 34,
+    "color": [
+     254,
+     160,
+     20
+    ],
+    "align": "center"
+   },
+   {
+    "text": "MISSION COMPLETE",
+    "box": [
+     4,
+     24,
+     251,
+     28
+    ],
+    "size": 34,
+    "color": [
+     254,
+     210,
+     30
+    ],
+    "align": "center"
+   },
+   {
+    "fill": [
+     0,
+     60,
+     256,
+     120
+    ],
+    "index": 255
+   },
+   {
+    "text": "MISSION FAILED",
+    "box": [
+     2,
+     62,
+     254,
+     110
+    ],
+    "size": 34,
+    "color": [
+     254,
+     254,
+     254
+    ],
+    "align": "center",
+    "outline": [
+     254,
+     254,
+     254
+    ],
+    "ow": 4
+   },
+   {
+    "text": "MISSION FAILED",
+    "box": [
+     3,
+     62,
+     252,
+     110
+    ],
+    "size": 34,
+    "color": [
+     200,
+     10,
+     2
+    ],
+    "align": "center",
+    "outline": [
+     50,
+     2,
+     6
+    ],
+    "ow": 2
+   },
+   {
+    "text": "MISSION FAILED",
+    "box": [
+     5,
+     76,
+     251,
+     96
+    ],
+    "size": 34,
+    "color": [
+     235,
+     50,
+     8
+    ],
+    "align": "center"
+   },
+   {
+    "text": "MISSION FAILED",
+    "box": [
+     5,
+     79,
+     251,
+     93
+    ],
+    "size": 34,
+    "color": [
+     250,
+     110,
+     15
+    ],
+    "align": "center"
+   },
+   {
+    "text": "MISSION FAILED",
+    "box": [
+     5,
+     81,
+     251,
+     91
+    ],
+    "size": 34,
+    "color": [
+     254,
+     160,
+     20
+    ],
+    "align": "center"
+   },
+   {
+    "text": "MISSION FAILED",
+    "box": [
+     5,
+     84,
+     251,
+     88
+    ],
+    "size": 34,
+    "color": [
+     254,
+     210,
+     30
+    ],
+    "align": "center"
+   }
+  ]
+ },
+ {
+  "arc": "GAME_MS",
+  "pic": "MP1602.TM2",
+  "note": "retry / quit",
+  "ops": [
+   {
+    "fill": [
+     2,
+     0,
+     126,
+     48
+    ],
+    "index": 0
+   },
+   {
+    "text": "RETRY",
+    "box": [
+     8,
+     5,
+     121,
+     37
+    ],
+    "size": 30,
+    "color": [
+     254,
+     254,
+     254
+    ],
+    "align": "center",
+    "outline": [
+     255,
+     255,
+     255
+    ],
+    "ow": 4
+   },
+   {
+    "text": "RETRY",
+    "box": [
+     10,
+     5,
+     119,
+     37
+    ],
+    "size": 30,
+    "color": [
+     4,
+     63,
+     140
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     102
+    ],
+    "ow": 2
+   },
+   {
+    "text": "RETRY",
+    "box": [
+     12,
+     13,
+     117,
+     29
+    ],
+    "size": 30,
+    "color": [
+     9,
+     126,
+     230
+    ],
+    "align": "center"
+   },
+   {
+    "text": "RETRY",
+    "box": [
+     12,
+     17,
+     117,
+     25
+    ],
+    "size": 30,
+    "color": [
+     18,
+     254,
+     254
+    ],
+    "align": "center"
+   },
+   {
+    "fill": [
+     2,
+     48,
+     126,
+     96
+    ],
+    "index": 0
+   },
+   {
+    "text": "QUIT",
+    "box": [
+     24,
+     51,
+     101,
+     91
+    ],
+    "size": 30,
+    "color": [
+     254,
+     254,
+     254
+    ],
+    "align": "center",
+    "outline": [
+     255,
+     255,
+     255
+    ],
+    "ow": 4
+   },
+   {
+    "text": "QUIT",
+    "box": [
+     25,
+     51,
+     99,
+     91
+    ],
+    "size": 30,
+    "color": [
+     4,
+     63,
+     140
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     102
+    ],
+    "ow": 2
+   },
+   {
+    "text": "QUIT",
+    "box": [
+     27,
+     62,
+     97,
+     80
+    ],
+    "size": 30,
+    "color": [
+     9,
+     126,
+     230
+    ],
+    "align": "center"
+   },
+   {
+    "text": "QUIT",
+    "box": [
+     27,
+     66,
+     97,
+     76
+    ],
+    "size": 30,
+    "color": [
+     18,
+     254,
+     254
+    ],
+    "align": "center"
+   }
+  ]
+ },
+ {
+  "arc": "GAME_MS",
+  "pic": "MP1604.TM2",
+  "note": "mission captions (symbols / memorize! / line up! / remember); uniform 80-px full-width rows",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     222,
+     80
+    ],
+    "index": 0
+   },
+   {
+    "text": "SYMBOLS",
+    "box": [
+     9,
+     9,
+     158,
+     61
+    ],
+    "size": 42,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "align": "left",
+    "outline": [
+     255,
+     255,
+     255
+    ],
+    "ow": 5
+   },
+   {
+    "text": "SYMBOLS",
+    "box": [
+     11,
+     9,
+     156,
+     61
+    ],
+    "size": 42,
+    "color": [
+     171,
+     0,
+     0
+    ],
+    "align": "left",
+    "outline": [
+     54,
+     0,
+     9
+    ],
+    "ow": 2
+   },
+   {
+    "text": "SYMBOLS",
+    "box": [
+     12,
+     22,
+     155,
+     48
+    ],
+    "size": 42,
+    "color": [
+     215,
+     40,
+     8
+    ],
+    "align": "left"
+   },
+   {
+    "text": "SYMBOLS",
+    "box": [
+     12,
+     25,
+     155,
+     45
+    ],
+    "size": 42,
+    "color": [
+     240,
+     100,
+     15
+    ],
+    "align": "left"
+   },
+   {
+    "text": "SYMBOLS",
+    "box": [
+     12,
+     29,
+     155,
+     41
+    ],
+    "size": 42,
+    "color": [
+     250,
+     150,
+     25
+    ],
+    "align": "left"
+   },
+   {
+    "text": "SYMBOLS",
+    "box": [
+     12,
+     32,
+     155,
+     38
+    ],
+    "size": 42,
+    "color": [
+     254,
+     205,
+     40
+    ],
+    "align": "left"
+   },
+   {
+    "fill": [
+     0,
+     80,
+     222,
+     160
+    ],
+    "index": 0
+   },
+   {
+    "text": "MEMORIZE!",
+    "box": [
+     7,
+     89,
+     180,
+     143
+    ],
+    "size": 41,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "align": "left",
+    "outline": [
+     255,
+     255,
+     255
+    ],
+    "ow": 5
+   },
+   {
+    "text": "MEMORIZE!",
+    "box": [
+     9,
+     89,
+     178,
+     143
+    ],
+    "size": 41,
+    "color": [
+     171,
+     0,
+     0
+    ],
+    "align": "left",
+    "outline": [
+     54,
+     0,
+     9
+    ],
+    "ow": 2
+   },
+   {
+    "text": "MEMORIZE!",
+    "box": [
+     10,
+     104,
+     177,
+     128
+    ],
+    "size": 41,
+    "color": [
+     215,
+     40,
+     8
+    ],
+    "align": "left"
+   },
+   {
+    "text": "MEMORIZE!",
+    "box": [
+     10,
+     107,
+     177,
+     125
+    ],
+    "size": 41,
+    "color": [
+     240,
+     100,
+     15
+    ],
+    "align": "left"
+   },
+   {
+    "text": "MEMORIZE!",
+    "box": [
+     10,
+     110,
+     177,
+     122
+    ],
+    "size": 41,
+    "color": [
+     250,
+     150,
+     25
+    ],
+    "align": "left"
+   },
+   {
+    "text": "MEMORIZE!",
+    "box": [
+     10,
+     113,
+     177,
+     119
+    ],
+    "size": 41,
+    "color": [
+     254,
+     205,
+     40
+    ],
+    "align": "left"
+   },
+   {
+    "fill": [
+     0,
+     160,
+     222,
+     240
+    ],
+    "index": 0
+   },
+   {
+    "text": "LINE UP!",
+    "box": [
+     7,
+     169,
+     180,
+     221
+    ],
+    "size": 44,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "align": "left",
+    "outline": [
+     255,
+     255,
+     255
+    ],
+    "ow": 5
+   },
+   {
+    "text": "LINE UP!",
+    "box": [
+     9,
+     169,
+     177,
+     221
+    ],
+    "size": 44,
+    "color": [
+     171,
+     0,
+     0
+    ],
+    "align": "left",
+    "outline": [
+     54,
+     0,
+     9
+    ],
+    "ow": 2
+   },
+   {
+    "text": "LINE UP!",
+    "box": [
+     11,
+     182,
+     176,
+     208
+    ],
+    "size": 44,
+    "color": [
+     215,
+     40,
+     8
+    ],
+    "align": "left"
+   },
+   {
+    "text": "LINE UP!",
+    "box": [
+     11,
+     185,
+     176,
+     205
+    ],
+    "size": 44,
+    "color": [
+     240,
+     100,
+     15
+    ],
+    "align": "left"
+   },
+   {
+    "text": "LINE UP!",
+    "box": [
+     11,
+     188,
+     176,
+     202
+    ],
+    "size": 44,
+    "color": [
+     250,
+     150,
+     25
+    ],
+    "align": "left"
+   },
+   {
+    "text": "LINE UP!",
+    "box": [
+     11,
+     192,
+     176,
+     198
+    ],
+    "size": 44,
+    "color": [
+     254,
+     205,
+     40
+    ],
+    "align": "left"
+   },
+   {
+    "fill": [
+     0,
+     240,
+     222,
+     320
+    ],
+    "index": 0
+   },
+   {
+    "text": "REMEMBER",
+    "box": [
+     7,
+     249,
+     200,
+     301
+    ],
+    "size": 44,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "align": "left",
+    "outline": [
+     255,
+     255,
+     255
+    ],
+    "ow": 5
+   },
+   {
+    "text": "REMEMBER",
+    "box": [
+     9,
+     249,
+     198,
+     301
+    ],
+    "size": 44,
+    "color": [
+     171,
+     0,
+     0
+    ],
+    "align": "left",
+    "outline": [
+     54,
+     0,
+     9
+    ],
+    "ow": 2
+   },
+   {
+    "text": "REMEMBER",
+    "box": [
+     10,
+     262,
+     196,
+     288
+    ],
+    "size": 44,
+    "color": [
+     215,
+     40,
+     8
+    ],
+    "align": "left"
+   },
+   {
+    "text": "REMEMBER",
+    "box": [
+     10,
+     265,
+     196,
+     285
+    ],
+    "size": 44,
+    "color": [
+     240,
+     100,
+     15
+    ],
+    "align": "left"
+   },
+   {
+    "text": "REMEMBER",
+    "box": [
+     10,
+     269,
+     196,
+     281
+    ],
+    "size": 44,
+    "color": [
+     250,
+     150,
+     25
+    ],
+    "align": "left"
+   },
+   {
+    "text": "REMEMBER",
+    "box": [
+     10,
+     272,
+     196,
+     278
+    ],
+    "size": 44,
+    "color": [
+     254,
+     205,
+     40
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "GAME_DM",
+  "pic": "DEMO_FONT.TM2",
+  "note": "one whole caption 'demo play in progress' (not a character set)",
+  "ops": [
+   {
+    "fill": [
+     28,
+     0,
+     232,
+     40
+    ],
+    "index": 0
+   },
+   {
+    "text": "DEMO PLAY",
+    "box": [
+     34,
+     1,
+     226,
+     33
+    ],
+    "size": 30,
+    "color": [
+     144,
+     43,
+     0
+    ],
+    "align": "center",
+    "outline": [
+     49,
+     62,
+     102
+    ],
+    "ow": 5
+   },
+   {
+    "text": "DEMO PLAY",
+    "box": [
+     36,
+     1,
+     224,
+     33
+    ],
+    "size": 30,
+    "color": [
+     144,
+     43,
+     0
+    ],
+    "align": "center",
+    "outline": [
+     115,
+     146,
+     244
+    ],
+    "ow": 3
+   },
+   {
+    "text": "DEMO PLAY",
+    "box": [
+     37,
+     1,
+     222,
+     33
+    ],
+    "size": 30,
+    "color": [
+     210,
+     80,
+     10
+    ],
+    "align": "center",
+    "outline": [
+     47,
+     14,
+     0
+    ],
+    "ow": 1
+   },
+   {
+    "text": "DEMO PLAY",
+    "box": [
+     38,
+     8,
+     221,
+     26
+    ],
+    "size": 30,
+    "color": [
+     240,
+     120,
+     20
+    ],
+    "align": "center"
+   },
+   {
+    "text": "DEMO PLAY",
+    "box": [
+     38,
+     13,
+     221,
+     21
+    ],
+    "size": 30,
+    "color": [
+     254,
+     180,
+     40
+    ],
+    "align": "center"
+   }
+  ]
+ },
+ {
+  "arc": "GAME_DM",
+  "pic": "MP_04_A.TM2",
+  "note": "gallery item titles",
+  "ops": [
+   {
+    "fill": [
+     4,
+     0,
+     220,
+     40
+    ],
+    "index": 0
+   },
+   {
+    "text": "Brochure Images",
+    "box": [
+     37,
+     1,
+     187,
+     39
+    ],
+    "size": 24,
+    "color": [
+     253,
+     0,
+     0
+    ],
+    "align": "center",
+    "outline": [
+     60,
+     70,
+     110
+    ],
+    "ow": 4
+   },
+   {
+    "text": "Brochure Images",
+    "box": [
+     38,
+     1,
+     185,
+     39
+    ],
+    "size": 24,
+    "color": [
+     255,
+     230,
+     60
+    ],
+    "align": "center",
+    "outline": [
+     253,
+     0,
+     0
+    ],
+    "ow": 2
+   },
+   {
+    "text": "Brochure Images",
+    "box": [
+     39,
+     15,
+     184,
+     25
+    ],
+    "size": 24,
+    "color": [
+     255,
+     250,
+     200
+    ],
+    "align": "center"
+   },
+   {
+    "fill": [
+     4,
+     40,
+     220,
+     80
+    ],
+    "index": 0
+   },
+   {
+    "text": "Character Images",
+    "box": [
+     7,
+     41,
+     217,
+     79
+    ],
+    "size": 27,
+    "color": [
+     253,
+     0,
+     0
+    ],
+    "align": "center",
+    "outline": [
+     60,
+     70,
+     110
+    ],
+    "ow": 4
+   },
+   {
+    "text": "Character Images",
+    "box": [
+     8,
+     41,
+     215,
+     79
+    ],
+    "size": 27,
+    "color": [
+     255,
+     230,
+     60
+    ],
+    "align": "center",
+    "outline": [
+     253,
+     0,
+     0
+    ],
+    "ow": 2
+   },
+   {
+    "text": "Character Images",
+    "box": [
+     10,
+     55,
+     214,
+     65
+    ],
+    "size": 27,
+    "color": [
+     255,
+     250,
+     200
+    ],
+    "align": "center"
+   },
+   {
+    "fill": [
+     4,
+     80,
+     220,
+     120
+    ],
+    "index": 0
+   },
+   {
+    "text": "Music",
+    "box": [
+     52,
+     81,
+     172,
+     113
+    ],
+    "size": 27,
+    "color": [
+     253,
+     0,
+     0
+    ],
+    "align": "center",
+    "outline": [
+     60,
+     70,
+     110
+    ],
+    "ow": 4
+   },
+   {
+    "text": "Music",
+    "box": [
+     52,
+     81,
+     172,
+     113
+    ],
+    "size": 27,
+    "color": [
+     255,
+     230,
+     60
+    ],
+    "align": "center",
+    "outline": [
+     253,
+     0,
+     0
+    ],
+    "ow": 2
+   },
+   {
+    "text": "Music",
+    "box": [
+     52,
+     93,
+     172,
+     101
+    ],
+    "size": 27,
+    "color": [
+     255,
+     250,
+     200
+    ],
+    "align": "center"
+   },
+   {
+    "fill": [
+     4,
+     120,
+     220,
+     160
+    ],
+    "index": 0
+   },
+   {
+    "text": "Screen Effects",
+    "box": [
+     51,
+     121,
+     173,
+     153
+    ],
+    "size": 23,
+    "color": [
+     253,
+     0,
+     0
+    ],
+    "align": "center",
+    "outline": [
+     60,
+     70,
+     110
+    ],
+    "ow": 4
+   },
+   {
+    "text": "Screen Effects",
+    "box": [
+     52,
+     121,
+     171,
+     153
+    ],
+    "size": 23,
+    "color": [
+     255,
+     230,
+     60
+    ],
+    "align": "center",
+    "outline": [
+     253,
+     0,
+     0
+    ],
+    "ow": 2
+   },
+   {
+    "text": "Screen Effects",
+    "box": [
+     53,
+     133,
+     170,
+     141
+    ],
+    "size": 23,
+    "color": [
+     255,
+     250,
+     200
+    ],
+    "align": "center"
+   }
+  ]
+ },
+ {
+  "arc": "GAME_MN",
+  "pic": "OP03.TM2",
+  "note": "number font (data panel): 天国/通常/特殊 -> HEA|VEN NOR|MAL SPE|CIAL over their two cells, 円 ¥, 枚 MED, 回 x; digits and symbols kept",
+  "ops": [
+   {
+    "fill": [
+     61,
+     26,
+     79,
+     47
+    ],
+    "index": 0
+   },
+   {
+    "text": "HEA",
+    "box": [
+     63,
+     26,
+     79,
+     44
+    ],
+    "size": 13,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "outline": [
+     54,
+     22,
+     97
+    ],
+    "ow": 1
+   },
+   {
+    "fill": [
+     82,
+     26,
+     98,
+     47
+    ],
+    "index": 0
+   },
+   {
+    "text": "VEN",
+    "box": [
+     82,
+     26,
+     98,
+     44
+    ],
+    "size": 13,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "outline": [
+     54,
+     22,
+     97
+    ],
+    "ow": 1
+   },
+   {
+    "fill": [
+     101,
+     26,
+     119,
+     47
+    ],
+    "index": 0
+   },
+   {
+    "text": "NOR",
+    "box": [
+     102,
+     26,
+     119,
+     44
+    ],
+    "size": 13,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "outline": [
+     54,
+     22,
+     97
+    ],
+    "ow": 1
+   },
+   {
+    "fill": [
+     121,
+     25,
+     138,
+     47
+    ],
+    "index": 0
+   },
+   {
+    "text": "MAL",
+    "box": [
+     121,
+     25,
+     138,
+     45
+    ],
+    "size": 13,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "outline": [
+     54,
+     22,
+     97
+    ],
+    "ow": 1
+   },
+   {
+    "fill": [
+     141,
+     25,
+     159,
+     47
+    ],
+    "index": 0
+   },
+   {
+    "text": "SPE",
+    "box": [
+     143,
+     25,
+     159,
+     45
+    ],
+    "size": 13,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "outline": [
+     54,
+     22,
+     97
+    ],
+    "ow": 1
+   },
+   {
+    "fill": [
+     161,
+     25,
+     179,
+     47
+    ],
+    "index": 0
+   },
+   {
+    "text": "CIAL",
+    "box": [
+     161,
+     25,
+     179,
+     45
+    ],
+    "size": 13,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "outline": [
+     54,
+     22,
+     97
+    ],
+    "ow": 1
+   },
+   {
+    "fill": [
+     182,
+     26,
+     198,
+     47
+    ],
+    "index": 0
+   },
+   {
+    "text": "¥",
+    "box": [
+     183,
+     26,
+     197,
+     42
+    ],
+    "size": 17,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "outline": [
+     54,
+     22,
+     97
+    ],
+    "ow": 1
+   },
+   {
+    "fill": [
+     201,
+     25,
+     219,
+     47
+    ],
+    "index": 0
+   },
+   {
+    "text": "MED",
+    "box": [
+     201,
+     25,
+     219,
+     45
+    ],
+    "size": 13,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "outline": [
+     54,
+     22,
+     97
+    ],
+    "ow": 1
+   },
+   {
+    "fill": [
+     222,
+     26,
+     238,
+     47
+    ],
+    "index": 0
+   },
+   {
+    "text": "x",
+    "box": [
+     223,
+     26,
+     236,
+     46
+    ],
+    "size": 17,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "outline": [
+     54,
+     22,
+     97
+    ],
+    "ow": 1
+   }
+  ]
+ },
+ {
+  "arc": "GAME_MS",
+  "pic": "OP03.TM2",
+  "note": "number font (data panel): 天国/通常/特殊 -> HEA|VEN NOR|MAL SPE|CIAL over their two cells, 円 ¥, 枚 MED, 回 x; digits and symbols kept",
+  "ops": [
+   {
+    "fill": [
+     61,
+     26,
+     79,
+     47
+    ],
+    "index": 0
+   },
+   {
+    "text": "HEA",
+    "box": [
+     63,
+     26,
+     79,
+     44
+    ],
+    "size": 13,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "outline": [
+     54,
+     22,
+     97
+    ],
+    "ow": 1
+   },
+   {
+    "fill": [
+     82,
+     26,
+     98,
+     47
+    ],
+    "index": 0
+   },
+   {
+    "text": "VEN",
+    "box": [
+     82,
+     26,
+     98,
+     44
+    ],
+    "size": 13,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "outline": [
+     54,
+     22,
+     97
+    ],
+    "ow": 1
+   },
+   {
+    "fill": [
+     101,
+     26,
+     119,
+     47
+    ],
+    "index": 0
+   },
+   {
+    "text": "NOR",
+    "box": [
+     102,
+     26,
+     119,
+     44
+    ],
+    "size": 13,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "outline": [
+     54,
+     22,
+     97
+    ],
+    "ow": 1
+   },
+   {
+    "fill": [
+     121,
+     25,
+     138,
+     47
+    ],
+    "index": 0
+   },
+   {
+    "text": "MAL",
+    "box": [
+     121,
+     25,
+     138,
+     45
+    ],
+    "size": 13,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "outline": [
+     54,
+     22,
+     97
+    ],
+    "ow": 1
+   },
+   {
+    "fill": [
+     141,
+     25,
+     159,
+     47
+    ],
+    "index": 0
+   },
+   {
+    "text": "SPE",
+    "box": [
+     143,
+     25,
+     159,
+     45
+    ],
+    "size": 13,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "outline": [
+     54,
+     22,
+     97
+    ],
+    "ow": 1
+   },
+   {
+    "fill": [
+     161,
+     25,
+     179,
+     47
+    ],
+    "index": 0
+   },
+   {
+    "text": "CIAL",
+    "box": [
+     161,
+     25,
+     179,
+     45
+    ],
+    "size": 13,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "outline": [
+     54,
+     22,
+     97
+    ],
+    "ow": 1
+   },
+   {
+    "fill": [
+     182,
+     26,
+     198,
+     47
+    ],
+    "index": 0
+   },
+   {
+    "text": "¥",
+    "box": [
+     183,
+     26,
+     197,
+     42
+    ],
+    "size": 17,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "outline": [
+     54,
+     22,
+     97
+    ],
+    "ow": 1
+   },
+   {
+    "fill": [
+     201,
+     25,
+     219,
+     47
+    ],
+    "index": 0
+   },
+   {
+    "text": "MED",
+    "box": [
+     201,
+     25,
+     219,
+     45
+    ],
+    "size": 13,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "outline": [
+     54,
+     22,
+     97
+    ],
+    "ow": 1
+   },
+   {
+    "fill": [
+     222,
+     26,
+     238,
+     47
+    ],
+    "index": 0
+   },
+   {
+    "text": "x",
+    "box": [
+     223,
+     26,
+     236,
+     46
+    ],
+    "size": 17,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "outline": [
+     54,
+     22,
+     97
+    ],
+    "ow": 1
+   }
+  ]
+ },
+ {
+  "arc": "GAME_MN",
+  "pic": "PP0800.TM2",
+  "note": "number font (blue glow): 天国 -> HEA|VEN over its two cells, 回 x, 円 ¥, 枚 MED; rest kept",
+  "ops": [
+   {
+    "fill": [
+     0,
+     32,
+     40,
+     64
+    ],
+    "index": 0
+   },
+   {
+    "fill": [
+     160,
+     32,
+     220,
+     64
+    ],
+    "index": 0
+   },
+   {
+    "fill": [
+     2,
+     35,
+     18,
+     63
+    ],
+    "index": 0
+   },
+   {
+    "text": "HEA",
+    "box": [
+     2,
+     35,
+     18,
+     59
+    ],
+    "size": 15,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "HEA",
+    "box": [
+     3,
+     35,
+     17,
+     59
+    ],
+    "size": 15,
+    "color": [
+     252,
+     238,
+     213
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 1
+   },
+   {
+    "fill": [
+     22,
+     35,
+     38,
+     63
+    ],
+    "index": 0
+   },
+   {
+    "text": "VEN",
+    "box": [
+     22,
+     35,
+     38,
+     59
+    ],
+    "size": 15,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "VEN",
+    "box": [
+     23,
+     35,
+     37,
+     59
+    ],
+    "size": 15,
+    "color": [
+     252,
+     238,
+     213
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 1
+   },
+   {
+    "fill": [
+     181,
+     36,
+     199,
+     61
+    ],
+    "index": 0
+   },
+   {
+    "text": "¥",
+    "box": [
+     181,
+     36,
+     199,
+     56
+    ],
+    "size": 19,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "¥",
+    "box": [
+     183,
+     36,
+     197,
+     56
+    ],
+    "size": 19,
+    "color": [
+     252,
+     238,
+     213
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 1
+   },
+   {
+    "fill": [
+     201,
+     34,
+     219,
+     63
+    ],
+    "index": 0
+   },
+   {
+    "text": "MED",
+    "box": [
+     201,
+     34,
+     219,
+     58
+    ],
+    "size": 15,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "MED",
+    "box": [
+     202,
+     34,
+     218,
+     58
+    ],
+    "size": 15,
+    "color": [
+     252,
+     238,
+     213
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 1
+   },
+   {
+    "fill": [
+     161,
+     36,
+     179,
+     61
+    ],
+    "index": 0
+   },
+   {
+    "text": "x",
+    "box": [
+     161,
+     36,
+     179,
+     60
+    ],
+    "size": 19,
+    "color": [
+     0,
+     31,
+     228
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     57
+    ],
+    "ow": 3
+   },
+   {
+    "text": "x",
+    "box": [
+     163,
+     36,
+     177,
+     60
+    ],
+    "size": 19,
+    "color": [
+     252,
+     238,
+     213
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     31,
+     228
+    ],
+    "ow": 1
+   }
+  ]
+ },
+ {
+  "arc": "GAME_MS",
+  "pic": "MP1204.TM2",
+  "note": "big red number font: 天国 -> HEA|VEN over its two cells, 回 x, 円 ¥, 枚 MED; rest kept",
+  "ops": [
+   {
+    "fill": [
+     3,
+     97,
+     45,
+     143
+    ],
+    "index": 0
+   },
+   {
+    "text": "HEA",
+    "box": [
+     5,
+     97,
+     45,
+     137
+    ],
+    "size": 30,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "outline": [
+     255,
+     255,
+     255
+    ],
+    "ow": 3
+   },
+   {
+    "text": "HEA",
+    "box": [
+     5,
+     97,
+     44,
+     137
+    ],
+    "size": 30,
+    "color": [
+     214,
+     0,
+     0
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     0
+    ],
+    "ow": 2
+   },
+   {
+    "text": "HEA",
+    "box": [
+     6,
+     109,
+     43,
+     125
+    ],
+    "size": 30,
+    "color": [
+     236,
+     40,
+     40
+    ],
+    "align": "center"
+   },
+   {
+    "text": "HEA",
+    "box": [
+     6,
+     111,
+     43,
+     123
+    ],
+    "size": 30,
+    "color": [
+     246,
+     110,
+     110
+    ],
+    "align": "center"
+   },
+   {
+    "text": "HEA",
+    "box": [
+     6,
+     113,
+     43,
+     121
+    ],
+    "size": 30,
+    "color": [
+     252,
+     175,
+     175
+    ],
+    "align": "center"
+   },
+   {
+    "text": "HEA",
+    "box": [
+     6,
+     115,
+     43,
+     119
+    ],
+    "size": 30,
+    "color": [
+     255,
+     235,
+     235
+    ],
+    "align": "center"
+   },
+   {
+    "fill": [
+     52,
+     97,
+     92,
+     143
+    ],
+    "index": 0
+   },
+   {
+    "text": "VEN",
+    "box": [
+     52,
+     97,
+     92,
+     137
+    ],
+    "size": 30,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "outline": [
+     255,
+     255,
+     255
+    ],
+    "ow": 3
+   },
+   {
+    "text": "VEN",
+    "box": [
+     52,
+     97,
+     91,
+     137
+    ],
+    "size": 30,
+    "color": [
+     214,
+     0,
+     0
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     0
+    ],
+    "ow": 2
+   },
+   {
+    "text": "VEN",
+    "box": [
+     53,
+     109,
+     90,
+     125
+    ],
+    "size": 30,
+    "color": [
+     236,
+     40,
+     40
+    ],
+    "align": "center"
+   },
+   {
+    "text": "VEN",
+    "box": [
+     53,
+     111,
+     90,
+     123
+    ],
+    "size": 30,
+    "color": [
+     246,
+     110,
+     110
+    ],
+    "align": "center"
+   },
+   {
+    "text": "VEN",
+    "box": [
+     53,
+     113,
+     90,
+     121
+    ],
+    "size": 30,
+    "color": [
+     252,
+     175,
+     175
+    ],
+    "align": "center"
+   },
+   {
+    "text": "VEN",
+    "box": [
+     53,
+     115,
+     90,
+     119
+    ],
+    "size": 30,
+    "color": [
+     255,
+     235,
+     235
+    ],
+    "align": "center"
+   },
+   {
+    "fill": [
+     148,
+     145,
+     188,
+     191
+    ],
+    "index": 0
+   },
+   {
+    "text": "¥",
+    "box": [
+     151,
+     145,
+     184,
+     183
+    ],
+    "size": 38,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "outline": [
+     255,
+     255,
+     255
+    ],
+    "ow": 3
+   },
+   {
+    "text": "¥",
+    "box": [
+     151,
+     145,
+     184,
+     183
+    ],
+    "size": 38,
+    "color": [
+     214,
+     0,
+     0
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     0
+    ],
+    "ow": 2
+   },
+   {
+    "text": "¥",
+    "box": [
+     151,
+     154,
+     184,
+     174
+    ],
+    "size": 38,
+    "color": [
+     236,
+     40,
+     40
+    ],
+    "align": "center"
+   },
+   {
+    "text": "¥",
+    "box": [
+     151,
+     157,
+     184,
+     171
+    ],
+    "size": 38,
+    "color": [
+     246,
+     110,
+     110
+    ],
+    "align": "center"
+   },
+   {
+    "text": "¥",
+    "box": [
+     151,
+     160,
+     184,
+     168
+    ],
+    "size": 38,
+    "color": [
+     252,
+     175,
+     175
+    ],
+    "align": "center"
+   },
+   {
+    "text": "¥",
+    "box": [
+     151,
+     162,
+     184,
+     166
+    ],
+    "size": 38,
+    "color": [
+     255,
+     235,
+     235
+    ],
+    "align": "center"
+   },
+   {
+    "fill": [
+     194,
+     144,
+     238,
+     191
+    ],
+    "index": 0
+   },
+   {
+    "text": "MED",
+    "box": [
+     194,
+     144,
+     238,
+     184
+    ],
+    "size": 30,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "outline": [
+     255,
+     255,
+     255
+    ],
+    "ow": 3
+   },
+   {
+    "text": "MED",
+    "box": [
+     194,
+     144,
+     237,
+     184
+    ],
+    "size": 30,
+    "color": [
+     214,
+     0,
+     0
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     0
+    ],
+    "ow": 2
+   },
+   {
+    "text": "MED",
+    "box": [
+     195,
+     156,
+     236,
+     172
+    ],
+    "size": 30,
+    "color": [
+     236,
+     40,
+     40
+    ],
+    "align": "center"
+   },
+   {
+    "text": "MED",
+    "box": [
+     195,
+     158,
+     236,
+     170
+    ],
+    "size": 30,
+    "color": [
+     246,
+     110,
+     110
+    ],
+    "align": "center"
+   },
+   {
+    "text": "MED",
+    "box": [
+     195,
+     160,
+     236,
+     168
+    ],
+    "size": 30,
+    "color": [
+     252,
+     175,
+     175
+    ],
+    "align": "center"
+   },
+   {
+    "text": "MED",
+    "box": [
+     195,
+     162,
+     236,
+     166
+    ],
+    "size": 30,
+    "color": [
+     255,
+     235,
+     235
+    ],
+    "align": "center"
+   },
+   {
+    "fill": [
+     100,
+     145,
+     140,
+     191
+    ],
+    "index": 0
+   },
+   {
+    "text": "x",
+    "box": [
+     104,
+     145,
+     135,
+     189
+    ],
+    "size": 38,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "outline": [
+     255,
+     255,
+     255
+    ],
+    "ow": 3
+   },
+   {
+    "text": "x",
+    "box": [
+     104,
+     145,
+     135,
+     189
+    ],
+    "size": 38,
+    "color": [
+     214,
+     0,
+     0
+    ],
+    "align": "center",
+    "outline": [
+     0,
+     0,
+     0
+    ],
+    "ow": 2
+   },
+   {
+    "text": "x",
+    "box": [
+     104,
+     160,
+     135,
+     174
+    ],
+    "size": 38,
+    "color": [
+     236,
+     40,
+     40
+    ],
+    "align": "center"
+   },
+   {
+    "text": "x",
+    "box": [
+     104,
+     162,
+     135,
+     172
+    ],
+    "size": 38,
+    "color": [
+     246,
+     110,
+     110
+    ],
+    "align": "center"
+   },
+   {
+    "text": "x",
+    "box": [
+     104,
+     164,
+     135,
+     170
+    ],
+    "size": 38,
+    "color": [
+     252,
+     175,
+     175
+    ],
+    "align": "center"
+   },
+   {
+    "text": "x",
+    "box": [
+     104,
+     166,
+     135,
+     168
+    ],
+    "size": 38,
+    "color": [
+     255,
+     235,
+     235
+    ],
+    "align": "center"
+   }
+  ]
+ }
+]

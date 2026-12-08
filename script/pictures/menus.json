@@ -1,0 +1,8366 @@
+[
+{
+"arc": "MENU",
+"pic": "ME0001.TM2",
+"note": "main menu help lines (blue, 24-px rows)",
+"ops": [
+{
+"fill": [
+0,
+0,
+512,
+24
+],
+"index": 0
+},
+{
+"text": "Starts the simulation.",
+"box": [
+7,
+0,
+490,
+24
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+24,
+512,
+48
+],
+"index": 0
+},
+{
+"text": "A mode where you clear the missions you are given.",
+"box": [
+7,
+26,
+490,
+48
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+48,
+512,
+72
+],
+"index": 0
+},
+{
+"text": "Browse a variety of bonus materials.",
+"box": [
+7,
+50,
+490,
+72
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+72,
+512,
+96
+],
+"index": 0
+},
+{
+"text": "Configure the sound, cabinet and controller.",
+"box": [
+7,
+74,
+490,
+96
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+96,
+512,
+120
+],
+"index": 0
+},
+{
+"text": "Save or load your data.",
+"box": [
+7,
+98,
+490,
+120
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+120,
+512,
+144
+],
+"index": 0
+},
+{
+"text": "Returns to the title screen.",
+"box": [
+7,
+120,
+490,
+144
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+}
+]
+},
+{
+"arc": "MENU",
+"pic": "ME0002_A.TM2",
+"note": "strategy mode help lines; row 2 keeps the digit gap x40-60",
+"ops": [
+{
+"fill": [
+0,
+0,
+512,
+24
+],
+"index": 0
+},
+{
+"text": "Starts a new simulation from the beginning.",
+"box": [
+7,
+2,
+490,
+24
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+24,
+512,
+48
+],
+"index": 0
+},
+{
+"text": "Continues the simulation where you left off.",
+"box": [
+7,
+26,
+490,
+48
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+48,
+512,
+72
+],
+"index": 0
+},
+{
+"text": "Setting",
+"box": [
+7,
+48,
+40,
+72
+],
+"size": 13,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"text": ": starts the simulation at this setting.",
+"box": [
+61,
+50,
+490,
+72
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+72,
+512,
+96
+],
+"index": 0
+},
+{
+"text": "Picks a random Setting 1-6 and starts the simulation.",
+"box": [
+7,
+74,
+490,
+96
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+96,
+512,
+120
+],
+"index": 0
+},
+{
+"text": "Starts the simulation with 5x the bonus odds of Setting 6.",
+"box": [
+7,
+98,
+490,
+120
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+}
+]
+},
+{
+"arc": "MENU",
+"pic": "ME0003_A.TM2",
+"note": "mission mode descriptions/rules; number gaps kept (rows 5,7-10 x7-39, row 11 x40-71, row 14 x102-132)",
+"ops": [
+{
+"fill": [
+0,
+0,
+512,
+24
+],
+"index": 0
+},
+{
+"text": "A mission where you memorize the target symbols.",
+"box": [
+7,
+2,
+490,
+24
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+24,
+512,
+48
+],
+"index": 0
+},
+{
+"text": "A mission where you earn a set number of medals.",
+"box": [
+7,
+26,
+490,
+48
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+48,
+512,
+72
+],
+"index": 0
+},
+{
+"text": "A mission where you drain Berg Katse's health in battle.",
+"box": [
+7,
+50,
+490,
+72
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+72,
+512,
+96
+],
+"index": 0
+},
+{
+"text": "When Jun attacks, hit the target symbol to drain Katse's health.",
+"box": [
+7,
+72,
+490,
+96
+],
+"size": 14,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+96,
+512,
+120
+],
+"index": 0
+},
+{
+"text": "When Jun defends, missing the target symbol drains Jun's health.",
+"box": [
+7,
+96,
+490,
+120
+],
+"size": 14,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+120,
+512,
+144
+],
+"index": 0
+},
+{
+"text": "counts to line up the target symbols.",
+"box": [
+42,
+122,
+490,
+144
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+144,
+512,
+168
+],
+"index": 0
+},
+{
+"text": "Earn 1000 medals.",
+"box": [
+7,
+144,
+490,
+168
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+168,
+512,
+192
+],
+"index": 0
+},
+{
+"text": "counts to clear the mission.",
+"box": [
+42,
+168,
+490,
+192
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+192,
+512,
+216
+],
+"index": 0
+},
+{
+"text": "counts to line up the Bell symbols.",
+"box": [
+42,
+194,
+490,
+216
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+216,
+512,
+240
+],
+"index": 0
+},
+{
+"text": "counts to line up the REG symbols.",
+"box": [
+42,
+218,
+490,
+240
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+240,
+512,
+264
+],
+"index": 0
+},
+{
+"text": "counts to line up the BIG symbols.",
+"box": [
+42,
+242,
+490,
+264
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+264,
+512,
+288
+],
+"index": 0
+},
+{
+"text": "Setting",
+"box": [
+7,
+264,
+40,
+288
+],
+"size": 13,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"text": "machine: earn 1000 medals.",
+"box": [
+74,
+264,
+490,
+288
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+288,
+512,
+312
+],
+"index": 0
+},
+{
+"text": "No time limit: line up the target symbols.",
+"box": [
+7,
+290,
+490,
+312
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+312,
+512,
+336
+],
+"index": 0
+},
+{
+"text": "No time limit: clear the mission.",
+"box": [
+7,
+312,
+490,
+336
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+336,
+512,
+360
+],
+"index": 0
+},
+{
+"text": "Symbols:",
+"box": [
+7,
+338,
+101,
+360
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"text": "missing, shown as \"?\".",
+"box": [
+134,
+338,
+490,
+360
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+360,
+512,
+384
+],
+"index": 0
+},
+{
+"text": "Line up the symbols you memorized.",
+"box": [
+7,
+362,
+490,
+384
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+}
+]
+},
+{
+"arc": "MENU",
+"pic": "ME0004_A.TM2",
+"note": "gallery mode help lines",
+"ops": [
+{
+"fill": [
+0,
+0,
+512,
+24
+],
+"index": 0
+},
+{
+"text": "Watch the promotional movies.",
+"box": [
+7,
+2,
+490,
+24
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+24,
+512,
+48
+],
+"index": 0
+},
+{
+"text": "View the brochure images.",
+"box": [
+7,
+26,
+490,
+48
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+48,
+512,
+72
+],
+"index": 0
+},
+{
+"text": "View images of each character.",
+"box": [
+7,
+50,
+490,
+72
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+72,
+512,
+96
+],
+"index": 0
+},
+{
+"text": "Watch each screen effect.",
+"box": [
+7,
+72,
+490,
+96
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+96,
+512,
+120
+],
+"index": 0
+},
+{
+"text": "Listen to the BGM, SE and VOICE.",
+"box": [
+7,
+97,
+490,
+120
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+120,
+512,
+144
+],
+"index": 0
+},
+{
+"text": "Watch the bonus videos.",
+"box": [
+7,
+120,
+490,
+144
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+144,
+512,
+168
+],
+"index": 0
+},
+{
+"text": "Watch the promo movie.",
+"box": [
+7,
+146,
+490,
+168
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+168,
+512,
+192
+],
+"index": 0
+},
+{
+"text": "View images of Ken.",
+"box": [
+7,
+170,
+490,
+192
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+192,
+512,
+216
+],
+"index": 0
+},
+{
+"text": "View images of Joe.",
+"box": [
+7,
+194,
+490,
+216
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+216,
+512,
+240
+],
+"index": 0
+},
+{
+"text": "View images of Jun.",
+"box": [
+7,
+218,
+490,
+240
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+240,
+512,
+264
+],
+"index": 0
+},
+{
+"text": "View images of Jinpei.",
+"box": [
+7,
+242,
+490,
+264
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+264,
+512,
+288
+],
+"index": 0
+},
+{
+"text": "View images of Ryu.",
+"box": [
+7,
+266,
+490,
+288
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+288,
+512,
+312
+],
+"index": 0
+},
+{
+"text": "View other images.",
+"box": [
+7,
+290,
+490,
+312
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+312,
+512,
+336
+],
+"index": 0
+},
+{
+"text": "Watch the Airport Stage screen effect.",
+"box": [
+7,
+314,
+490,
+336
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+336,
+512,
+360
+],
+"index": 0
+},
+{
+"text": "Watch the Jun VS Lady Berg Katse screen effect.",
+"box": [
+7,
+338,
+490,
+360
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+360,
+512,
+384
+],
+"index": 0
+},
+{
+"text": "Watch the Secret Escort screen effect.",
+"box": [
+7,
+360,
+490,
+384
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+384,
+512,
+408
+],
+"index": 0
+},
+{
+"text": "Watch the Fire-Eating Dragon Stage screen effect.",
+"box": [
+7,
+386,
+490,
+408
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+408,
+512,
+432
+],
+"index": 0
+},
+{
+"text": "Watch the movie \"G-3 Off Guard\".",
+"box": [
+7,
+408,
+490,
+432
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+432,
+512,
+456
+],
+"index": 0
+},
+{
+"text": "Watch the movie \"Secret of the Bird Style\".",
+"box": [
+7,
+434,
+490,
+456
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+456,
+512,
+480
+],
+"index": 0
+},
+{
+"text": "Watch the movie \"Jun's Rendezvous Plan\".",
+"box": [
+7,
+458,
+490,
+480
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+480,
+512,
+504
+],
+"index": 0
+},
+{
+"text": "Watch the movie \"Secret of the Crescent Coral Reef\".",
+"box": [
+7,
+480,
+490,
+504
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+504,
+512,
+528
+],
+"index": 0
+},
+{
+"text": "Watch the movie \"Danger! G-1 Targeted\".",
+"box": [
+7,
+506,
+490,
+528
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+528,
+512,
+552
+],
+"index": 0
+},
+{
+"text": "Watch the movie \"Romance Lost in the Night Fog\".",
+"box": [
+7,
+530,
+490,
+552
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+552,
+512,
+576
+],
+"index": 0
+},
+{
+"text": "Watch the staff roll.",
+"box": [
+7,
+552,
+490,
+576
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+576,
+512,
+600
+],
+"index": 0
+},
+{
+"text": "Watch the Gatchaman VS Galactor screen effect.",
+"box": [
+7,
+576,
+490,
+600
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+600,
+512,
+624
+],
+"index": 0
+},
+{
+"text": "Watch the Gatchaman VS Fire-Eating Dragon screen effect.",
+"box": [
+7,
+602,
+490,
+624
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+}
+]
+},
+{
+"arc": "MENU",
+"pic": "ME0005.TM2",
+"note": "options help lines; last row keeps the button-name gap x7-80 (name from ME0009)",
+"ops": [
+{
+"fill": [
+0,
+0,
+512,
+24
+],
+"index": 0
+},
+{
+"text": "Adjust the sound settings.",
+"box": [
+7,
+2,
+490,
+24
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+24,
+512,
+48
+],
+"index": 0
+},
+{
+"text": "Adjust the cabinet display settings.",
+"box": [
+7,
+26,
+490,
+48
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+48,
+512,
+72
+],
+"index": 0
+},
+{
+"text": "Adjust the vibration settings.",
+"box": [
+7,
+50,
+490,
+72
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+72,
+512,
+96
+],
+"index": 0
+},
+{
+"text": "Assign a function to each button.",
+"box": [
+7,
+74,
+490,
+96
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+96,
+512,
+120
+],
+"index": 0
+},
+{
+"text": "Set the sound output.",
+"box": [
+7,
+98,
+490,
+120
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+120,
+512,
+144
+],
+"index": 0
+},
+{
+"text": "Set the BGM volume.",
+"box": [
+7,
+120,
+490,
+144
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+144,
+512,
+168
+],
+"index": 0
+},
+{
+"text": "Set the SE/VOICE volume.",
+"box": [
+7,
+144,
+490,
+168
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+168,
+512,
+192
+],
+"index": 0
+},
+{
+"text": "Set the volume of the medal payout sound.",
+"box": [
+7,
+170,
+490,
+192
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+192,
+512,
+216
+],
+"index": 0
+},
+{
+"text": "Set the brightness of the cabinet.",
+"box": [
+7,
+194,
+490,
+216
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+216,
+512,
+240
+],
+"index": 0
+},
+{
+"text": "Set the brightness of the reels.",
+"box": [
+7,
+218,
+490,
+240
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+240,
+512,
+264
+],
+"index": 0
+},
+{
+"text": "Set the cabinet's surroundings display.",
+"box": [
+7,
+242,
+490,
+264
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+264,
+512,
+288
+],
+"index": 0
+},
+{
+"text": "Set vibration when medals are paid out.",
+"box": [
+7,
+266,
+490,
+288
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+288,
+512,
+312
+],
+"index": 0
+},
+{
+"text": "Set vibration when a bonus is won.",
+"box": [
+7,
+288,
+490,
+312
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+80,
+312,
+512,
+336
+],
+"index": 0
+},
+{
+"text": ": choose its function.",
+"box": [
+81,
+312,
+490,
+336
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+}
+]
+},
+{
+"arc": "MENU",
+"pic": "ME0006.TM2",
+"note": "save/load help lines",
+"ops": [
+{
+"fill": [
+0,
+0,
+512,
+24
+],
+"index": 0
+},
+{
+"text": "Save your data.",
+"box": [
+7,
+2,
+490,
+24
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+24,
+512,
+48
+],
+"index": 0
+},
+{
+"text": "Load your data.",
+"box": [
+7,
+26,
+490,
+48
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+0,
+48,
+512,
+72
+],
+"index": 0
+},
+{
+"text": "Turn autosave on or off.",
+"box": [
+7,
+48,
+490,
+72
+],
+"size": 15,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+}
+]
+},
+{
+"arc": "MENU",
+"pic": "ME0009.TM2",
+"note": "button names; symbol art (○×△□ L1 L2 R1 R2) kept, ボタン -> Button",
+"ops": [
+{
+"fill": [
+0,
+0,
+96,
+24
+],
+"index": 0
+},
+{
+"text": "D-pad",
+"box": [
+8,
+3,
+90,
+24
+],
+"size": 16,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+26,
+24,
+96,
+48
+],
+"index": 0
+},
+{
+"text": "Button",
+"box": [
+27,
+24,
+80,
+46
+],
+"size": 13,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+26,
+48,
+96,
+72
+],
+"index": 0
+},
+{
+"text": "Button",
+"box": [
+27,
+48,
+80,
+70
+],
+"size": 13,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+26,
+72,
+96,
+96
+],
+"index": 0
+},
+{
+"text": "Button",
+"box": [
+27,
+72,
+80,
+94
+],
+"size": 13,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+26,
+96,
+96,
+120
+],
+"index": 0
+},
+{
+"text": "Button",
+"box": [
+27,
+96,
+80,
+118
+],
+"size": 13,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+30,
+120,
+96,
+144
+],
+"index": 0
+},
+{
+"text": "Button",
+"box": [
+31,
+120,
+80,
+142
+],
+"size": 13,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+30,
+144,
+96,
+168
+],
+"index": 0
+},
+{
+"text": "Button",
+"box": [
+31,
+144,
+80,
+166
+],
+"size": 13,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+30,
+168,
+96,
+192
+],
+"index": 0
+},
+{
+"text": "Button",
+"box": [
+31,
+168,
+80,
+190
+],
+"size": 13,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+},
+{
+"fill": [
+30,
+192,
+96,
+216
+],
+"index": 0
+},
+{
+"text": "Button",
+"box": [
+31,
+192,
+80,
+214
+],
+"size": 13,
+"color": [
+145,
+254,
+255
+],
+"outline": [
+13,
+22,
+249
+],
+"ow": 1,
+"align": "left"
+}
+]
+},
+{
+"arc": "MENU",
+"pic": "MP0500.TM2",
+"note": "title menu: New Game / Continue",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"index": 0
+},
+{
+"text": "New Game",
+"box": [
+10,
+6,
+122,
+26
+],
+"size": 22,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "New Game",
+"box": [
+8,
+4,
+120,
+24
+],
+"size": 22,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+32,
+256,
+64
+],
+"index": 0
+},
+{
+"text": "Continue",
+"box": [
+10,
+37,
+124,
+58
+],
+"size": 22,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Continue",
+"box": [
+8,
+35,
+122,
+56
+],
+"size": 22,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+}
+]
+},
+{
+"arc": "MENU",
+"pic": "MP0501.TM2",
+"note": "main menu words",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"index": 0
+},
+{
+"text": "Strategy Mode",
+"box": [
+9,
+5,
+126,
+27
+],
+"size": 19,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Strategy Mode",
+"box": [
+7,
+3,
+124,
+25
+],
+"size": 19,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+32,
+256,
+64
+],
+"index": 0
+},
+{
+"text": "Mission Mode",
+"box": [
+10,
+39,
+162,
+57
+],
+"size": 19,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Mission Mode",
+"box": [
+8,
+37,
+160,
+55
+],
+"size": 19,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+64,
+256,
+96
+],
+"index": 0
+},
+{
+"text": "Gallery Mode",
+"box": [
+10,
+69,
+157,
+91
+],
+"size": 19,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Gallery Mode",
+"box": [
+8,
+67,
+155,
+89
+],
+"size": 19,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+96,
+256,
+128
+],
+"index": 0
+},
+{
+"text": "Options",
+"box": [
+9,
+101,
+97,
+123
+],
+"size": 19,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Options",
+"box": [
+7,
+99,
+95,
+121
+],
+"size": 19,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+128,
+256,
+160
+],
+"index": 0
+},
+{
+"text": "Save / Load",
+"box": [
+10,
+135,
+139,
+155
+],
+"size": 19,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Save / Load",
+"box": [
+8,
+133,
+137,
+153
+],
+"size": 19,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+160,
+256,
+192
+],
+"index": 0
+},
+{
+"text": "Back to Title",
+"box": [
+10,
+168,
+150,
+186
+],
+"size": 19,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Back to Title",
+"box": [
+8,
+166,
+148,
+184
+],
+"size": 19,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+}
+]
+},
+{
+"arc": "MENU",
+"pic": "MP0502.TM2",
+"note": "mission names",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"index": 0
+},
+{
+"text": "Galactor's Challenge",
+"box": [
+9,
+4,
+185,
+28
+],
+"size": 21,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Galactor's Challenge",
+"box": [
+7,
+2,
+183,
+26
+],
+"size": 21,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+32,
+256,
+64
+],
+"index": 0
+},
+{
+"text": "Operation Simulator",
+"box": [
+9,
+36,
+181,
+60
+],
+"size": 21,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Operation Simulator",
+"box": [
+7,
+34,
+179,
+58
+],
+"size": 21,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+64,
+256,
+96
+],
+"index": 0
+},
+{
+"text": "Pursue Lady Katse!",
+"box": [
+10,
+68,
+185,
+92
+],
+"size": 21,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Pursue Lady Katse!",
+"box": [
+8,
+66,
+183,
+90
+],
+"size": 21,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+}
+]
+},
+{
+"arc": "MENU",
+"pic": "MP0503.TM2",
+"note": "gallery menu words",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"index": 0
+},
+{
+"text": "Promo Movie",
+"box": [
+10,
+8,
+132,
+24
+],
+"size": 16,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Promo Movie",
+"box": [
+8,
+6,
+130,
+22
+],
+"size": 16,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+32,
+256,
+64
+],
+"index": 0
+},
+{
+"text": "Brochure Images",
+"box": [
+9,
+39,
+166,
+58
+],
+"size": 16,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Brochure Images",
+"box": [
+7,
+37,
+164,
+56
+],
+"size": 16,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+64,
+256,
+96
+],
+"index": 0
+},
+{
+"text": "Character Images",
+"box": [
+10,
+71,
+175,
+90
+],
+"size": 16,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Character Images",
+"box": [
+8,
+69,
+173,
+88
+],
+"size": 16,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+96,
+256,
+128
+],
+"index": 0
+},
+{
+"text": "Screen Effects",
+"box": [
+10,
+104,
+109,
+120
+],
+"size": 16,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Screen Effects",
+"box": [
+8,
+102,
+107,
+118
+],
+"size": 16,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+128,
+256,
+160
+],
+"index": 0
+},
+{
+"text": "Music",
+"box": [
+10,
+136,
+65,
+152
+],
+"size": 16,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Music",
+"box": [
+8,
+134,
+63,
+150
+],
+"size": 16,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+160,
+256,
+192
+],
+"index": 0
+},
+{
+"text": "Bonus Video",
+"box": [
+9,
+168,
+111,
+184
+],
+"size": 16,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Bonus Video",
+"box": [
+7,
+166,
+109,
+182
+],
+"size": 16,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+192,
+256,
+224
+],
+"index": 0
+},
+{
+"text": "Staff Roll",
+"box": [
+10,
+200,
+98,
+216
+],
+"size": 16,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Staff Roll",
+"box": [
+8,
+198,
+96,
+214
+],
+"size": 16,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+}
+]
+},
+{
+"arc": "MENU",
+"pic": "MP0504.TM2",
+"note": "options menu words",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"index": 0
+},
+{
+"text": "Sound",
+"box": [
+10,
+6,
+93,
+27
+],
+"size": 22,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Sound",
+"box": [
+8,
+4,
+91,
+25
+],
+"size": 22,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+32,
+256,
+64
+],
+"index": 0
+},
+{
+"text": "Cabinet Display",
+"box": [
+10,
+35,
+160,
+61
+],
+"size": 22,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Cabinet Display",
+"box": [
+8,
+33,
+158,
+59
+],
+"size": 22,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+64,
+256,
+96
+],
+"index": 0
+},
+{
+"text": "Vibration",
+"box": [
+9,
+70,
+130,
+91
+],
+"size": 22,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Vibration",
+"box": [
+7,
+68,
+128,
+89
+],
+"size": 22,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+96,
+256,
+128
+],
+"index": 0
+},
+{
+"text": "Buttons",
+"box": [
+9,
+102,
+112,
+122
+],
+"size": 22,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Buttons",
+"box": [
+7,
+100,
+110,
+120
+],
+"size": 22,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+}
+]
+},
+{
+"arc": "MENU",
+"pic": "MP0505.TM2",
+"note": "Back",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"index": 0
+},
+{
+"text": "Back",
+"box": [
+9,
+6,
+56,
+27
+],
+"size": 22,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Back",
+"box": [
+7,
+4,
+54,
+25
+],
+"size": 22,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+}
+]
+},
+{
+"arc": "MENU",
+"pic": "MP0506.TM2",
+"note": "save/load menu words",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"index": 0
+},
+{
+"text": "Save",
+"box": [
+10,
+6,
+74,
+26
+],
+"size": 22,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Save",
+"box": [
+8,
+4,
+72,
+24
+],
+"size": 22,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+32,
+256,
+64
+],
+"index": 0
+},
+{
+"text": "Load",
+"box": [
+11,
+37,
+74,
+58
+],
+"size": 22,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Load",
+"box": [
+9,
+35,
+72,
+56
+],
+"size": 22,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+64,
+256,
+96
+],
+"index": 0
+},
+{
+"text": "Autosave",
+"box": [
+9,
+70,
+129,
+90
+],
+"size": 22,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Autosave",
+"box": [
+7,
+68,
+127,
+88
+],
+"size": 22,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+}
+]
+},
+{
+"arc": "MENU",
+"pic": "MP0705.TM2",
+"note": "sound settings words (centred at x99)",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"index": 0
+},
+{
+"text": "Sound Output",
+"box": [
+42,
+4,
+155,
+28
+],
+"size": 18,
+"color": [
+255,
+255,
+255
+],
+"align": "left",
+"outline": [
+255,
+255,
+255
+],
+"ow": 3
+},
+{
+"text": "Sound Output",
+"box": [
+44,
+6,
+153,
+26
+],
+"size": 18,
+"color": [
+255,
+200,
+70
+],
+"align": "left",
+"outline": [
+79,
+0,
+0
+],
+"ow": 1
+},
+{
+"fill": [
+0,
+32,
+256,
+64
+],
+"index": 0
+},
+{
+"text": "BGM Volume",
+"box": [
+33,
+38,
+166,
+58
+],
+"size": 18,
+"color": [
+255,
+255,
+255
+],
+"align": "left",
+"outline": [
+255,
+255,
+255
+],
+"ow": 3
+},
+{
+"text": "BGM Volume",
+"box": [
+35,
+40,
+164,
+56
+],
+"size": 18,
+"color": [
+255,
+200,
+70
+],
+"align": "left",
+"outline": [
+79,
+0,
+0
+],
+"ow": 1
+},
+{
+"fill": [
+0,
+64,
+256,
+96
+],
+"index": 0
+},
+{
+"text": "SE/VOICE Volume",
+"box": [
+8,
+69,
+189,
+91
+],
+"size": 18,
+"color": [
+255,
+255,
+255
+],
+"align": "left",
+"outline": [
+255,
+255,
+255
+],
+"ow": 3
+},
+{
+"text": "SE/VOICE Volume",
+"box": [
+10,
+71,
+187,
+89
+],
+"size": 18,
+"color": [
+255,
+200,
+70
+],
+"align": "left",
+"outline": [
+79,
+0,
+0
+],
+"ow": 1
+},
+{
+"fill": [
+0,
+96,
+256,
+128
+],
+"index": 0
+},
+{
+"text": "Medal Payout Sound",
+"box": [
+2,
+100,
+196,
+124
+],
+"size": 18,
+"color": [
+255,
+255,
+255
+],
+"align": "left",
+"outline": [
+255,
+255,
+255
+],
+"ow": 3
+},
+{
+"text": "Medal Payout Sound",
+"box": [
+4,
+102,
+194,
+122
+],
+"size": 18,
+"color": [
+255,
+200,
+70
+],
+"align": "left",
+"outline": [
+79,
+0,
+0
+],
+"ow": 1
+}
+]
+},
+{
+"arc": "MENU",
+"pic": "MP0706.TM2",
+"note": "cabinet display settings words (centred at x99)",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"index": 0
+},
+{
+"text": "Cabinet Brightness",
+"box": [
+37,
+6,
+161,
+26
+],
+"size": 15,
+"color": [
+255,
+255,
+255
+],
+"align": "left",
+"outline": [
+255,
+255,
+255
+],
+"ow": 3
+},
+{
+"text": "Cabinet Brightness",
+"box": [
+39,
+8,
+159,
+24
+],
+"size": 15,
+"color": [
+255,
+200,
+70
+],
+"align": "left",
+"outline": [
+79,
+0,
+0
+],
+"ow": 1
+},
+{
+"fill": [
+0,
+32,
+256,
+64
+],
+"index": 0
+},
+{
+"text": "Reel Brightness",
+"box": [
+34,
+38,
+166,
+58
+],
+"size": 15,
+"color": [
+255,
+255,
+255
+],
+"align": "left",
+"outline": [
+255,
+255,
+255
+],
+"ow": 3
+},
+{
+"text": "Reel Brightness",
+"box": [
+36,
+40,
+164,
+56
+],
+"size": 15,
+"color": [
+255,
+200,
+70
+],
+"align": "left",
+"outline": [
+79,
+0,
+0
+],
+"ow": 1
+},
+{
+"fill": [
+0,
+64,
+256,
+96
+],
+"index": 0
+},
+{
+"text": "Cabinet Surroundings",
+"box": [
+23,
+70,
+177,
+90
+],
+"size": 15,
+"color": [
+255,
+255,
+255
+],
+"align": "left",
+"outline": [
+255,
+255,
+255
+],
+"ow": 3
+},
+{
+"text": "Cabinet Surroundings",
+"box": [
+25,
+72,
+175,
+88
+],
+"size": 15,
+"color": [
+255,
+200,
+70
+],
+"align": "left",
+"outline": [
+79,
+0,
+0
+],
+"ow": 1
+}
+]
+},
+{
+"arc": "MENU",
+"pic": "MP0707.TM2",
+"note": "vibration settings words (centred at x99)",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"index": 0
+},
+{
+"text": "On Medal Payout",
+"box": [
+33,
+3,
+163,
+27
+],
+"size": 18,
+"color": [
+255,
+255,
+255
+],
+"align": "left",
+"outline": [
+255,
+255,
+255
+],
+"ow": 3
+},
+{
+"text": "On Medal Payout",
+"box": [
+35,
+5,
+161,
+25
+],
+"size": 18,
+"color": [
+255,
+200,
+70
+],
+"align": "left",
+"outline": [
+79,
+0,
+0
+],
+"ow": 1
+},
+{
+"fill": [
+0,
+32,
+256,
+64
+],
+"index": 0
+},
+{
+"text": "On Bonus Win",
+"box": [
+29,
+37,
+168,
+57
+],
+"size": 18,
+"color": [
+255,
+255,
+255
+],
+"align": "left",
+"outline": [
+255,
+255,
+255
+],
+"ow": 3
+},
+{
+"text": "On Bonus Win",
+"box": [
+31,
+39,
+166,
+55
+],
+"size": 18,
+"color": [
+255,
+200,
+70
+],
+"align": "left",
+"outline": [
+79,
+0,
+0
+],
+"ow": 1
+}
+]
+},
+{
+"arc": "MENU",
+"pic": "MP0800.TM2",
+"note": "number font; glyph cells 天/国 (x0-20/20-40) -> Heaven across both cells",
+"ops": [
+{
+"fill": [
+0,
+32,
+40,
+64
+],
+"index": 0
+},
+{
+"text": "Heaven",
+"box": [
+1,
+42,
+38,
+55
+],
+"size": 13,
+"color": [
+255,
+255,
+255
+],
+"align": "left",
+"outline": [
+255,
+255,
+255
+],
+"ow": 2
+},
+{
+"text": "Heaven",
+"box": [
+2,
+43,
+37,
+54
+],
+"size": 13,
+"color": [
+255,
+200,
+70
+],
+"align": "left",
+"outline": [
+79,
+0,
+0
+],
+"ow": 1
+}
+]
+},
+{
+"arc": "MENU",
+"pic": "MP0806.TM2",
+"note": "Stereo / Mono",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"index": 0
+},
+{
+"text": "Stereo",
+"box": [
+26,
+6,
+99,
+25
+],
+"size": 18,
+"color": [
+255,
+255,
+255
+],
+"align": "left",
+"outline": [
+255,
+255,
+255
+],
+"ow": 3
+},
+{
+"text": "Stereo",
+"box": [
+28,
+8,
+97,
+23
+],
+"size": 18,
+"color": [
+255,
+200,
+70
+],
+"align": "left",
+"outline": [
+79,
+0,
+0
+],
+"ow": 1
+},
+{
+"fill": [
+0,
+32,
+128,
+64
+],
+"index": 0
+},
+{
+"text": "Mono",
+"box": [
+33,
+39,
+94,
+58
+],
+"size": 18,
+"color": [
+255,
+255,
+255
+],
+"align": "left",
+"outline": [
+255,
+255,
+255
+],
+"ow": 3
+},
+{
+"text": "Mono",
+"box": [
+35,
+41,
+92,
+56
+],
+"size": 18,
+"color": [
+255,
+200,
+70
+],
+"align": "left",
+"outline": [
+79,
+0,
+0
+],
+"ow": 1
+}
+]
+},
+{
+"arc": "MENU",
+"pic": "MP0807.TM2",
+"note": "volume levels; OFF kept",
+"ops": [
+{
+"fill": [
+0,
+0,
+64,
+32
+],
+"index": 0
+},
+{
+"text": "Low",
+"box": [
+18,
+9,
+45,
+22
+],
+"size": 13,
+"color": [
+255,
+255,
+255
+],
+"align": "left",
+"outline": [
+255,
+255,
+255
+],
+"ow": 2
+},
+{
+"text": "Low",
+"box": [
+19,
+10,
+44,
+21
+],
+"size": 13,
+"color": [
+255,
+200,
+70
+],
+"align": "left",
+"outline": [
+79,
+0,
+0
+],
+"ow": 1
+},
+{
+"fill": [
+0,
+32,
+64,
+64
+],
+"index": 0
+},
+{
+"text": "Mid",
+"box": [
+20,
+41,
+44,
+55
+],
+"size": 13,
+"color": [
+255,
+255,
+255
+],
+"align": "left",
+"outline": [
+255,
+255,
+255
+],
+"ow": 2
+},
+{
+"text": "Mid",
+"box": [
+21,
+42,
+43,
+54
+],
+"size": 13,
+"color": [
+255,
+200,
+70
+],
+"align": "left",
+"outline": [
+79,
+0,
+0
+],
+"ow": 1
+},
+{
+"fill": [
+0,
+64,
+64,
+96
+],
+"index": 0
+},
+{
+"text": "High",
+"box": [
+16,
+72,
+46,
+89
+],
+"size": 13,
+"color": [
+255,
+255,
+255
+],
+"align": "left",
+"outline": [
+255,
+255,
+255
+],
+"ow": 2
+},
+{
+"text": "High",
+"box": [
+17,
+73,
+45,
+88
+],
+"size": 13,
+"color": [
+255,
+200,
+70
+],
+"align": "left",
+"outline": [
+79,
+0,
+0
+],
+"ow": 1
+}
+]
+},
+{
+"arc": "MENU",
+"pic": "MP0808A.TM2",
+"note": "brightness levels (centred at x32)",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"index": 0
+},
+{
+"text": "Normal",
+"box": [
+6,
+7,
+55,
+24
+],
+"size": 15,
+"color": [
+255,
+255,
+255
+],
+"align": "left",
+"outline": [
+255,
+255,
+255
+],
+"ow": 3
+},
+{
+"text": "Normal",
+"box": [
+8,
+9,
+53,
+22
+],
+"size": 15,
+"color": [
+255,
+200,
+70
+],
+"align": "left",
+"outline": [
+79,
+0,
+0
+],
+"ow": 1
+},
+{
+"fill": [
+0,
+32,
+128,
+64
+],
+"index": 0
+},
+{
+"text": "Bright",
+"box": [
+4,
+39,
+62,
+59
+],
+"size": 15,
+"color": [
+255,
+255,
+255
+],
+"align": "left",
+"outline": [
+255,
+255,
+255
+],
+"ow": 3
+},
+{
+"text": "Bright",
+"box": [
+6,
+41,
+60,
+57
+],
+"size": 15,
+"color": [
+255,
+200,
+70
+],
+"align": "left",
+"outline": [
+79,
+0,
+0
+],
+"ow": 1
+},
+{
+"fill": [
+0,
+64,
+128,
+96
+],
+"index": 0
+},
+{
+"text": "Dark",
+"box": [
+9,
+71,
+55,
+88
+],
+"size": 15,
+"color": [
+255,
+255,
+255
+],
+"align": "left",
+"outline": [
+255,
+255,
+255
+],
+"ow": 3
+},
+{
+"text": "Dark",
+"box": [
+11,
+73,
+53,
+86
+],
+"size": 15,
+"color": [
+255,
+200,
+70
+],
+"align": "left",
+"outline": [
+79,
+0,
+0
+],
+"ow": 1
+}
+]
+},
+{
+"arc": "MENU",
+"pic": "MP0809.TM2",
+"note": "button functions (centred, 128 wide)",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"index": 0
+},
+{
+"text": "None",
+"box": [
+40,
+7,
+86,
+24
+],
+"size": 18,
+"color": [
+255,
+255,
+255
+],
+"align": "left",
+"outline": [
+255,
+255,
+255
+],
+"ow": 2
+},
+{
+"text": "None",
+"box": [
+41,
+8,
+85,
+23
+],
+"size": 18,
+"color": [
+255,
+200,
+70
+],
+"align": "left",
+"outline": [
+79,
+0,
+0
+],
+"ow": 1
+},
+{
+"fill": [
+0,
+64,
+128,
+96
+],
+"index": 0
+},
+{
+"text": "1-BET",
+"box": [
+33,
+71,
+96,
+88
+],
+"size": 18,
+"color": [
+255,
+255,
+255
+],
+"align": "left",
+"outline": [
+255,
+255,
+255
+],
+"ow": 2
+},
+{
+"text": "1-BET",
+"box": [
+34,
+72,
+95,
+87
+],
+"size": 18,
+"color": [
+255,
+200,
+70
+],
+"align": "left",
+"outline": [
+79,
+0,
+0
+],
+"ow": 1
+},
+{
+"fill": [
+0,
+96,
+128,
+128
+],
+"index": 0
+},
+{
+"text": "Start Lever",
+"box": [
+5,
+103,
+123,
+120
+],
+"size": 18,
+"color": [
+255,
+255,
+255
+],
+"align": "left",
+"outline": [
+255,
+255,
+255
+],
+"ow": 2
+},
+{
+"text": "Start Lever",
+"box": [
+6,
+104,
+122,
+119
+],
+"size": 18,
+"color": [
+255,
+200,
+70
+],
+"align": "left",
+"outline": [
+79,
+0,
+0
+],
+"ow": 1
+},
+{
+"fill": [
+0,
+128,
+128,
+160
+],
+"index": 0
+},
+{
+"text": "Left Stop",
+"box": [
+15,
+132,
+112,
+154
+],
+"size": 18,
+"color": [
+255,
+255,
+255
+],
+"align": "left",
+"outline": [
+255,
+255,
+255
+],
+"ow": 2
+},
+{
+"text": "Left Stop",
+"box": [
+16,
+133,
+111,
+153
+],
+"size": 18,
+"color": [
+255,
+200,
+70
+],
+"align": "left",
+"outline": [
+79,
+0,
+0
+],
+"ow": 1
+},
+{
+"fill": [
+0,
+160,
+128,
+192
+],
+"index": 0
+},
+{
+"text": "Middle Stop",
+"box": [
+3,
+164,
+126,
+186
+],
+"size": 18,
+"color": [
+255,
+255,
+255
+],
+"align": "left",
+"outline": [
+255,
+255,
+255
+],
+"ow": 2
+},
+{
+"text": "Middle Stop",
+"box": [
+4,
+165,
+125,
+185
+],
+"size": 18,
+"color": [
+255,
+200,
+70
+],
+"align": "left",
+"outline": [
+79,
+0,
+0
+],
+"ow": 1
+},
+{
+"fill": [
+0,
+192,
+128,
+224
+],
+"index": 0
+},
+{
+"text": "Right Stop",
+"box": [
+7,
+196,
+119,
+218
+],
+"size": 18,
+"color": [
+255,
+255,
+255
+],
+"align": "left",
+"outline": [
+255,
+255,
+255
+],
+"ow": 2
+},
+{
+"text": "Right Stop",
+"box": [
+8,
+197,
+118,
+217
+],
+"size": 18,
+"color": [
+255,
+200,
+70
+],
+"align": "left",
+"outline": [
+79,
+0,
+0
+],
+"ow": 1
+},
+{
+"fill": [
+0,
+224,
+128,
+256
+],
+"index": 0
+},
+{
+"text": "Switch View",
+"box": [
+17,
+231,
+109,
+248
+],
+"size": 17,
+"color": [
+255,
+255,
+255
+],
+"align": "left",
+"outline": [
+255,
+255,
+255
+],
+"ow": 2
+},
+{
+"text": "Switch View",
+"box": [
+18,
+232,
+108,
+247
+],
+"size": 17,
+"color": [
+255,
+200,
+70
+],
+"align": "left",
+"outline": [
+79,
+0,
+0
+],
+"ow": 1
+},
+{
+"fill": [
+0,
+256,
+128,
+288
+],
+"index": 0
+},
+{
+"text": "Open Menu",
+"box": [
+4,
+261,
+121,
+282
+],
+"size": 18,
+"color": [
+255,
+255,
+255
+],
+"align": "left",
+"outline": [
+255,
+255,
+255
+],
+"ow": 2
+},
+{
+"text": "Open Menu",
+"box": [
+5,
+262,
+120,
+281
+],
+"size": 18,
+"color": [
+255,
+200,
+70
+],
+"align": "left",
+"outline": [
+79,
+0,
+0
+],
+"ow": 1
+},
+{
+"fill": [
+0,
+288,
+128,
+320
+],
+"index": 0
+},
+{
+"text": "Move Camera",
+"box": [
+13,
+296,
+112,
+312
+],
+"size": 17,
+"color": [
+255,
+255,
+255
+],
+"align": "left",
+"outline": [
+255,
+255,
+255
+],
+"ow": 2
+},
+{
+"text": "Move Camera",
+"box": [
+14,
+297,
+111,
+311
+],
+"size": 17,
+"color": [
+255,
+200,
+70
+],
+"align": "left",
+"outline": [
+79,
+0,
+0
+],
+"ow": 1
+},
+{
+"fill": [
+0,
+320,
+128,
+352
+],
+"index": 0
+},
+{
+"text": "Rotate Camera",
+"box": [
+13,
+328,
+113,
+343
+],
+"size": 15,
+"color": [
+255,
+255,
+255
+],
+"align": "left",
+"outline": [
+255,
+255,
+255
+],
+"ow": 2
+},
+{
+"text": "Rotate Camera",
+"box": [
+14,
+329,
+112,
+342
+],
+"size": 15,
+"color": [
+255,
+200,
+70
+],
+"align": "left",
+"outline": [
+79,
+0,
+0
+],
+"ow": 1
+},
+{
+"fill": [
+0,
+352,
+128,
+384
+],
+"index": 0
+},
+{
+"text": "Zoom In",
+"box": [
+40,
+362,
+88,
+375
+],
+"size": 13,
+"color": [
+255,
+255,
+255
+],
+"align": "left",
+"outline": [
+255,
+255,
+255
+],
+"ow": 2
+},
+{
+"text": "Zoom In",
+"box": [
+41,
+363,
+87,
+374
+],
+"size": 13,
+"color": [
+255,
+200,
+70
+],
+"align": "left",
+"outline": [
+79,
+0,
+0
+],
+"ow": 1
+},
+{
+"fill": [
+0,
+384,
+128,
+416
+],
+"index": 0
+},
+{
+"text": "Zoom Out",
+"box": [
+39,
+393,
+87,
+406
+],
+"size": 13,
+"color": [
+255,
+255,
+255
+],
+"align": "left",
+"outline": [
+255,
+255,
+255
+],
+"ow": 2
+},
+{
+"text": "Zoom Out",
+"box": [
+40,
+394,
+86,
+405
+],
+"size": 13,
+"color": [
+255,
+200,
+70
+],
+"align": "left",
+"outline": [
+79,
+0,
+0
+],
+"ow": 1
+},
+{
+"fill": [
+0,
+416,
+128,
+448
+],
+"index": 0
+},
+{
+"text": "Left Stick",
+"box": [
+11,
+423,
+113,
+441
+],
+"size": 18,
+"color": [
+255,
+255,
+255
+],
+"align": "left",
+"outline": [
+255,
+255,
+255
+],
+"ow": 2
+},
+{
+"text": "Left Stick",
+"box": [
+12,
+424,
+112,
+440
+],
+"size": 18,
+"color": [
+255,
+200,
+70
+],
+"align": "left",
+"outline": [
+79,
+0,
+0
+],
+"ow": 1
+},
+{
+"fill": [
+0,
+448,
+128,
+480
+],
+"index": 0
+},
+{
+"text": "Right Stick",
+"box": [
+7,
+452,
+119,
+474
+],
+"size": 18,
+"color": [
+255,
+255,
+255
+],
+"align": "left",
+"outline": [
+255,
+255,
+255
+],
+"ow": 2
+},
+{
+"text": "Right Stick",
+"box": [
+8,
+453,
+118,
+473
+],
+"size": 18,
+"color": [
+255,
+200,
+70
+],
+"align": "left",
+"outline": [
+79,
+0,
+0
+],
+"ow": 1
+}
+]
+},
+{
+"arc": "MENU",
+"pic": "MP0810.TM2",
+"note": "Back",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"index": 0
+},
+{
+"text": "Back",
+"box": [
+10,
+6,
+54,
+26
+],
+"size": 18,
+"color": [
+255,
+255,
+255
+],
+"align": "left",
+"outline": [
+255,
+255,
+255
+],
+"ow": 3
+},
+{
+"text": "Back",
+"box": [
+12,
+8,
+52,
+24
+],
+"size": 18,
+"color": [
+255,
+200,
+70
+],
+"align": "left",
+"outline": [
+79,
+0,
+0
+],
+"ow": 1
+}
+]
+},
+{
+"arc": "MENU",
+"pic": "MP0900.TM2",
+"note": "machine types",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"index": 0
+},
+{
+"text": "A Type",
+"box": [
+10,
+3,
+96,
+28
+],
+"size": 22,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "A Type",
+"box": [
+8,
+1,
+94,
+26
+],
+"size": 22,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+32,
+256,
+64
+],
+"index": 0
+},
+{
+"text": "RT Type",
+"box": [
+10,
+35,
+113,
+60
+],
+"size": 22,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "RT Type",
+"box": [
+8,
+33,
+111,
+58
+],
+"size": 22,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+}
+]
+},
+{
+"arc": "MENU",
+"pic": "MP0902.TM2",
+"note": "character image list (text starts at x63)",
+"ops": [
+{
+"fill": [
+0,
+0,
+336,
+32
+],
+"index": 0
+},
+{
+"text": "Ken the Eagle (G-1)",
+"box": [
+65,
+5,
+247,
+27
+],
+"size": 18,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Ken the Eagle (G-1)",
+"box": [
+63,
+3,
+245,
+25
+],
+"size": 18,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+32,
+336,
+64
+],
+"index": 0
+},
+{
+"text": "Joe the Condor (G-2)",
+"box": [
+66,
+37,
+278,
+59
+],
+"size": 18,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Joe the Condor (G-2)",
+"box": [
+64,
+35,
+276,
+57
+],
+"size": 18,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+64,
+336,
+96
+],
+"index": 0
+},
+{
+"text": "Jun the Swan (G-3)",
+"box": [
+68,
+69,
+265,
+91
+],
+"size": 18,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Jun the Swan (G-3)",
+"box": [
+66,
+67,
+263,
+89
+],
+"size": 18,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+96,
+336,
+128
+],
+"index": 0
+},
+{
+"text": "Jinpei the Swallow (G-4)",
+"box": [
+66,
+101,
+247,
+123
+],
+"size": 18,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Jinpei the Swallow (G-4)",
+"box": [
+64,
+99,
+245,
+121
+],
+"size": 18,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+128,
+336,
+160
+],
+"index": 0
+},
+{
+"text": "Ryu the Owl (G-5)",
+"box": [
+65,
+133,
+249,
+155
+],
+"size": 18,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Ryu the Owl (G-5)",
+"box": [
+63,
+131,
+247,
+153
+],
+"size": 18,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+160,
+336,
+192
+],
+"index": 0
+},
+{
+"text": "Others",
+"box": [
+65,
+167,
+138,
+185
+],
+"size": 18,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Others",
+"box": [
+63,
+165,
+136,
+183
+],
+"size": 18,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+}
+]
+},
+{
+"arc": "MENU",
+"pic": "MP0903.TM2",
+"note": "screen effect list",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"index": 0
+},
+{
+"text": "Airport Stage",
+"box": [
+10,
+7,
+127,
+25
+],
+"size": 15,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Airport Stage",
+"box": [
+8,
+5,
+125,
+23
+],
+"size": 15,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+32,
+256,
+64
+],
+"index": 0
+},
+{
+"text": "Jun VS Lady Berg Katse",
+"box": [
+9,
+39,
+213,
+57
+],
+"size": 15,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Jun VS Lady Berg Katse",
+"box": [
+7,
+37,
+211,
+55
+],
+"size": 15,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+64,
+256,
+96
+],
+"index": 0
+},
+{
+"text": "Secret Escort",
+"box": [
+9,
+73,
+110,
+88
+],
+"size": 15,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Secret Escort",
+"box": [
+7,
+71,
+108,
+86
+],
+"size": 15,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+96,
+256,
+128
+],
+"index": 0
+},
+{
+"text": "Fire-Eating Dragon Stage",
+"box": [
+10,
+103,
+177,
+121
+],
+"size": 15,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Fire-Eating Dragon Stage",
+"box": [
+8,
+101,
+175,
+119
+],
+"size": 15,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+128,
+256,
+160
+],
+"index": 0
+},
+{
+"text": "Gatchaman VS Galactor",
+"box": [
+9,
+137,
+213,
+152
+],
+"size": 15,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Gatchaman VS Galactor",
+"box": [
+7,
+135,
+211,
+150
+],
+"size": 15,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+160,
+256,
+192
+],
+"index": 0
+},
+{
+"text": "Gatchaman VS Fire-Eating Dragon",
+"box": [
+9,
+167,
+223,
+185
+],
+"size": 15,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Gatchaman VS Fire-Eating Dragon",
+"box": [
+7,
+165,
+221,
+183
+],
+"size": 15,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+}
+]
+},
+{
+"arc": "MENU",
+"pic": "MP0904.TM2",
+"note": "bonus movie titles",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"index": 0
+},
+{
+"text": "Romance Lost in the Night Fog",
+"box": [
+9,
+7,
+213,
+25
+],
+"size": 14,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Romance Lost in the Night Fog",
+"box": [
+7,
+5,
+211,
+23
+],
+"size": 14,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+32,
+256,
+64
+],
+"index": 0
+},
+{
+"text": "G-3 Off Guard",
+"box": [
+10,
+41,
+122,
+56
+],
+"size": 14,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "G-3 Off Guard",
+"box": [
+8,
+39,
+120,
+54
+],
+"size": 14,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+64,
+256,
+96
+],
+"index": 0
+},
+{
+"text": "Secret of the Bird Style",
+"box": [
+9,
+71,
+195,
+89
+],
+"size": 14,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Secret of the Bird Style",
+"box": [
+7,
+69,
+193,
+87
+],
+"size": 14,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+96,
+256,
+128
+],
+"index": 0
+},
+{
+"text": "Jun's Rendezvous Plan",
+"box": [
+9,
+103,
+191,
+121
+],
+"size": 14,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Jun's Rendezvous Plan",
+"box": [
+7,
+101,
+189,
+119
+],
+"size": 14,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+128,
+256,
+160
+],
+"index": 0
+},
+{
+"text": "Secret of the Crescent Coral Reef",
+"box": [
+10,
+137,
+209,
+152
+],
+"size": 14,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Secret of the Crescent Coral Reef",
+"box": [
+8,
+135,
+207,
+150
+],
+"size": 14,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+160,
+256,
+192
+],
+"index": 0
+},
+{
+"text": "Danger! G-1 Targeted",
+"box": [
+10,
+167,
+188,
+185
+],
+"size": 14,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Danger! G-1 Targeted",
+"box": [
+8,
+165,
+186,
+183
+],
+"size": 14,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+}
+]
+},
+{
+"arc": "MENU",
+"pic": "MP1100.TM2",
+"note": "mission difficulty; Beginner/Intermediate/Expert do not fit the 51-px pieces -> Easy/Normal/Hard",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"index": 0
+},
+{
+"text": "Easy",
+"box": [
+9,
+7,
+52,
+25
+],
+"size": 15,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Easy",
+"box": [
+7,
+5,
+50,
+23
+],
+"size": 15,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+32,
+256,
+64
+],
+"index": 0
+},
+{
+"text": "Normal",
+"box": [
+11,
+41,
+60,
+56
+],
+"size": 15,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Normal",
+"box": [
+9,
+39,
+58,
+54
+],
+"size": 15,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+64,
+256,
+96
+],
+"index": 0
+},
+{
+"text": "Hard",
+"box": [
+10,
+73,
+55,
+88
+],
+"size": 15,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Hard",
+"box": [
+8,
+71,
+53,
+86
+],
+"size": 15,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+}
+]
+},
+{
+"arc": "MENU",
+"pic": "MP1102.TM2",
+"note": "machine settings (kept within x7-128)",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"index": 0
+},
+{
+"text": "Setting 1",
+"box": [
+9,
+7,
+70,
+25
+],
+"size": 15,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Setting 1",
+"box": [
+7,
+5,
+68,
+23
+],
+"size": 15,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+32,
+256,
+64
+],
+"index": 0
+},
+{
+"text": "Setting 2",
+"box": [
+9,
+39,
+73,
+57
+],
+"size": 15,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Setting 2",
+"box": [
+7,
+37,
+71,
+55
+],
+"size": 15,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+64,
+256,
+96
+],
+"index": 0
+},
+{
+"text": "Setting 3",
+"box": [
+9,
+71,
+74,
+89
+],
+"size": 15,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Setting 3",
+"box": [
+7,
+69,
+72,
+87
+],
+"size": 15,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+96,
+256,
+128
+],
+"index": 0
+},
+{
+"text": "Setting 4",
+"box": [
+9,
+103,
+73,
+121
+],
+"size": 15,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Setting 4",
+"box": [
+7,
+101,
+71,
+119
+],
+"size": 15,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+128,
+256,
+160
+],
+"index": 0
+},
+{
+"text": "Setting 5",
+"box": [
+9,
+135,
+73,
+153
+],
+"size": 15,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Setting 5",
+"box": [
+7,
+133,
+71,
+151
+],
+"size": 15,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+160,
+256,
+192
+],
+"index": 0
+},
+{
+"text": "Setting 6",
+"box": [
+9,
+167,
+74,
+185
+],
+"size": 15,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Setting 6",
+"box": [
+7,
+165,
+72,
+183
+],
+"size": 15,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+192,
+256,
+224
+],
+"index": 0
+},
+{
+"text": "Setting ?",
+"box": [
+9,
+199,
+81,
+217
+],
+"size": 15,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Setting ?",
+"box": [
+7,
+197,
+79,
+215
+],
+"size": 15,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+224,
+256,
+256
+],
+"index": 0
+},
+{
+"text": "Heaven",
+"box": [
+9,
+234,
+59,
+249
+],
+"size": 15,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Heaven",
+"box": [
+7,
+232,
+57,
+247
+],
+"size": 15,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+}
+]
+},
+{
+"arc": "MENU",
+"pic": "MP1200.TM2",
+"note": "unlock message pieces: [In Mission Mode,] NAME [is now selectable!] / [In Gallery Mode,] NAME [has been added!]",
+"ops": [
+{
+"fill": [
+0,
+0,
+336,
+32
+],
+"index": 0
+},
+{
+"text": "In Mission Mode,",
+"box": [
+10,
+4,
+199,
+28
+],
+"size": 22,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "In Mission Mode,",
+"box": [
+8,
+2,
+197,
+26
+],
+"size": 22,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+32,
+336,
+64
+],
+"index": 0
+},
+{
+"text": "In Gallery Mode,",
+"box": [
+10,
+35,
+208,
+61
+],
+"size": 22,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "In Gallery Mode,",
+"box": [
+8,
+33,
+206,
+59
+],
+"size": 22,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+64,
+336,
+96
+],
+"index": 0
+},
+{
+"text": "has been added!",
+"box": [
+9,
+70,
+196,
+91
+],
+"size": 22,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "has been added!",
+"box": [
+7,
+68,
+194,
+89
+],
+"size": 22,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+96,
+336,
+128
+],
+"index": 0
+},
+{
+"text": "is now selectable!",
+"box": [
+9,
+102,
+240,
+123
+],
+"size": 22,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "is now selectable!",
+"box": [
+7,
+100,
+238,
+121
+],
+"size": 22,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+}
+]
+},
+{
+"arc": "MENU",
+"pic": "MP1201.TM2",
+"note": "gallery unlock labels (kept within x7-128)",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"index": 0
+},
+{
+"text": "Unlocked %",
+"box": [
+9,
+8,
+85,
+23
+],
+"size": 15,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Unlocked %",
+"box": [
+7,
+6,
+83,
+21
+],
+"size": 15,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+32,
+256,
+64
+],
+"index": 0
+},
+{
+"text": "Unlocked",
+"box": [
+9,
+41,
+85,
+56
+],
+"size": 15,
+"color": [
+0,
+0,
+123
+],
+"align": "left",
+"outline": [
+0,
+0,
+90
+],
+"ow": 2
+},
+{
+"text": "Unlocked",
+"box": [
+7,
+39,
+83,
+54
+],
+"size": 15,
+"color": [
+255,
+255,
+113
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+}
+]
+},
+{
+"arc": "MENU",
+"pic": "MP_04.TM2",
+"note": "mode select title words (centred at x112)",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+40
+],
+"index": 0
+},
+{
+"text": "Mode Select",
+"box": [
+43,
+6,
+181,
+33
+],
+"size": 22,
+"color": [
+60,
+70,
+110
+],
+"align": "left",
+"outline": [
+41,
+48,
+76
+],
+"ow": 5
+},
+{
+"text": "Mode Select",
+"box": [
+46,
+9,
+178,
+30
+],
+"size": 22,
+"color": [
+255,
+254,
+127
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+40,
+256,
+80
+],
+"index": 0
+},
+{
+"text": "Strategy Mode",
+"box": [
+42,
+44,
+182,
+76
+],
+"size": 22,
+"color": [
+60,
+70,
+110
+],
+"align": "left",
+"outline": [
+41,
+48,
+76
+],
+"ow": 5
+},
+{
+"text": "Strategy Mode",
+"box": [
+45,
+47,
+179,
+73
+],
+"size": 22,
+"color": [
+255,
+254,
+127
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+80,
+256,
+120
+],
+"index": 0
+},
+{
+"text": "Mission Mode",
+"box": [
+21,
+86,
+202,
+113
+],
+"size": 22,
+"color": [
+60,
+70,
+110
+],
+"align": "left",
+"outline": [
+41,
+48,
+76
+],
+"ow": 5
+},
+{
+"text": "Mission Mode",
+"box": [
+24,
+89,
+199,
+110
+],
+"size": 22,
+"color": [
+255,
+254,
+127
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+120,
+256,
+160
+],
+"index": 0
+},
+{
+"text": "Gallery Mode",
+"box": [
+24,
+124,
+199,
+156
+],
+"size": 22,
+"color": [
+60,
+70,
+110
+],
+"align": "left",
+"outline": [
+41,
+48,
+76
+],
+"ow": 5
+},
+{
+"text": "Gallery Mode",
+"box": [
+27,
+127,
+196,
+153
+],
+"size": 22,
+"color": [
+255,
+254,
+127
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+160,
+256,
+200
+],
+"index": 0
+},
+{
+"text": "Options",
+"box": [
+58,
+164,
+166,
+196
+],
+"size": 22,
+"color": [
+60,
+70,
+110
+],
+"align": "left",
+"outline": [
+41,
+48,
+76
+],
+"ow": 5
+},
+{
+"text": "Options",
+"box": [
+61,
+167,
+163,
+193
+],
+"size": 22,
+"color": [
+255,
+254,
+127
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+200,
+256,
+240
+],
+"index": 0
+},
+{
+"text": "Save / Load",
+"box": [
+44,
+205,
+198,
+234
+],
+"size": 22,
+"color": [
+60,
+70,
+110
+],
+"align": "left",
+"outline": [
+41,
+48,
+76
+],
+"ow": 5
+},
+{
+"text": "Save / Load",
+"box": [
+47,
+208,
+195,
+231
+],
+"size": 22,
+"color": [
+255,
+254,
+127
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+}
+]
+},
+{
+"arc": "MENU",
+"pic": "MP_04_A.TM2",
+"note": "gallery title words (centred at x112)",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+40
+],
+"index": 0
+},
+{
+"text": "Brochure Images",
+"box": [
+23,
+6,
+215,
+34
+],
+"size": 19,
+"color": [
+60,
+70,
+110
+],
+"align": "left",
+"outline": [
+41,
+48,
+76
+],
+"ow": 5
+},
+{
+"text": "Brochure Images",
+"box": [
+26,
+9,
+212,
+31
+],
+"size": 19,
+"color": [
+255,
+254,
+127
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+40,
+256,
+80
+],
+"index": 0
+},
+{
+"text": "Character Images",
+"box": [
+12,
+46,
+212,
+74
+],
+"size": 19,
+"color": [
+60,
+70,
+110
+],
+"align": "left",
+"outline": [
+41,
+48,
+76
+],
+"ow": 5
+},
+{
+"text": "Character Images",
+"box": [
+15,
+49,
+209,
+71
+],
+"size": 19,
+"color": [
+255,
+254,
+127
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+80,
+256,
+120
+],
+"index": 0
+},
+{
+"text": "Music",
+"box": [
+76,
+88,
+148,
+112
+],
+"size": 19,
+"color": [
+60,
+70,
+110
+],
+"align": "left",
+"outline": [
+41,
+48,
+76
+],
+"ow": 5
+},
+{
+"text": "Music",
+"box": [
+79,
+91,
+145,
+109
+],
+"size": 19,
+"color": [
+255,
+254,
+127
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+},
+{
+"fill": [
+0,
+120,
+256,
+160
+],
+"index": 0
+},
+{
+"text": "Screen Effects",
+"box": [
+51,
+128,
+173,
+152
+],
+"size": 19,
+"color": [
+60,
+70,
+110
+],
+"align": "left",
+"outline": [
+41,
+48,
+76
+],
+"ow": 5
+},
+{
+"text": "Screen Effects",
+"box": [
+54,
+131,
+170,
+149
+],
+"size": 19,
+"color": [
+255,
+254,
+127
+],
+"align": "left",
+"outline": [
+253,
+0,
+0
+],
+"ow": 2
+}
+]
+}
+]

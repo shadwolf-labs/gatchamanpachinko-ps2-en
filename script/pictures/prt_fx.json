@@ -1,0 +1,5194 @@
+[
+ {
+  "arc": "P_RT/AIRPORT",
+  "pic": "KC01.TM2",
+  "note": "Jun's caption (dark on white)",
+  "ops": [
+   {
+    "fill": [
+     9,
+     2,
+     200,
+     15
+    ],
+    "index": 0
+   },
+   {
+    "text": "“Lady Berg Katse!? She's here...!?”",
+    "box": [
+     9,
+     2,
+     200,
+     15
+    ],
+    "size": 13,
+    "color": [
+     52,
+     52,
+     52
+    ],
+    "minr": 0.6
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/AIRPORT",
+  "pic": "KC01A.TM2",
+  "note": "glow copy of KC01 (white blur on black): blur faked with 2 layered outlines",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     208,
+     16
+    ],
+    "index": 1
+   },
+   {
+    "text": "“Lady Berg Katse!? She's here...!?”",
+    "box": [
+     0,
+     0,
+     208,
+     16
+    ],
+    "size": 13,
+    "color": [
+     140,
+     140,
+     140
+    ],
+    "outline": [
+     60,
+     60,
+     60
+    ],
+    "ow": 2
+   },
+   {
+    "text": "“Lady Berg Katse!? She's here...!?”",
+    "box": [
+     0,
+     0,
+     208,
+     16
+    ],
+    "size": 13,
+    "color": [
+     226,
+     226,
+     226
+    ],
+    "outline": [
+     170,
+     170,
+     170
+    ],
+    "ow": 1
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/AIRPORT",
+  "pic": "KC02.TM2",
+  "note": "Jun's caption (dark on white)",
+  "ops": [
+   {
+    "fill": [
+     57,
+     2,
+     152,
+     15
+    ],
+    "index": 0
+   },
+   {
+    "text": "“Gate G19...”",
+    "box": [
+     57,
+     2,
+     152,
+     15
+    ],
+    "size": 13,
+    "color": [
+     52,
+     52,
+     52
+    ],
+    "minr": 0.6
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/AIRPORT",
+  "pic": "KC02A.TM2",
+  "note": "glow copy of KC02 (white blur on black): blur faked with 2 layered outlines",
+  "ops": [
+   {
+    "fill": [
+     55,
+     0,
+     154,
+     16
+    ],
+    "index": 1
+   },
+   {
+    "text": "“Gate G19...”",
+    "box": [
+     55,
+     0,
+     154,
+     16
+    ],
+    "size": 13,
+    "color": [
+     140,
+     140,
+     140
+    ],
+    "outline": [
+     60,
+     60,
+     60
+    ],
+    "ow": 2
+   },
+   {
+    "text": "“Gate G19...”",
+    "box": [
+     55,
+     0,
+     154,
+     16
+    ],
+    "size": 13,
+    "color": [
+     226,
+     226,
+     226
+    ],
+    "outline": [
+     170,
+     170,
+     170
+    ],
+    "ow": 1
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/AIRPORT",
+  "pic": "KC03.TM2",
+  "note": "Jun's caption (dark on white)",
+  "ops": [
+   {
+    "fill": [
+     33,
+     2,
+     176,
+     15
+    ],
+    "index": 0
+   },
+   {
+    "text": "“The burger shop...”",
+    "box": [
+     33,
+     2,
+     176,
+     15
+    ],
+    "size": 13,
+    "color": [
+     52,
+     52,
+     52
+    ],
+    "minr": 0.6
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/AIRPORT",
+  "pic": "KC03A.TM2",
+  "note": "glow copy of KC03 (white blur on black): blur faked with 2 layered outlines",
+  "ops": [
+   {
+    "fill": [
+     31,
+     0,
+     178,
+     16
+    ],
+    "index": 1
+   },
+   {
+    "text": "“The burger shop...”",
+    "box": [
+     31,
+     0,
+     178,
+     16
+    ],
+    "size": 13,
+    "color": [
+     140,
+     140,
+     140
+    ],
+    "outline": [
+     60,
+     60,
+     60
+    ],
+    "ow": 2
+   },
+   {
+    "text": "“The burger shop...”",
+    "box": [
+     31,
+     0,
+     178,
+     16
+    ],
+    "size": 13,
+    "color": [
+     226,
+     226,
+     226
+    ],
+    "outline": [
+     170,
+     170,
+     170
+    ],
+    "ow": 1
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/AIRPORT",
+  "pic": "KC04.TM2",
+  "note": "Jun's caption (dark on white)",
+  "ops": [
+   {
+    "fill": [
+     69,
+     2,
+     140,
+     15
+    ],
+    "index": 0
+   },
+   {
+    "text": "“Corridor...”",
+    "box": [
+     69,
+     2,
+     140,
+     15
+    ],
+    "size": 13,
+    "color": [
+     52,
+     52,
+     52
+    ],
+    "minr": 0.6
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/AIRPORT",
+  "pic": "KC04A.TM2",
+  "note": "glow copy of KC04 (white blur on black): blur faked with 2 layered outlines",
+  "ops": [
+   {
+    "fill": [
+     67,
+     0,
+     142,
+     16
+    ],
+    "index": 1
+   },
+   {
+    "text": "“Corridor...”",
+    "box": [
+     67,
+     0,
+     142,
+     16
+    ],
+    "size": 13,
+    "color": [
+     140,
+     140,
+     140
+    ],
+    "outline": [
+     60,
+     60,
+     60
+    ],
+    "ow": 2
+   },
+   {
+    "text": "“Corridor...”",
+    "box": [
+     67,
+     0,
+     142,
+     16
+    ],
+    "size": 13,
+    "color": [
+     226,
+     226,
+     226
+    ],
+    "outline": [
+     170,
+     170,
+     170
+    ],
+    "ow": 1
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/AIRPORT",
+  "pic": "KC05.TM2",
+  "note": "Jun's caption (dark on white)",
+  "ops": [
+   {
+    "fill": [
+     39,
+     2,
+     170,
+     15
+    ],
+    "index": 0
+   },
+   {
+    "text": "“The ticket counter...”",
+    "box": [
+     39,
+     2,
+     170,
+     15
+    ],
+    "size": 13,
+    "color": [
+     52,
+     52,
+     52
+    ],
+    "minr": 0.6
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/AIRPORT",
+  "pic": "KC05A.TM2",
+  "note": "glow copy of KC05 (white blur on black): blur faked with 2 layered outlines",
+  "ops": [
+   {
+    "fill": [
+     37,
+     0,
+     172,
+     16
+    ],
+    "index": 1
+   },
+   {
+    "text": "“The ticket counter...”",
+    "box": [
+     37,
+     0,
+     172,
+     16
+    ],
+    "size": 13,
+    "color": [
+     140,
+     140,
+     140
+    ],
+    "outline": [
+     60,
+     60,
+     60
+    ],
+    "ow": 2
+   },
+   {
+    "text": "“The ticket counter...”",
+    "box": [
+     37,
+     0,
+     172,
+     16
+    ],
+    "size": 13,
+    "color": [
+     226,
+     226,
+     226
+    ],
+    "outline": [
+     170,
+     170,
+     170
+    ],
+    "ow": 1
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/AIRPORT",
+  "pic": "KC06.TM2",
+  "note": "Jun's caption (dark on white)",
+  "ops": [
+   {
+    "fill": [
+     84,
+     2,
+     125,
+     15
+    ],
+    "index": 0
+   },
+   {
+    "text": "“...!!!”",
+    "box": [
+     84,
+     2,
+     125,
+     15
+    ],
+    "size": 13,
+    "color": [
+     52,
+     52,
+     52
+    ],
+    "minr": 0.6
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/AIRPORT",
+  "pic": "KC06A.TM2",
+  "note": "glow copy of KC06 (white blur on black): blur faked with 2 layered outlines",
+  "ops": [
+   {
+    "fill": [
+     82,
+     0,
+     127,
+     16
+    ],
+    "index": 1
+   },
+   {
+    "text": "“...!!!”",
+    "box": [
+     82,
+     0,
+     127,
+     16
+    ],
+    "size": 13,
+    "color": [
+     140,
+     140,
+     140
+    ],
+    "outline": [
+     60,
+     60,
+     60
+    ],
+    "ow": 2
+   },
+   {
+    "text": "“...!!!”",
+    "box": [
+     82,
+     0,
+     127,
+     16
+    ],
+    "size": 13,
+    "color": [
+     226,
+     226,
+     226
+    ],
+    "outline": [
+     170,
+     170,
+     170
+    ],
+    "ow": 1
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/AIRPORT",
+  "pic": "KC07.TM2",
+  "note": "Jun's caption (dark on white)",
+  "ops": [
+   {
+    "fill": [
+     29,
+     2,
+     178,
+     15
+    ],
+    "index": 0
+   },
+   {
+    "text": "“Where on earth is she...?”",
+    "box": [
+     29,
+     2,
+     178,
+     15
+    ],
+    "size": 13,
+    "color": [
+     52,
+     52,
+     52
+    ],
+    "minr": 0.6
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/AIRPORT",
+  "pic": "KC07A.TM2",
+  "note": "glow copy of KC07 (white blur on black): blur faked with 2 layered outlines",
+  "ops": [
+   {
+    "fill": [
+     27,
+     0,
+     180,
+     16
+    ],
+    "index": 1
+   },
+   {
+    "text": "“Where on earth is she...?”",
+    "box": [
+     27,
+     0,
+     180,
+     16
+    ],
+    "size": 13,
+    "color": [
+     140,
+     140,
+     140
+    ],
+    "outline": [
+     60,
+     60,
+     60
+    ],
+    "ow": 2
+   },
+   {
+    "text": "“Where on earth is she...?”",
+    "box": [
+     27,
+     0,
+     180,
+     16
+    ],
+    "size": 13,
+    "color": [
+     226,
+     226,
+     226
+    ],
+    "outline": [
+     170,
+     170,
+     170
+    ],
+    "ow": 1
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/AIRPORT",
+  "pic": "KC08.TM2",
+  "note": "Jun's caption (dark on white)",
+  "ops": [
+   {
+    "fill": [
+     20,
+     2,
+     187,
+     15
+    ],
+    "index": 0
+   },
+   {
+    "text": "“Looks like she isn't here...”",
+    "box": [
+     20,
+     2,
+     187,
+     15
+    ],
+    "size": 13,
+    "color": [
+     52,
+     52,
+     52
+    ],
+    "minr": 0.6
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/AIRPORT",
+  "pic": "KC08A.TM2",
+  "note": "glow copy of KC08 (white blur on black): blur faked with 2 layered outlines",
+  "ops": [
+   {
+    "fill": [
+     18,
+     0,
+     189,
+     16
+    ],
+    "index": 1
+   },
+   {
+    "text": "“Looks like she isn't here...”",
+    "box": [
+     18,
+     0,
+     189,
+     16
+    ],
+    "size": 13,
+    "color": [
+     140,
+     140,
+     140
+    ],
+    "outline": [
+     60,
+     60,
+     60
+    ],
+    "ow": 2
+   },
+   {
+    "text": "“Looks like she isn't here...”",
+    "box": [
+     18,
+     0,
+     189,
+     16
+    ],
+    "size": 13,
+    "color": [
+     226,
+     226,
+     226
+    ],
+    "outline": [
+     170,
+     170,
+     170
+    ],
+    "ow": 1
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/AIRPORT",
+  "pic": "KC10.TM2",
+  "note": "Jun's caption (dark on white)",
+  "ops": [
+   {
+    "fill": [
+     59,
+     1,
+     154,
+     15
+    ],
+    "index": 0
+   },
+   {
+    "text": "“A swan boat?”",
+    "box": [
+     59,
+     1,
+     154,
+     15
+    ],
+    "size": 13,
+    "color": [
+     52,
+     52,
+     52
+    ],
+    "minr": 0.6
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/AIRPORT",
+  "pic": "KC10A.TM2",
+  "note": "glow copy of KC10 (white blur on black): blur faked with 2 layered outlines",
+  "ops": [
+   {
+    "fill": [
+     57,
+     0,
+     157,
+     16
+    ],
+    "index": 1
+   },
+   {
+    "text": "“A swan boat?”",
+    "box": [
+     57,
+     0,
+     157,
+     16
+    ],
+    "size": 13,
+    "color": [
+     140,
+     140,
+     140
+    ],
+    "outline": [
+     60,
+     60,
+     60
+    ],
+    "ow": 2
+   },
+   {
+    "text": "“A swan boat?”",
+    "box": [
+     57,
+     0,
+     157,
+     16
+    ],
+    "size": 13,
+    "color": [
+     226,
+     226,
+     226
+    ],
+    "outline": [
+     170,
+     170,
+     170
+    ],
+    "ow": 1
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/AIRPORT",
+  "pic": "KC3001.TM2",
+  "note": "location sign (white, thick dark outline)",
+  "ops": [
+   {
+    "fill": [
+     35,
+     4,
+     296,
+     41
+    ],
+    "index": 0
+   },
+   {
+    "text": "BURGER SHOP",
+    "box": [
+     35,
+     4,
+     296,
+     41
+    ],
+    "size": 38,
+    "color": [
+     250,
+     250,
+     250
+    ],
+    "outline": [
+     16,
+     16,
+     16
+    ],
+    "ow": 3,
+    "align": "center"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/AIRPORT",
+  "pic": "KC3002.TM2",
+  "note": "location sign (white, thick dark outline)",
+  "ops": [
+   {
+    "fill": [
+     103,
+     3,
+     295,
+     39
+    ],
+    "index": 0
+   },
+   {
+    "text": "GATE G19",
+    "box": [
+     103,
+     3,
+     295,
+     39
+    ],
+    "size": 38,
+    "color": [
+     250,
+     250,
+     250
+    ],
+    "outline": [
+     16,
+     16,
+     16
+    ],
+    "ow": 3,
+    "align": "right"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/AIRPORT",
+  "pic": "KC3003.TM2",
+  "note": "location sign (white, thick dark outline)",
+  "ops": [
+   {
+    "fill": [
+     5,
+     4,
+     294,
+     39
+    ],
+    "index": 0
+   },
+   {
+    "text": "TICKET COUNTER",
+    "box": [
+     5,
+     4,
+     294,
+     39
+    ],
+    "size": 38,
+    "color": [
+     250,
+     250,
+     250
+    ],
+    "outline": [
+     16,
+     16,
+     16
+    ],
+    "ow": 3,
+    "align": "center"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/AIRPORT",
+  "pic": "KC3004.TM2",
+  "note": "location sign (white, thick dark outline)",
+  "ops": [
+   {
+    "fill": [
+     164,
+     5,
+     295,
+     41
+    ],
+    "index": 0
+   },
+   {
+    "text": "CORRIDOR",
+    "box": [
+     164,
+     5,
+     295,
+     41
+    ],
+    "size": 29,
+    "color": [
+     250,
+     250,
+     250
+    ],
+    "outline": [
+     16,
+     16,
+     16
+    ],
+    "ow": 3,
+    "align": "right"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/AIRPORT",
+  "pic": "KCZ7777.TM2",
+  "note": "stage title card: red line + white line on dark red-black",
+  "ops": [
+   {
+    "fill": [
+     111,
+     16,
+     292,
+     44
+    ],
+    "index": 1
+   },
+   {
+    "fill": [
+     33,
+     50,
+     370,
+     79
+    ],
+    "index": 1
+   },
+   {
+    "text": "AIRPORT STAGE",
+    "box": [
+     111,
+     16,
+     292,
+     44
+    ],
+    "size": 26,
+    "color": [
+     248,
+     0,
+     2
+    ]
+   },
+   {
+    "text": "Find Lady Berg Katse",
+    "box": [
+     33,
+     50,
+     370,
+     79
+    ],
+    "size": 26,
+    "color": [
+     252,
+     252,
+     252
+    ]
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/FIRE_O",
+  "pic": "KCZ7778.TM2",
+  "note": "stage title card: red line + white line on dark red-black",
+  "ops": [
+   {
+    "fill": [
+     78,
+     15,
+     322,
+     44
+    ],
+    "index": 1
+   },
+   {
+    "fill": [
+     78,
+     49,
+     320,
+     78
+    ],
+    "index": 1
+   },
+   {
+    "text": "FIRE-EATING DRAGON STAGE",
+    "box": [
+     78,
+     15,
+     322,
+     44
+    ],
+    "size": 24,
+    "color": [
+     248,
+     0,
+     2
+    ]
+   },
+   {
+    "text": "Destroy the Enemy Mecha",
+    "box": [
+     78,
+     49,
+     320,
+     78
+    ],
+    "size": 26,
+    "color": [
+     252,
+     252,
+     252
+    ]
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/AIRPORT",
+  "pic": "KF0001.TM2",
+  "note": "departure board zoom frame: 出発 / 出発時刻 / 搭乗口 / 目的地 (DEPARTURES widened into the empty board space: whole board is one picture)",
+  "ops": [
+   {
+    "match": [
+     [
+      216,
+      216,
+      216
+     ],
+     [
+      110,
+      110,
+      110
+     ]
+    ],
+    "tol": 66,
+    "grow": 1,
+    "erase": [
+     308,
+     40,
+     326,
+     54
+    ]
+   },
+   {
+    "text": "DEPARTURES",
+    "box": [
+     305,
+     41,
+     329,
+     52
+    ],
+    "size": 8,
+    "color": [
+     216,
+     216,
+     216
+    ]
+   },
+   {
+    "fill": [
+     301,
+     54,
+     315,
+     61
+    ],
+    "color": [
+     16,
+     16,
+     16
+    ]
+   },
+   {
+    "text": "TIME",
+    "box": [
+     301,
+     54,
+     314,
+     61
+    ],
+    "size": 5,
+    "color": [
+     216,
+     216,
+     216
+    ]
+   },
+   {
+    "fill": [
+     329,
+     49,
+     342,
+     55
+    ],
+    "color": [
+     32,
+     32,
+     32
+    ]
+   },
+   {
+    "text": "GATE",
+    "box": [
+     329,
+     49,
+     341,
+     55
+    ],
+    "size": 5,
+    "color": [
+     216,
+     216,
+     216
+    ]
+   },
+   {
+    "fill": [
+     360,
+     43,
+     374,
+     49
+    ],
+    "color": [
+     32,
+     32,
+     32
+    ]
+   },
+   {
+    "text": "DEST.",
+    "box": [
+     360,
+     43,
+     373,
+     49
+    ],
+    "size": 5,
+    "color": [
+     216,
+     216,
+     216
+    ]
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/AIRPORT",
+  "pic": "KF0002.TM2",
+  "note": "departure board zoom frame: 出発 / 出発時刻 / 搭乗口 / 目的地 (DEPARTURES widened into the empty board space: whole board is one picture)",
+  "ops": [
+   {
+    "match": [
+     [
+      216,
+      216,
+      216
+     ],
+     [
+      110,
+      110,
+      110
+     ]
+    ],
+    "tol": 66,
+    "grow": 1,
+    "erase": [
+     290,
+     36,
+     310,
+     52
+    ]
+   },
+   {
+    "text": "DEPARTURES",
+    "box": [
+     287,
+     37,
+     314,
+     50
+    ],
+    "size": 10,
+    "color": [
+     216,
+     216,
+     216
+    ]
+   },
+   {
+    "fill": [
+     282,
+     51,
+     297,
+     57
+    ],
+    "color": [
+     24,
+     24,
+     24
+    ]
+   },
+   {
+    "text": "TIME",
+    "box": [
+     282,
+     51,
+     296,
+     57
+    ],
+    "size": 5,
+    "color": [
+     216,
+     216,
+     216
+    ]
+   },
+   {
+    "fill": [
+     313,
+     46,
+     327,
+     53
+    ],
+    "color": [
+     24,
+     24,
+     24
+    ]
+   },
+   {
+    "text": "GATE",
+    "box": [
+     313,
+     46,
+     326,
+     53
+    ],
+    "size": 5,
+    "color": [
+     216,
+     216,
+     216
+    ]
+   },
+   {
+    "fill": [
+     348,
+     40,
+     360,
+     47
+    ],
+    "color": [
+     40,
+     40,
+     40
+    ]
+   },
+   {
+    "text": "DEST.",
+    "box": [
+     348,
+     40,
+     359,
+     47
+    ],
+    "size": 5,
+    "color": [
+     216,
+     216,
+     216
+    ]
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/AIRPORT",
+  "pic": "KF0003.TM2",
+  "note": "departure board zoom frame: 出発 / 出発時刻 / 搭乗口 / 目的地 (DEPARTURES widened into the empty board space: whole board is one picture)",
+  "ops": [
+   {
+    "match": [
+     [
+      216,
+      216,
+      216
+     ],
+     [
+      110,
+      110,
+      110
+     ]
+    ],
+    "tol": 66,
+    "grow": 1,
+    "erase": [
+     262,
+     30,
+     284,
+     47
+    ]
+   },
+   {
+    "text": "DEPARTURES",
+    "box": [
+     259,
+     31,
+     288,
+     45
+    ],
+    "size": 10,
+    "color": [
+     216,
+     216,
+     216
+    ]
+   },
+   {
+    "fill": [
+     253,
+     47,
+     270,
+     55
+    ],
+    "color": [
+     24,
+     24,
+     24
+    ]
+   },
+   {
+    "text": "TIME",
+    "box": [
+     253,
+     47,
+     269,
+     55
+    ],
+    "size": 6,
+    "color": [
+     216,
+     216,
+     216
+    ]
+   },
+   {
+    "fill": [
+     289,
+     41,
+     303,
+     47
+    ],
+    "color": [
+     40,
+     40,
+     40
+    ]
+   },
+   {
+    "text": "GATE",
+    "box": [
+     289,
+     41,
+     302,
+     47
+    ],
+    "size": 6,
+    "color": [
+     216,
+     216,
+     216
+    ]
+   },
+   {
+    "fill": [
+     329,
+     34,
+     346,
+     41
+    ],
+    "color": [
+     40,
+     40,
+     40
+    ]
+   },
+   {
+    "text": "DEST.",
+    "box": [
+     329,
+     34,
+     345,
+     41
+    ],
+    "size": 6,
+    "color": [
+     216,
+     216,
+     216
+    ]
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/AIRPORT",
+  "pic": "KF0004.TM2",
+  "note": "departure board zoom frame: 出発 / 出発時刻 / 搭乗口 / 目的地 (DEPARTURES widened into the empty board space: whole board is one picture)",
+  "ops": [
+   {
+    "match": [
+     [
+      216,
+      216,
+      216
+     ],
+     [
+      150,
+      150,
+      150
+     ]
+    ],
+    "tol": 66,
+    "grow": 1,
+    "erase": [
+     229,
+     25,
+     254,
+     41
+    ]
+   },
+   {
+    "text": "DEPARTURES",
+    "box": [
+     221,
+     27,
+     253,
+     39
+    ],
+    "size": 8,
+    "color": [
+     216,
+     216,
+     216
+    ]
+   },
+   {
+    "fill": [
+     215,
+     42,
+     235,
+     50
+    ],
+    "color": [
+     32,
+     32,
+     32
+    ]
+   },
+   {
+    "text": "TIME",
+    "box": [
+     215,
+     42,
+     234,
+     50
+    ],
+    "size": 7,
+    "color": [
+     216,
+     216,
+     216
+    ]
+   },
+   {
+    "fill": [
+     259,
+     36,
+     276,
+     44
+    ],
+    "color": [
+     40,
+     40,
+     40
+    ]
+   },
+   {
+    "text": "GATE",
+    "box": [
+     259,
+     36,
+     275,
+     44
+    ],
+    "size": 7,
+    "color": [
+     216,
+     216,
+     216
+    ]
+   },
+   {
+    "fill": [
+     308,
+     27,
+     328,
+     37
+    ],
+    "color": [
+     40,
+     40,
+     40
+    ]
+   },
+   {
+    "text": "DEST.",
+    "box": [
+     308,
+     27,
+     327,
+     37
+    ],
+    "size": 7,
+    "color": [
+     216,
+     216,
+     216
+    ]
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/AIRPORT",
+  "pic": "KF0005.TM2",
+  "note": "departure board zoom frame: 出発 / 出発時刻 / 搭乗口 / 目的地 (DEPARTURES widened into the empty board space: whole board is one picture)",
+  "ops": [
+   {
+    "match": [
+     [
+      216,
+      216,
+      216
+     ],
+     [
+      150,
+      150,
+      150
+     ]
+    ],
+    "tol": 66,
+    "grow": 1,
+    "erase": [
+     198,
+     18,
+     227,
+     36
+    ]
+   },
+   {
+    "text": "DEPARTURES",
+    "box": [
+     188,
+     20,
+     230,
+     34
+    ],
+    "size": 8,
+    "color": [
+     216,
+     216,
+     216
+    ]
+   },
+   {
+    "fill": [
+     181,
+     38,
+     204,
+     47
+    ],
+    "color": [
+     32,
+     32,
+     32
+    ]
+   },
+   {
+    "text": "TIME",
+    "box": [
+     181,
+     38,
+     203,
+     47
+    ],
+    "size": 8,
+    "color": [
+     216,
+     216,
+     216
+    ]
+   },
+   {
+    "fill": [
+     233,
+     31,
+     254,
+     41
+    ],
+    "color": [
+     48,
+     48,
+     48
+    ]
+   },
+   {
+    "text": "GATE",
+    "box": [
+     233,
+     31,
+     253,
+     41
+    ],
+    "size": 8,
+    "color": [
+     216,
+     216,
+     216
+    ]
+   },
+   {
+    "fill": [
+     293,
+     22,
+     315,
+     32
+    ],
+    "color": [
+     48,
+     48,
+     48
+    ]
+   },
+   {
+    "text": "DEST.",
+    "box": [
+     293,
+     22,
+     314,
+     32
+    ],
+    "size": 8,
+    "color": [
+     216,
+     216,
+     216
+    ]
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/AIRPORT",
+  "pic": "KF0006.TM2",
+  "note": "departure board zoom frame: 出発 / 出発時刻 / 搭乗口 / 目的地 (DEPARTURES widened into the empty board space: whole board is one picture)",
+  "ops": [
+   {
+    "match": [
+     [
+      216,
+      216,
+      216
+     ],
+     [
+      150,
+      150,
+      150
+     ]
+    ],
+    "tol": 66,
+    "grow": 1,
+    "erase": [
+     178,
+     14,
+     213,
+     34
+    ]
+   },
+   {
+    "text": "DEPARTURES",
+    "box": [
+     163,
+     16,
+     222,
+     32
+    ],
+    "size": 10,
+    "color": [
+     216,
+     216,
+     216
+    ]
+   },
+   {
+    "match": [
+     [
+      216,
+      216,
+      216
+     ],
+     [
+      150,
+      150,
+      150
+     ]
+    ],
+    "tol": 66,
+    "grow": 1,
+    "erase": [
+     157,
+     36,
+     182,
+     45
+    ]
+   },
+   {
+    "text": "TIME",
+    "box": [
+     158,
+     37,
+     181,
+     45
+    ],
+    "size": 12,
+    "color": [
+     216,
+     216,
+     216
+    ]
+   },
+   {
+    "match": [
+     [
+      216,
+      216,
+      216
+     ],
+     [
+      150,
+      150,
+      150
+     ]
+    ],
+    "tol": 66,
+    "grow": 1,
+    "erase": [
+     222,
+     30,
+     245,
+     39
+    ]
+   },
+   {
+    "text": "GATE",
+    "box": [
+     223,
+     31,
+     244,
+     39
+    ],
+    "size": 10,
+    "color": [
+     216,
+     216,
+     216
+    ]
+   },
+   {
+    "match": [
+     [
+      216,
+      216,
+      216
+     ],
+     [
+      150,
+      150,
+      150
+     ]
+    ],
+    "tol": 66,
+    "grow": 1,
+    "erase": [
+     296,
+     22,
+     322,
+     32
+    ]
+   },
+   {
+    "text": "DESTINATION",
+    "box": [
+     297,
+     23,
+     351,
+     31
+    ],
+    "size": 8,
+    "color": [
+     216,
+     216,
+     216
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/AIRPORT",
+  "pic": "KF0007.TM2",
+  "note": "departure board zoom frame: 出発 / 出発時刻 / 搭乗口 / 目的地 (DEPARTURES widened into the empty board space: whole board is one picture)",
+  "ops": [
+   {
+    "match": [
+     [
+      216,
+      216,
+      216
+     ],
+     [
+      150,
+      150,
+      150
+     ]
+    ],
+    "tol": 66,
+    "grow": 1,
+    "erase": [
+     165,
+     10,
+     211,
+     34
+    ]
+   },
+   {
+    "text": "DEPARTURES",
+    "box": [
+     142,
+     12,
+     225,
+     32
+    ],
+    "size": 14,
+    "color": [
+     216,
+     216,
+     216
+    ]
+   },
+   {
+    "match": [
+     [
+      216,
+      216,
+      216
+     ],
+     [
+      150,
+      150,
+      150
+     ]
+    ],
+    "tol": 66,
+    "grow": 1,
+    "erase": [
+     135,
+     37,
+     168,
+     48
+    ]
+   },
+   {
+    "text": "TIME",
+    "box": [
+     136,
+     38,
+     167,
+     48
+    ],
+    "size": 15,
+    "color": [
+     216,
+     216,
+     216
+    ]
+   },
+   {
+    "match": [
+     [
+      216,
+      216,
+      216
+     ],
+     [
+      150,
+      150,
+      150
+     ]
+    ],
+    "tol": 66,
+    "grow": 1,
+    "erase": [
+     223,
+     32,
+     252,
+     43
+    ]
+   },
+   {
+    "text": "GATE",
+    "box": [
+     224,
+     33,
+     251,
+     43
+    ],
+    "size": 13,
+    "color": [
+     216,
+     216,
+     216
+    ]
+   },
+   {
+    "match": [
+     [
+      216,
+      216,
+      216
+     ],
+     [
+      150,
+      150,
+      150
+     ]
+    ],
+    "tol": 66,
+    "grow": 1,
+    "erase": [
+     320,
+     25,
+     353,
+     37
+    ]
+   },
+   {
+    "text": "DESTINATION",
+    "box": [
+     321,
+     26,
+     392,
+     37
+    ],
+    "size": 11,
+    "color": [
+     216,
+     216,
+     216
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/AIRPORT",
+  "pic": "KF0008.TM2",
+  "note": "departure board zoom frame: 出発 / 出発時刻 / 搭乗口 / 目的地 (DEPARTURES widened into the empty board space: whole board is one picture)",
+  "ops": [
+   {
+    "match": [
+     [
+      216,
+      216,
+      216
+     ],
+     [
+      150,
+      150,
+      150
+     ]
+    ],
+    "tol": 66,
+    "grow": 1,
+    "erase": [
+     159,
+     7,
+     220,
+     36
+    ]
+   },
+   {
+    "text": "DEPARTURES",
+    "box": [
+     124,
+     9,
+     242,
+     34
+    ],
+    "size": 21,
+    "color": [
+     216,
+     216,
+     216
+    ]
+   },
+   {
+    "match": [
+     [
+      216,
+      216,
+      216
+     ],
+     [
+      150,
+      150,
+      150
+     ]
+    ],
+    "tol": 66,
+    "grow": 1,
+    "erase": [
+     116,
+     41,
+     162,
+     53
+    ]
+   },
+   {
+    "text": "TIME",
+    "box": [
+     117,
+     42,
+     161,
+     53
+    ],
+    "size": 16,
+    "color": [
+     216,
+     216,
+     216
+    ]
+   },
+   {
+    "match": [
+     [
+      216,
+      216,
+      216
+     ],
+     [
+      150,
+      150,
+      150
+     ]
+    ],
+    "tol": 66,
+    "grow": 1,
+    "erase": [
+     238,
+     38,
+     276,
+     50
+    ]
+   },
+   {
+    "text": "GATE",
+    "box": [
+     239,
+     39,
+     275,
+     50
+    ],
+    "size": 15,
+    "color": [
+     216,
+     216,
+     216
+    ]
+   },
+   {
+    "match": [
+     [
+      216,
+      216,
+      216
+     ],
+     [
+      150,
+      150,
+      150
+     ]
+    ],
+    "tol": 66,
+    "grow": 1,
+    "erase": [
+     366,
+     34,
+     400,
+     46
+    ]
+   },
+   {
+    "text": "DESTINATION",
+    "box": [
+     367,
+     35,
+     400,
+     46
+    ],
+    "size": 12,
+    "color": [
+     216,
+     216,
+     216
+    ],
+    "align": "left",
+    "squeeze": false
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/AIRPORT",
+  "pic": "KF0009.TM2",
+  "note": "departure board zoom frame: 出発 / 出発時刻 / 搭乗口 / 目的地 (DEPARTURES widened into the empty board space: whole board is one picture)",
+  "ops": [
+   {
+    "match": [
+     [
+      216,
+      216,
+      216
+     ],
+     [
+      150,
+      150,
+      150
+     ]
+    ],
+    "tol": 66,
+    "grow": 1,
+    "erase": [
+     158,
+     5,
+     240,
+     40
+    ]
+   },
+   {
+    "text": "DEPARTURES",
+    "box": [
+     109,
+     7,
+     271,
+     38
+    ],
+    "size": 29,
+    "color": [
+     216,
+     216,
+     216
+    ]
+   },
+   {
+    "match": [
+     [
+      216,
+      216,
+      216
+     ],
+     [
+      150,
+      150,
+      150
+     ]
+    ],
+    "tol": 66,
+    "grow": 1,
+    "erase": [
+     99,
+     47,
+     163,
+     62
+    ]
+   },
+   {
+    "text": "TIME",
+    "box": [
+     100,
+     48,
+     162,
+     62
+    ],
+    "size": 20,
+    "color": [
+     216,
+     216,
+     216
+    ]
+   },
+   {
+    "match": [
+     [
+      216,
+      216,
+      216
+     ],
+     [
+      150,
+      150,
+      150
+     ]
+    ],
+    "tol": 66,
+    "grow": 1,
+    "erase": [
+     263,
+     45,
+     312,
+     60
+    ]
+   },
+   {
+    "text": "GATE",
+    "box": [
+     264,
+     46,
+     311,
+     60
+    ],
+    "size": 20,
+    "color": [
+     216,
+     216,
+     216
+    ]
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/AIRPORT",
+  "pic": "KF0010.TM2",
+  "note": "departure board zoom frame: 出発 / 出発時刻 / 搭乗口 / 目的地 (DEPARTURES widened into the empty board space: whole board is one picture)",
+  "ops": [
+   {
+    "match": [
+     [
+      216,
+      216,
+      216
+     ],
+     [
+      150,
+      150,
+      150
+     ]
+    ],
+    "tol": 66,
+    "grow": 1,
+    "erase": [
+     161,
+     4,
+     252,
+     43
+    ]
+   },
+   {
+    "text": "DEPARTURES",
+    "box": [
+     102,
+     6,
+     289,
+     41
+    ],
+    "size": 33,
+    "color": [
+     216,
+     216,
+     216
+    ]
+   },
+   {
+    "match": [
+     [
+      216,
+      216,
+      216
+     ],
+     [
+      150,
+      150,
+      150
+     ]
+    ],
+    "tol": 66,
+    "grow": 1,
+    "erase": [
+     93,
+     51,
+     165,
+     67
+    ]
+   },
+   {
+    "text": "TIME",
+    "box": [
+     94,
+     52,
+     164,
+     67
+    ],
+    "size": 20,
+    "color": [
+     216,
+     216,
+     216
+    ]
+   },
+   {
+    "match": [
+     [
+      216,
+      216,
+      216
+     ],
+     [
+      150,
+      150,
+      150
+     ]
+    ],
+    "tol": 66,
+    "grow": 1,
+    "erase": [
+     280,
+     51,
+     334,
+     67
+    ]
+   },
+   {
+    "text": "GATE",
+    "box": [
+     281,
+     52,
+     333,
+     67
+    ],
+    "size": 20,
+    "color": [
+     216,
+     216,
+     216
+    ]
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BATTLE",
+  "pic": "KT01.TM2",
+  "note": "任務失敗 (MISSION FAILED) one kanji per tile, blue art kanji -> 'MIS'",
+  "ops": [
+   {
+    "fill": [
+     0,
+     1,
+     42,
+     42
+    ],
+    "index": 0
+   },
+   {
+    "text": "MIS",
+    "box": [
+     9,
+     1,
+     42,
+     42
+    ],
+    "size": 22,
+    "color": [
+     16,
+     73,
+     152
+    ],
+    "outline": [
+     215,
+     215,
+     215
+    ],
+    "ow": 4
+   },
+   {
+    "text": "MIS",
+    "box": [
+     9,
+     1,
+     42,
+     42
+    ],
+    "size": 22,
+    "color": [
+     16,
+     90,
+     170
+    ],
+    "outline": [
+     6,
+     6,
+     6
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BATTLE",
+  "pic": "KT02.TM2",
+  "note": "任務失敗 (MISSION FAILED) one kanji per tile, blue art kanji -> 'SION'",
+  "ops": [
+   {
+    "fill": [
+     0,
+     1,
+     42,
+     42
+    ],
+    "index": 0
+   },
+   {
+    "text": "SION",
+    "box": [
+     0,
+     1,
+     42,
+     42
+    ],
+    "size": 22,
+    "color": [
+     16,
+     73,
+     152
+    ],
+    "outline": [
+     215,
+     215,
+     215
+    ],
+    "ow": 4
+   },
+   {
+    "text": "SION",
+    "box": [
+     0,
+     1,
+     42,
+     42
+    ],
+    "size": 22,
+    "color": [
+     16,
+     90,
+     170
+    ],
+    "outline": [
+     6,
+     6,
+     6
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BATTLE",
+  "pic": "KT03.TM2",
+  "note": "任務失敗 (MISSION FAILED) one kanji per tile, blue art kanji -> 'FAIL'",
+  "ops": [
+   {
+    "fill": [
+     1,
+     1,
+     42,
+     42
+    ],
+    "index": 0
+   },
+   {
+    "text": "FAIL",
+    "box": [
+     4,
+     1,
+     42,
+     42
+    ],
+    "size": 22,
+    "color": [
+     16,
+     73,
+     152
+    ],
+    "outline": [
+     215,
+     215,
+     215
+    ],
+    "ow": 4
+   },
+   {
+    "text": "FAIL",
+    "box": [
+     4,
+     1,
+     42,
+     42
+    ],
+    "size": 22,
+    "color": [
+     16,
+     90,
+     170
+    ],
+    "outline": [
+     6,
+     6,
+     6
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BATTLE",
+  "pic": "KT04.TM2",
+  "note": "任務失敗 (MISSION FAILED) one kanji per tile, blue art kanji -> 'ED'",
+  "ops": [
+   {
+    "fill": [
+     0,
+     1,
+     43,
+     42
+    ],
+    "index": 0
+   },
+   {
+    "text": "ED",
+    "box": [
+     0,
+     1,
+     26,
+     42
+    ],
+    "size": 22,
+    "color": [
+     16,
+     73,
+     152
+    ],
+    "outline": [
+     215,
+     215,
+     215
+    ],
+    "ow": 4
+   },
+   {
+    "text": "ED",
+    "box": [
+     0,
+     1,
+     26,
+     42
+    ],
+    "size": 22,
+    "color": [
+     16,
+     90,
+     170
+    ],
+    "outline": [
+     6,
+     6,
+     6
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/FIRE_T",
+  "pic": "KT04.TM2",
+  "note": "敗北 (DEFEAT) one kanji per tile -> 'DE'",
+  "ops": [
+   {
+    "fill": [
+     0,
+     1,
+     43,
+     42
+    ],
+    "index": 0
+   },
+   {
+    "text": "DE",
+    "box": [
+     18,
+     1,
+     43,
+     42
+    ],
+    "size": 21,
+    "color": [
+     16,
+     73,
+     152
+    ],
+    "outline": [
+     215,
+     215,
+     215
+    ],
+    "ow": 4
+   },
+   {
+    "text": "DE",
+    "box": [
+     18,
+     1,
+     43,
+     42
+    ],
+    "size": 21,
+    "color": [
+     16,
+     90,
+     170
+    ],
+    "outline": [
+     6,
+     6,
+     6
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/FIRE_T",
+  "pic": "KT05T.TM2",
+  "note": "敗北 (DEFEAT) one kanji per tile -> 'FEAT'",
+  "ops": [
+   {
+    "fill": [
+     1,
+     2,
+     42,
+     42
+    ],
+    "index": 0
+   },
+   {
+    "text": "FEAT",
+    "box": [
+     1,
+     2,
+     42,
+     42
+    ],
+    "size": 21,
+    "color": [
+     16,
+     73,
+     152
+    ],
+    "outline": [
+     215,
+     215,
+     215
+    ],
+    "ow": 4
+   },
+   {
+    "text": "FEAT",
+    "box": [
+     1,
+     2,
+     42,
+     42
+    ],
+    "size": 21,
+    "color": [
+     16,
+     90,
+     170
+    ],
+    "outline": [
+     6,
+     6,
+     6
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/FIRE_I",
+  "pic": "KT05R.TM2",
+  "note": "逃走 (ESCAPED) one kanji per tile -> 'ESCA'",
+  "ops": [
+   {
+    "fill": [
+     0,
+     1,
+     42,
+     43
+    ],
+    "index": 0
+   },
+   {
+    "text": "ESCA",
+    "box": [
+     0,
+     1,
+     42,
+     43
+    ],
+    "size": 21,
+    "color": [
+     16,
+     73,
+     152
+    ],
+    "outline": [
+     215,
+     215,
+     215
+    ],
+    "ow": 4
+   },
+   {
+    "text": "ESCA",
+    "box": [
+     0,
+     1,
+     42,
+     43
+    ],
+    "size": 21,
+    "color": [
+     16,
+     90,
+     170
+    ],
+    "outline": [
+     6,
+     6,
+     6
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/FIRE_I",
+  "pic": "KT05S.TM2",
+  "note": "逃走 (ESCAPED) one kanji per tile -> 'PED'",
+  "ops": [
+   {
+    "fill": [
+     0,
+     2,
+     42,
+     42
+    ],
+    "index": 0
+   },
+   {
+    "text": "PED",
+    "box": [
+     0,
+     2,
+     34,
+     42
+    ],
+    "size": 21,
+    "color": [
+     16,
+     73,
+     152
+    ],
+    "outline": [
+     215,
+     215,
+     215
+    ],
+    "ow": 4
+   },
+   {
+    "text": "PED",
+    "box": [
+     0,
+     2,
+     34,
+     42
+    ],
+    "size": 21,
+    "color": [
+     16,
+     90,
+     170
+    ],
+    "outline": [
+     6,
+     6,
+     6
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/GZONE",
+  "pic": "CSZ8000.TM2",
+  "note": "終了 (END) one kanji per tile -> 'THE'",
+  "ops": [
+   {
+    "fill": [
+     0,
+     1,
+     58,
+     68
+    ],
+    "index": 0
+   },
+   {
+    "text": "THE",
+    "box": [
+     3,
+     1,
+     54,
+     68
+    ],
+    "size": 34,
+    "color": [
+     16,
+     73,
+     152
+    ],
+    "outline": [
+     215,
+     215,
+     215
+    ],
+    "ow": 4
+   },
+   {
+    "text": "THE",
+    "box": [
+     3,
+     1,
+     54,
+     68
+    ],
+    "size": 34,
+    "color": [
+     16,
+     90,
+     170
+    ],
+    "outline": [
+     6,
+     6,
+     6
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/GZONE",
+  "pic": "CSZ8001.TM2",
+  "note": "終了 (END) one kanji per tile -> 'END'",
+  "ops": [
+   {
+    "fill": [
+     2,
+     1,
+     56,
+     68
+    ],
+    "index": 0
+   },
+   {
+    "text": "END",
+    "box": [
+     2,
+     1,
+     56,
+     68
+    ],
+    "size": 34,
+    "color": [
+     16,
+     73,
+     152
+    ],
+    "outline": [
+     215,
+     215,
+     215
+    ],
+    "ow": 4
+   },
+   {
+    "text": "END",
+    "box": [
+     2,
+     1,
+     56,
+     68
+    ],
+    "size": 34,
+    "color": [
+     16,
+     90,
+     170
+    ],
+    "outline": [
+     6,
+     6,
+     6
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BATTLE",
+  "pic": "KT8003.TM2",
+  "note": "任務完了 (MISSION COMPLETE) black brush kanji per tile (8001=完 8002=務 8003=任 8004=了) -> 'MIS'",
+  "ops": [
+   {
+    "fill": [
+     3,
+     4,
+     118,
+     117
+    ],
+    "index": 0
+   },
+   {
+    "text": "MIS",
+    "box": [
+     46,
+     4,
+     118,
+     117
+    ],
+    "size": 56,
+    "color": [
+     0,
+     0,
+     0
+    ],
+    "smooth": false
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BATTLE",
+  "pic": "KT8002.TM2",
+  "note": "任務完了 (MISSION COMPLETE) black brush kanji per tile (8001=完 8002=務 8003=任 8004=了) -> 'SION'",
+  "ops": [
+   {
+    "fill": [
+     4,
+     4,
+     117,
+     115
+    ],
+    "index": 0
+   },
+   {
+    "text": "SION",
+    "box": [
+     4,
+     4,
+     99,
+     115
+    ],
+    "size": 56,
+    "color": [
+     0,
+     0,
+     0
+    ],
+    "smooth": false
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BATTLE",
+  "pic": "KT8001.TM2",
+  "note": "任務完了 (MISSION COMPLETE) black brush kanji per tile (8001=完 8002=務 8003=任 8004=了) -> 'COMP'",
+  "ops": [
+   {
+    "fill": [
+     4,
+     4,
+     117,
+     116
+    ],
+    "index": 0
+   },
+   {
+    "text": "COMP",
+    "box": [
+     4,
+     4,
+     117,
+     116
+    ],
+    "size": 56,
+    "color": [
+     0,
+     0,
+     0
+    ],
+    "smooth": false
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BATTLE",
+  "pic": "KT8004.TM2",
+  "note": "任務完了 (MISSION COMPLETE) black brush kanji per tile (8001=完 8002=務 8003=任 8004=了) -> 'LETE'",
+  "ops": [
+   {
+    "fill": [
+     8,
+     4,
+     113,
+     117
+    ],
+    "index": 0
+   },
+   {
+    "text": "LETE",
+    "box": [
+     8,
+     4,
+     100,
+     117
+    ],
+    "size": 56,
+    "color": [
+     0,
+     0,
+     0
+    ],
+    "smooth": false
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BATTLE",
+  "pic": "KT8003A.TM2",
+  "note": "mask copy (white on black) of 任務完了 tile -> 'MIS'",
+  "ops": [
+   {
+    "fill": [
+     3,
+     4,
+     118,
+     117
+    ],
+    "index": 1
+   },
+   {
+    "text": "MIS",
+    "box": [
+     46,
+     4,
+     118,
+     117
+    ],
+    "size": 56,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "smooth": false
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BATTLE",
+  "pic": "KT8002A.TM2",
+  "note": "mask copy (white on black) of 任務完了 tile -> 'SION'",
+  "ops": [
+   {
+    "fill": [
+     4,
+     4,
+     117,
+     115
+    ],
+    "index": 1
+   },
+   {
+    "text": "SION",
+    "box": [
+     4,
+     4,
+     99,
+     115
+    ],
+    "size": 56,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "smooth": false
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BATTLE",
+  "pic": "KT8001A.TM2",
+  "note": "mask copy (white on black) of 任務完了 tile -> 'COMP'",
+  "ops": [
+   {
+    "fill": [
+     4,
+     4,
+     117,
+     116
+    ],
+    "index": 1
+   },
+   {
+    "text": "COMP",
+    "box": [
+     4,
+     4,
+     117,
+     116
+    ],
+    "size": 56,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "smooth": false
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BATTLE",
+  "pic": "KT8004A.TM2",
+  "note": "mask copy (white on black) of 任務完了 tile -> 'LETE'",
+  "ops": [
+   {
+    "fill": [
+     8,
+     4,
+     113,
+     117
+    ],
+    "index": 1
+   },
+   {
+    "text": "LETE",
+    "box": [
+     8,
+     4,
+     100,
+     117
+    ],
+    "size": 56,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "smooth": false
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BATTLE",
+  "pic": "KTZ8002.TM2",
+  "note": "任務完了 large tiles (Z8001=完 Z8002=任 Z8003=務 Z8004=了) -> 'MIS'",
+  "ops": [
+   {
+    "fill": [
+     18,
+     5,
+     193,
+     202
+    ],
+    "index": 0
+   },
+   {
+    "text": "MIS",
+    "box": [
+     83,
+     5,
+     193,
+     202
+    ],
+    "size": 87,
+    "color": [
+     0,
+     0,
+     0
+    ],
+    "smooth": false
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BATTLE",
+  "pic": "KTZ8003.TM2",
+  "note": "任務完了 large tiles (Z8001=完 Z8002=任 Z8003=務 Z8004=了) -> 'SION'",
+  "ops": [
+   {
+    "fill": [
+     20,
+     8,
+     194,
+     202
+    ],
+    "index": 0
+   },
+   {
+    "text": "SION",
+    "box": [
+     20,
+     8,
+     166,
+     202
+    ],
+    "size": 87,
+    "color": [
+     0,
+     0,
+     0
+    ],
+    "smooth": false
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BATTLE",
+  "pic": "KTZ8001.TM2",
+  "note": "任務完了 large tiles (Z8001=完 Z8002=任 Z8003=務 Z8004=了) -> 'COMP'",
+  "ops": [
+   {
+    "fill": [
+     18,
+     7,
+     191,
+     202
+    ],
+    "index": 0
+   },
+   {
+    "text": "COMP",
+    "box": [
+     18,
+     7,
+     191,
+     202
+    ],
+    "size": 87,
+    "color": [
+     0,
+     0,
+     0
+    ],
+    "smooth": false
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BATTLE",
+  "pic": "KTZ8004.TM2",
+  "note": "任務完了 large tiles (Z8001=完 Z8002=任 Z8003=務 Z8004=了) -> 'LETE'",
+  "ops": [
+   {
+    "fill": [
+     26,
+     4,
+     188,
+     200
+    ],
+    "index": 0
+   },
+   {
+    "text": "LETE",
+    "box": [
+     26,
+     4,
+     167,
+     200
+    ],
+    "size": 87,
+    "color": [
+     0,
+     0,
+     0
+    ],
+    "smooth": false
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/MISSION",
+  "pic": "GA0017.TM2",
+  "note": "確定 (CONFIRMED) gold art kanji one per tile -> 'CON'",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     81,
+     65
+    ],
+    "index": 254
+   },
+   {
+    "text": "CON",
+    "box": [
+     33,
+     0,
+     81,
+     65
+    ],
+    "size": 29,
+    "color": [
+     224,
+     176,
+     56
+    ],
+    "outline": [
+     224,
+     0,
+     0
+    ],
+    "ow": 4
+   },
+   {
+    "text": "CON",
+    "box": [
+     33,
+     0,
+     81,
+     65
+    ],
+    "size": 29,
+    "color": [
+     224,
+     176,
+     56
+    ],
+    "outline": [
+     0,
+     0,
+     0
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/MISSION",
+  "pic": "GA0018.TM2",
+  "note": "確定 (CONFIRMED) gold art kanji one per tile -> 'FIRMED'",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     81,
+     65
+    ],
+    "index": 254
+   },
+   {
+    "text": "FIRMED",
+    "box": [
+     0,
+     0,
+     81,
+     65
+    ],
+    "size": 29,
+    "color": [
+     224,
+     176,
+     56
+    ],
+    "outline": [
+     224,
+     0,
+     0
+    ],
+    "ow": 4
+   },
+   {
+    "text": "FIRMED",
+    "box": [
+     0,
+     0,
+     81,
+     65
+    ],
+    "size": 29,
+    "color": [
+     224,
+     176,
+     56
+    ],
+    "outline": [
+     0,
+     0,
+     0
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/COMMON",
+  "pic": "GA0017.TM2",
+  "note": "確定 (CONFIRMED) gold art kanji one per tile -> 'CON'",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     81,
+     65
+    ],
+    "index": 254
+   },
+   {
+    "text": "CON",
+    "box": [
+     33,
+     0,
+     81,
+     65
+    ],
+    "size": 29,
+    "color": [
+     224,
+     176,
+     56
+    ],
+    "outline": [
+     224,
+     0,
+     0
+    ],
+    "ow": 4
+   },
+   {
+    "text": "CON",
+    "box": [
+     33,
+     0,
+     81,
+     65
+    ],
+    "size": 29,
+    "color": [
+     224,
+     176,
+     56
+    ],
+    "outline": [
+     0,
+     0,
+     0
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/COMMON",
+  "pic": "GA0018.TM2",
+  "note": "確定 (CONFIRMED) gold art kanji one per tile -> 'FIRMED'",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     81,
+     65
+    ],
+    "index": 254
+   },
+   {
+    "text": "FIRMED",
+    "box": [
+     0,
+     0,
+     81,
+     65
+    ],
+    "size": 29,
+    "color": [
+     224,
+     176,
+     56
+    ],
+    "outline": [
+     224,
+     0,
+     0
+    ],
+    "ow": 4
+   },
+   {
+    "text": "FIRMED",
+    "box": [
+     0,
+     0,
+     81,
+     65
+    ],
+    "size": 29,
+    "color": [
+     224,
+     176,
+     56
+    ],
+    "outline": [
+     0,
+     0,
+     0
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/GZONE",
+  "pic": "CS_NO_001.TM2",
+  "note": "card label on dark strip",
+  "ops": [
+   {
+    "fill": [
+     18,
+     104,
+     83,
+     120
+    ],
+    "index": 1
+   },
+   {
+    "text": "END",
+    "box": [
+     18,
+     104,
+     83,
+     120
+    ],
+    "size": 16,
+    "color": [
+     40,
+     150,
+     200
+    ],
+    "outline": [
+     4,
+     34,
+     128
+    ],
+    "ow": 1
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/GZONE",
+  "pic": "CS_NO_002.TM2",
+  "note": "card label on dark strip",
+  "ops": [
+   {
+    "fill": [
+     25,
+     104,
+     75,
+     120
+    ],
+    "index": 1
+   },
+   {
+    "text": "TOO BAD",
+    "box": [
+     25,
+     104,
+     75,
+     120
+    ],
+    "size": 15,
+    "color": [
+     90,
+     190,
+     60
+    ],
+    "outline": [
+     1,
+     70,
+     1
+    ],
+    "ow": 1
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/GZONE",
+  "pic": "CS_NO_004.TM2",
+  "note": "card label on dark strip",
+  "ops": [
+   {
+    "fill": [
+     18,
+     104,
+     79,
+     120
+    ],
+    "index": 1
+   },
+   {
+    "text": "CHANCE",
+    "box": [
+     18,
+     104,
+     79,
+     120
+    ],
+    "size": 16,
+    "color": [
+     240,
+     200,
+     70
+    ],
+    "outline": [
+     199,
+     49,
+     0
+    ],
+    "ow": 1
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/GZONE",
+  "pic": "KK3002.TM2",
+  "note": "episode title caption, ruby removed with the Japanese",
+  "ops": [
+   {
+    "fill": [
+     10,
+     40,
+     251,
+     100
+    ],
+    "index": 14
+   },
+   {
+    "fill": [
+     7,
+     134,
+     398,
+     187
+    ],
+    "index": 14
+   },
+   {
+    "text": "Airport Manhunt",
+    "box": [
+     13,
+     43,
+     251,
+     100
+    ],
+    "size": 39,
+    "color": [
+     240,
+     144,
+     24
+    ],
+    "outline": [
+     240,
+     144,
+     24
+    ],
+    "ow": 1,
+    "align": "left"
+   },
+   {
+    "text": "Airport Manhunt",
+    "box": [
+     10,
+     40,
+     248,
+     97
+    ],
+    "size": 39,
+    "color": [
+     248,
+     240,
+     0
+    ],
+    "outline": [
+     248,
+     200,
+     8
+    ],
+    "ow": 1,
+    "align": "left"
+   },
+   {
+    "text": "Stop Lady Berg Katse!",
+    "box": [
+     10,
+     137,
+     398,
+     187
+    ],
+    "size": 46,
+    "color": [
+     240,
+     144,
+     24
+    ],
+    "outline": [
+     240,
+     144,
+     24
+    ],
+    "ow": 1,
+    "align": "left"
+   },
+   {
+    "text": "Stop Lady Berg Katse!",
+    "box": [
+     7,
+     134,
+     395,
+     184
+    ],
+    "size": 46,
+    "color": [
+     248,
+     240,
+     0
+    ],
+    "outline": [
+     248,
+     200,
+     8
+    ],
+    "ow": 1,
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/COMMON",
+  "pic": "KK3002.TM2",
+  "note": "episode title caption, ruby removed with the Japanese",
+  "ops": [
+   {
+    "fill": [
+     10,
+     40,
+     251,
+     100
+    ],
+    "index": 14
+   },
+   {
+    "fill": [
+     7,
+     134,
+     398,
+     187
+    ],
+    "index": 14
+   },
+   {
+    "text": "Airport Manhunt",
+    "box": [
+     13,
+     43,
+     251,
+     100
+    ],
+    "size": 39,
+    "color": [
+     240,
+     144,
+     24
+    ],
+    "outline": [
+     240,
+     144,
+     24
+    ],
+    "ow": 1,
+    "align": "left"
+   },
+   {
+    "text": "Airport Manhunt",
+    "box": [
+     10,
+     40,
+     248,
+     97
+    ],
+    "size": 39,
+    "color": [
+     248,
+     240,
+     0
+    ],
+    "outline": [
+     248,
+     200,
+     8
+    ],
+    "ow": 1,
+    "align": "left"
+   },
+   {
+    "text": "Stop Lady Berg Katse!",
+    "box": [
+     10,
+     137,
+     398,
+     187
+    ],
+    "size": 46,
+    "color": [
+     240,
+     144,
+     24
+    ],
+    "outline": [
+     240,
+     144,
+     24
+    ],
+    "ow": 1,
+    "align": "left"
+   },
+   {
+    "text": "Stop Lady Berg Katse!",
+    "box": [
+     7,
+     134,
+     395,
+     184
+    ],
+    "size": 46,
+    "color": [
+     248,
+     240,
+     0
+    ],
+    "outline": [
+     248,
+     200,
+     8
+    ],
+    "ow": 1,
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/GZONE",
+  "pic": "KK3004.TM2",
+  "note": "episode title caption, ruby removed with the Japanese",
+  "ops": [
+   {
+    "fill": [
+     9,
+     33,
+     103,
+     91
+    ],
+    "index": 15
+   },
+   {
+    "fill": [
+     5,
+     119,
+     390,
+     182
+    ],
+    "index": 15
+   },
+   {
+    "text": "Crisis",
+    "box": [
+     12,
+     36,
+     103,
+     91
+    ],
+    "size": 44,
+    "color": [
+     240,
+     144,
+     24
+    ],
+    "outline": [
+     240,
+     144,
+     24
+    ],
+    "ow": 1,
+    "align": "left"
+   },
+   {
+    "text": "Crisis",
+    "box": [
+     9,
+     33,
+     100,
+     88
+    ],
+    "size": 44,
+    "color": [
+     248,
+     240,
+     0
+    ],
+    "outline": [
+     248,
+     200,
+     8
+    ],
+    "ow": 1,
+    "align": "left"
+   },
+   {
+    "text": "Shadow in the Secret Convoy",
+    "box": [
+     8,
+     122,
+     390,
+     182
+    ],
+    "size": 35,
+    "color": [
+     240,
+     144,
+     24
+    ],
+    "outline": [
+     240,
+     144,
+     24
+    ],
+    "ow": 1,
+    "align": "left"
+   },
+   {
+    "text": "Shadow in the Secret Convoy",
+    "box": [
+     5,
+     119,
+     387,
+     179
+    ],
+    "size": 35,
+    "color": [
+     248,
+     240,
+     0
+    ],
+    "outline": [
+     248,
+     200,
+     8
+    ],
+    "ow": 1,
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/COMMON",
+  "pic": "KK3004.TM2",
+  "note": "episode title caption, ruby removed with the Japanese",
+  "ops": [
+   {
+    "fill": [
+     9,
+     33,
+     103,
+     91
+    ],
+    "index": 15
+   },
+   {
+    "fill": [
+     5,
+     119,
+     390,
+     182
+    ],
+    "index": 15
+   },
+   {
+    "text": "Crisis",
+    "box": [
+     12,
+     36,
+     103,
+     91
+    ],
+    "size": 44,
+    "color": [
+     240,
+     144,
+     24
+    ],
+    "outline": [
+     240,
+     144,
+     24
+    ],
+    "ow": 1,
+    "align": "left"
+   },
+   {
+    "text": "Crisis",
+    "box": [
+     9,
+     33,
+     100,
+     88
+    ],
+    "size": 44,
+    "color": [
+     248,
+     240,
+     0
+    ],
+    "outline": [
+     248,
+     200,
+     8
+    ],
+    "ow": 1,
+    "align": "left"
+   },
+   {
+    "text": "Shadow in the Secret Convoy",
+    "box": [
+     8,
+     122,
+     390,
+     182
+    ],
+    "size": 35,
+    "color": [
+     240,
+     144,
+     24
+    ],
+    "outline": [
+     240,
+     144,
+     24
+    ],
+    "ow": 1,
+    "align": "left"
+   },
+   {
+    "text": "Shadow in the Secret Convoy",
+    "box": [
+     5,
+     119,
+     387,
+     179
+    ],
+    "size": 35,
+    "color": [
+     248,
+     240,
+     0
+    ],
+    "outline": [
+     248,
+     200,
+     8
+    ],
+    "ow": 1,
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/COMMON",
+  "pic": "KK3016.TM2",
+  "note": "episode title caption, ruby removed with the Japanese",
+  "ops": [
+   {
+    "fill": [
+     84,
+     22,
+     322,
+     82
+    ],
+    "index": 14
+   },
+   {
+    "fill": [
+     163,
+     90,
+     230,
+     147
+    ],
+    "index": 14
+   },
+   {
+    "fill": [
+     47,
+     151,
+     361,
+     212
+    ],
+    "index": 14
+   },
+   {
+    "text": "Firebird",
+    "box": [
+     87,
+     25,
+     322,
+     82
+    ],
+    "size": 56,
+    "color": [
+     240,
+     144,
+     24
+    ],
+    "outline": [
+     240,
+     144,
+     24
+    ],
+    "ow": 1,
+    "align": "center"
+   },
+   {
+    "text": "Firebird",
+    "box": [
+     84,
+     22,
+     319,
+     79
+    ],
+    "size": 56,
+    "color": [
+     248,
+     240,
+     0
+    ],
+    "outline": [
+     248,
+     200,
+     8
+    ],
+    "ow": 1,
+    "align": "center"
+   },
+   {
+    "text": "vs.",
+    "box": [
+     166,
+     93,
+     230,
+     147
+    ],
+    "size": 56,
+    "color": [
+     240,
+     144,
+     24
+    ],
+    "outline": [
+     240,
+     144,
+     24
+    ],
+    "ow": 1,
+    "align": "center"
+   },
+   {
+    "text": "vs.",
+    "box": [
+     163,
+     90,
+     227,
+     144
+    ],
+    "size": 56,
+    "color": [
+     248,
+     240,
+     0
+    ],
+    "outline": [
+     248,
+     200,
+     8
+    ],
+    "ow": 1,
+    "align": "center"
+   },
+   {
+    "text": "Fire-Eating Dragon",
+    "box": [
+     50,
+     154,
+     361,
+     212
+    ],
+    "size": 44,
+    "color": [
+     240,
+     144,
+     24
+    ],
+    "outline": [
+     240,
+     144,
+     24
+    ],
+    "ow": 1,
+    "align": "center"
+   },
+   {
+    "text": "Fire-Eating Dragon",
+    "box": [
+     47,
+     151,
+     358,
+     209
+    ],
+    "size": 44,
+    "color": [
+     248,
+     240,
+     0
+    ],
+    "outline": [
+     248,
+     200,
+     8
+    ],
+    "ow": 1,
+    "align": "center"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/COMMON",
+  "pic": "KK3018.TM2",
+  "note": "episode title caption, ruby removed with the Japanese",
+  "ops": [
+   {
+    "fill": [
+     24,
+     52,
+     373,
+     101
+    ],
+    "index": 12
+   },
+   {
+    "fill": [
+     52,
+     129,
+     350,
+     187
+    ],
+    "index": 12
+   },
+   {
+    "text": "Berg Katse",
+    "box": [
+     27,
+     55,
+     373,
+     101
+    ],
+    "size": 47,
+    "color": [
+     240,
+     144,
+     24
+    ],
+    "outline": [
+     240,
+     144,
+     24
+    ],
+    "ow": 1,
+    "align": "center"
+   },
+   {
+    "text": "Berg Katse",
+    "box": [
+     24,
+     52,
+     370,
+     98
+    ],
+    "size": 47,
+    "color": [
+     248,
+     240,
+     0
+    ],
+    "outline": [
+     248,
+     200,
+     8
+    ],
+    "ow": 1,
+    "align": "center"
+   },
+   {
+    "text": "The Devil's Whisper",
+    "box": [
+     55,
+     132,
+     350,
+     187
+    ],
+    "size": 40,
+    "color": [
+     240,
+     144,
+     24
+    ],
+    "outline": [
+     240,
+     144,
+     24
+    ],
+    "ow": 1,
+    "align": "center"
+   },
+   {
+    "text": "The Devil's Whisper",
+    "box": [
+     52,
+     129,
+     347,
+     184
+    ],
+    "size": 40,
+    "color": [
+     248,
+     240,
+     0
+    ],
+    "outline": [
+     248,
+     200,
+     8
+    ],
+    "ow": 1,
+    "align": "center"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/COMMON",
+  "pic": "KC7001.TM2",
+  "note": "promo banner line (white on green)",
+  "ops": [
+   {
+    "erase": [
+     54,
+     6,
+     248,
+     18
+    ],
+    "match": [
+     [
+      216,
+      216,
+      200
+     ],
+     [
+      152,
+      200,
+      160
+     ],
+     [
+      112,
+      176,
+      120
+     ],
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    "tol": 36,
+    "grow": 0
+   },
+   {
+    "text": "A gift from Santa!? A lovely gift!!",
+    "box": [
+     55,
+     6,
+     247,
+     18
+    ],
+    "size": 12,
+    "color": [
+     216,
+     216,
+     200
+    ]
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/COMMON",
+  "pic": "BA136.TM2",
+  "note": "medal unit after the big digits BA126-BA135: 枚 -> MEDALS, small, on the digits' baseline",
+  "ops": [
+   {
+    "fill": [
+     1,
+     1,
+     56,
+     51
+    ],
+    "index": 0
+   },
+   {
+    "text": "MEDALS",
+    "box": [
+     1,
+     31,
+     56,
+     51
+    ],
+    "size": 18,
+    "color": [
+     16,
+     16,
+     16
+    ]
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/MISSION",
+  "pic": "GA0002.TM2",
+  "note": "banner art lettering, orange->red gradient (stepped)",
+  "ops": [
+   {
+    "fill": [
+     1,
+     1,
+     264,
+     29
+    ],
+    "index": 143
+   },
+   {
+    "text": "Find Gatchaman!",
+    "box": [
+     1,
+     1,
+     264,
+     29
+    ],
+    "size": 27,
+    "align": "left",
+    "squeeze": false,
+    "color": [
+     208,
+     8,
+     0
+    ],
+    "outline": [
+     224,
+     216,
+     208
+    ],
+    "ow": 1
+   },
+   {
+    "text": "Find Gatchaman!",
+    "box": [
+     1,
+     1,
+     198,
+     29
+    ],
+    "size": 27,
+    "align": "left",
+    "squeeze": false,
+    "color": [
+     216,
+     48,
+     0
+    ],
+    "outline": [
+     224,
+     216,
+     208
+    ],
+    "ow": 1
+   },
+   {
+    "text": "Find Gatchaman!",
+    "box": [
+     1,
+     1,
+     132,
+     29
+    ],
+    "size": 27,
+    "align": "left",
+    "squeeze": false,
+    "color": [
+     224,
+     104,
+     0
+    ],
+    "outline": [
+     224,
+     216,
+     208
+    ],
+    "ow": 1
+   },
+   {
+    "text": "Find Gatchaman!",
+    "box": [
+     1,
+     1,
+     66,
+     29
+    ],
+    "size": 27,
+    "align": "left",
+    "squeeze": false,
+    "color": [
+     224,
+     160,
+     0
+    ],
+    "outline": [
+     224,
+     216,
+     208
+    ],
+    "ow": 1
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/MISSION",
+  "pic": "GA0014.TM2",
+  "note": "small caption (1枚役) under the GT-X logo (black, yellow outline); OR / BONUS English kept",
+  "ops": [
+   {
+    "fill": [
+     151,
+     72,
+     210,
+     93
+    ],
+    "index": 238
+   },
+   {
+    "text": "(1-medal win)",
+    "box": [
+     151,
+     72,
+     210,
+     93
+    ],
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ],
+    "outline": [
+     224,
+     184,
+     0
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/MISSION",
+  "pic": "GA0015.TM2",
+  "note": "2-line warning (black, yellow outline)",
+  "ops": [
+   {
+    "fill": [
+     19,
+     149,
+     269,
+     176
+    ],
+    "index": 254
+   },
+   {
+    "fill": [
+     17,
+     182,
+     255,
+     209
+    ],
+    "index": 254
+   },
+   {
+    "text": "Lining up a 1-medal win",
+    "box": [
+     19,
+     149,
+     269,
+     176
+    ],
+    "size": 22,
+    "color": [
+     0,
+     0,
+     0
+    ],
+    "outline": [
+     224,
+     184,
+     0
+    ],
+    "ow": 2,
+    "align": "left"
+   },
+   {
+    "text": "will force GT to end.",
+    "box": [
+     17,
+     182,
+     255,
+     209
+    ],
+    "size": 22,
+    "color": [
+     0,
+     0,
+     0
+    ],
+    "outline": [
+     224,
+     184,
+     0
+    ],
+    "ow": 2,
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/FIRE_O",
+  "pic": "CS_NO_020.TM2",
+  "note": "card art: 終 | 了 either side of the dragon -> THE | END",
+  "ops": [
+   {
+    "erase": [
+     5,
+     55,
+     51,
+     104
+    ],
+    "match": [
+     [
+      10,
+      33,
+      99
+     ],
+     [
+      24,
+      47,
+      111
+     ],
+     [
+      44,
+      70,
+      127
+     ],
+     [
+      15,
+      52,
+      114
+     ],
+     [
+      14,
+      52,
+      96
+     ],
+     [
+      64,
+      87,
+      138
+     ],
+     [
+      37,
+      57,
+      119
+     ],
+     [
+      185,
+      212,
+      230
+     ],
+     [
+      212,
+      239,
+      246
+     ],
+     [
+      202,
+      227,
+      241
+     ],
+     [
+      160,
+      188,
+      215
+     ],
+     [
+      194,
+      219,
+      238
+     ],
+     [
+      150,
+      178,
+      209
+     ],
+     [
+      138,
+      167,
+      207
+     ],
+     [
+      167,
+      197,
+      218
+     ],
+     [
+      177,
+      203,
+      225
+     ],
+     [
+      196,
+      240,
+      248
+     ],
+     [
+      189,
+      228,
+      243
+     ],
+     [
+      183,
+      243,
+      252
+     ]
+    ],
+    "tol": 16,
+    "grow": 1
+   },
+   {
+    "erase": [
+     93,
+     55,
+     135,
+     104
+    ],
+    "match": [
+     [
+      10,
+      33,
+      99
+     ],
+     [
+      24,
+      47,
+      111
+     ],
+     [
+      44,
+      70,
+      127
+     ],
+     [
+      15,
+      52,
+      114
+     ],
+     [
+      14,
+      52,
+      96
+     ],
+     [
+      64,
+      87,
+      138
+     ],
+     [
+      37,
+      57,
+      119
+     ],
+     [
+      185,
+      212,
+      230
+     ],
+     [
+      212,
+      239,
+      246
+     ],
+     [
+      202,
+      227,
+      241
+     ],
+     [
+      160,
+      188,
+      215
+     ],
+     [
+      194,
+      219,
+      238
+     ],
+     [
+      150,
+      178,
+      209
+     ],
+     [
+      138,
+      167,
+      207
+     ],
+     [
+      167,
+      197,
+      218
+     ],
+     [
+      177,
+      203,
+      225
+     ],
+     [
+      196,
+      240,
+      248
+     ],
+     [
+      189,
+      228,
+      243
+     ],
+     [
+      183,
+      243,
+      252
+     ]
+    ],
+    "tol": 16,
+    "grow": 1
+   },
+   {
+    "text": "THE",
+    "box": [
+     7,
+     58,
+     50,
+     102
+    ],
+    "size": 30,
+    "color": [
+     196,
+     228,
+     246
+    ],
+    "outline": [
+     10,
+     33,
+     99
+    ],
+    "ow": 2
+   },
+   {
+    "text": "END",
+    "box": [
+     94,
+     58,
+     134,
+     102
+    ],
+    "size": 26,
+    "color": [
+     196,
+     228,
+     246
+    ],
+    "outline": [
+     10,
+     33,
+     99
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/FIRE_O",
+  "pic": "CS_NO_017.TM2",
+  "note": "card art: チャンス under Ken -> CHANCE",
+  "ops": [
+   {
+    "erase": [
+     7,
+     66,
+     131,
+     107
+    ],
+    "match": [
+     [
+      233,
+      0,
+      0
+     ],
+     [
+      184,
+      0,
+      0
+     ],
+     [
+      121,
+      2,
+      0
+     ],
+     [
+      97,
+      48,
+      28
+     ],
+     [
+      102,
+      70,
+      51
+     ],
+     [
+      148,
+      63,
+      60
+     ],
+     [
+      98,
+      61,
+      42
+     ],
+     [
+      122,
+      91,
+      77
+     ],
+     [
+      74,
+      29,
+      9
+     ],
+     [
+      117,
+      31,
+      15
+     ],
+     [
+      248,
+      172,
+      171
+     ],
+     [
+      248,
+      205,
+      203
+     ],
+     [
+      236,
+      199,
+      197
+     ],
+     [
+      248,
+      120,
+      120
+     ],
+     [
+      247,
+      72,
+      71
+     ],
+     [
+      140,
+      120,
+      107
+     ],
+     [
+      171,
+      164,
+      143
+     ],
+     [
+      217,
+      88,
+      84
+     ]
+    ],
+    "tol": 28,
+    "grow": 1
+   },
+   {
+    "text": "CHANCE",
+    "box": [
+     10,
+     66,
+     128,
+     104
+    ],
+    "size": 40,
+    "color": [
+     233,
+     0,
+     0
+    ],
+    "outline": [
+     97,
+     48,
+     28
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/AIRPORT",
+  "pic": "SWANBOAT.TM2",
+  "note": "hull number 3号 -> No.3 (original 3 kept; 号 erased from the neck colours; No. drawn left of the 3)",
+  "ops": [
+   {
+    "erase": [
+     183,
+     103,
+     196,
+     114
+    ],
+    "match": [
+     [
+      184,
+      187,
+      185
+     ],
+     [
+      224,
+      218,
+      197
+     ]
+    ],
+    "tol": 36,
+    "grow": 1
+   },
+   {
+    "text": "No.",
+    "box": [
+     163,
+     103,
+     176,
+     112
+    ],
+    "size": 9,
+    "color": [
+     136,
+     145,
+     141
+    ],
+    "align": "right"
+   }
+  ]
+ }
+]

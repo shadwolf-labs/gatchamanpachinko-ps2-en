@@ -1,0 +1,90 @@
+[
+ {
+  "arc": "T_TITLE",
+  "pic": "TITLE_BG.TM2",
+  "note": "title screen background: translation credit in the free top-right corner (grid only)",
+  "ops": [
+   {
+    "text": "Translation by",
+    "box": [
+     500,
+     6,
+     634,
+     22
+    ],
+    "size": 13,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "outline": [
+     16,
+     16,
+     72
+    ],
+    "ow": 2,
+    "align": "right"
+   },
+   {
+    "text": "shadwolf-labs",
+    "box": [
+     500,
+     22,
+     634,
+     40
+    ],
+    "size": 14,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "outline": [
+     16,
+     16,
+     72
+    ],
+    "ow": 2,
+    "align": "right"
+   }
+  ]
+ },
+ {
+  "arc": "T_TITLE",
+  "pic": "B_C_LOGO.TM2",
+  "note": "copyright line ©タツノコプロ -> © TATSUNOKO PRO (the two English lines below stay)",
+  "ops": [
+   {
+    "fill": [
+     40,
+     6,
+     232,
+     42
+    ],
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "text": "© TATSUNOKO PRO",
+    "box": [
+     44,
+     10,
+     222,
+     40
+    ],
+    "size": 24,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "squeeze": true
+   }
+  ]
+ }
+]

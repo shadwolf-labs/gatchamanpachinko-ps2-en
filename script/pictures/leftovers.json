@@ -1,0 +1,1240 @@
+[
+ {
+  "arc": "P_RT/AIRPORT",
+  "pic": "KK0039.TM2",
+  "note": "リプレイ reel symbol: katakana -> REPLAY (oval rim 111,9,403,221)",
+  "ops": [
+   {
+    "erase": [
+     145,
+     34,
+     369,
+     196
+    ],
+    "ellipse": [
+     145,
+     34,
+     369,
+     196
+    ],
+    "match": [
+     [
+      230,
+      230,
+      230
+     ],
+     [
+      250,
+      250,
+      250
+     ]
+    ],
+    "tol": 40,
+    "grow": 1
+   },
+   {
+    "text": "REPLAY",
+    "box": [
+     169,
+     126,
+     345,
+     183
+    ],
+    "size": 41,
+    "color": [
+     250,
+     250,
+     250
+    ],
+    "outline": [
+     0,
+     96,
+     140
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/AIRPORT",
+  "pic": "KK0004.TM2",
+  "note": "リプレイ reel symbol: katakana -> REPLAY (oval rim 26,25,136,96)",
+  "ops": [
+   {
+    "erase": [
+     37,
+     32,
+     125,
+     89
+    ],
+    "ellipse": [
+     37,
+     32,
+     125,
+     89
+    ],
+    "match": [
+     [
+      230,
+      230,
+      230
+     ],
+     [
+      250,
+      250,
+      250
+     ]
+    ],
+    "tol": 40,
+    "grow": 1
+   },
+   {
+    "text": "REPLAY",
+    "box": [
+     48,
+     64,
+     114,
+     83
+    ],
+    "size": 15,
+    "color": [
+     250,
+     250,
+     250
+    ],
+    "outline": [
+     0,
+     96,
+     140
+    ],
+    "ow": 1
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/AIRPORT",
+  "pic": "KK0037.TM2",
+  "note": "リプレイ reel symbol: katakana -> REPLAY (oval rim 17,8,105,72)",
+  "ops": [
+   {
+    "erase": [
+     27,
+     16,
+     95,
+     64
+    ],
+    "ellipse": [
+     27,
+     16,
+     95,
+     64
+    ],
+    "match": [
+     [
+      230,
+      230,
+      230
+     ],
+     [
+      250,
+      250,
+      250
+     ]
+    ],
+    "tol": 40,
+    "grow": 1
+   },
+   {
+    "text": "REPLAY",
+    "box": [
+     35,
+     43,
+     87,
+     60
+    ],
+    "size": 12,
+    "color": [
+     250,
+     250,
+     250
+    ],
+    "outline": [
+     0,
+     96,
+     140
+    ],
+    "ow": 1
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/GZONE",
+  "pic": "KK0037Z.TM2",
+  "note": "リプレイ reel symbol: katakana -> REPLAY (oval rim 1,0,85,62)",
+  "ops": [
+   {
+    "erase": [
+     11,
+     7,
+     75,
+     55
+    ],
+    "ellipse": [
+     11,
+     7,
+     75,
+     55
+    ],
+    "match": [
+     [
+      230,
+      230,
+      230
+     ],
+     [
+      250,
+      250,
+      250
+     ]
+    ],
+    "tol": 40,
+    "grow": 1
+   },
+   {
+    "text": "REPLAY",
+    "box": [
+     18,
+     34,
+     68,
+     51
+    ],
+    "size": 12,
+    "color": [
+     250,
+     250,
+     250
+    ],
+    "outline": [
+     0,
+     96,
+     140
+    ],
+    "ow": 1
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/GZONE",
+  "pic": "CS_NO_010.TM2",
+  "note": "リプレイ reel symbol: katakana -> REPLAY (oval rim 19,50,84,94)",
+  "ops": [
+   {
+    "erase": [
+     25,
+     54,
+     78,
+     90
+    ],
+    "ellipse": [
+     25,
+     54,
+     78,
+     90
+    ],
+    "match": [
+     [
+      230,
+      230,
+      230
+     ],
+     [
+      250,
+      250,
+      250
+     ]
+    ],
+    "tol": 40,
+    "grow": 1
+   },
+   {
+    "text": "REPLAY",
+    "box": [
+     32,
+     74,
+     71,
+     86
+    ],
+    "size": 9,
+    "color": [
+     250,
+     250,
+     250
+    ],
+    "outline": [
+     0,
+     96,
+     140
+    ],
+    "ow": 1
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/CHANCE",
+  "pic": "CZ0006.TM2",
+  "note": "リプレイ reel symbol: katakana -> REPLAY (oval rim 47,36,113,84)",
+  "ops": [
+   {
+    "erase": [
+     55,
+     42,
+     105,
+     78
+    ],
+    "ellipse": [
+     55,
+     42,
+     105,
+     78
+    ],
+    "match": [
+     [
+      230,
+      230,
+      230
+     ],
+     [
+      250,
+      250,
+      250
+     ]
+    ],
+    "tol": 40,
+    "grow": 1
+   },
+   {
+    "text": "REPLAY",
+    "box": [
+     60,
+     62,
+     100,
+     75
+    ],
+    "size": 9,
+    "color": [
+     250,
+     250,
+     250
+    ],
+    "outline": [
+     0,
+     96,
+     140
+    ],
+    "ow": 1
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/FIRE_O",
+  "pic": "ZUGARA4.TM2",
+  "note": "リプレイ reel symbol: katakana -> REPLAY (oval rim 12,11,219,169)",
+  "ops": [
+   {
+    "erase": [
+     36,
+     30,
+     195,
+     150
+    ],
+    "ellipse": [
+     36,
+     30,
+     195,
+     150
+    ],
+    "match": [
+     [
+      230,
+      230,
+      230
+     ],
+     [
+      250,
+      250,
+      250
+     ]
+    ],
+    "tol": 40,
+    "grow": 1
+   },
+   {
+    "text": "REPLAY",
+    "box": [
+     53,
+     98,
+     178,
+     141
+    ],
+    "size": 29,
+    "color": [
+     250,
+     250,
+     250
+    ],
+    "outline": [
+     0,
+     96,
+     140
+    ],
+    "ow": 2
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BODY",
+  "pic": "ZUGARA_A.TM2",
+  "note": "リプレイ reel symbol: katakana -> REPLAY (oval rim 35,222,93,264); G symbols x3: ガッチャマン -> GATCHAMAN",
+  "ops": [
+   {
+    "erase": [
+     42,
+     227,
+     86,
+     259
+    ],
+    "ellipse": [
+     42,
+     227,
+     86,
+     259
+    ],
+    "match": [
+     [
+      230,
+      230,
+      230
+     ],
+     [
+      250,
+      250,
+      250
+     ]
+    ],
+    "tol": 40,
+    "grow": 1
+   },
+   {
+    "text": "REPLAY",
+    "box": [
+     47,
+     245,
+     81,
+     256
+    ],
+    "size": 8,
+    "color": [
+     250,
+     250,
+     250
+    ],
+    "outline": [
+     0,
+     96,
+     140
+    ],
+    "ow": 1
+   },
+   {
+    "fill": [
+     177,
+     250,
+     219,
+     261
+    ],
+    "color": [
+     110,
+     78,
+     99
+    ]
+   },
+   {
+    "text": "GATCHAMAN",
+    "box": [
+     177,
+     250,
+     219,
+     261
+    ],
+    "size": 9,
+    "color": [
+     191,
+     191,
+     191
+    ]
+   },
+   {
+    "fill": [
+     47,
+     303,
+     90,
+     314
+    ],
+    "color": [
+     12,
+     30,
+     111
+    ]
+   },
+   {
+    "text": "GATCHAMAN",
+    "box": [
+     47,
+     303,
+     90,
+     314
+    ],
+    "size": 9,
+    "color": [
+     191,
+     191,
+     191
+    ]
+   },
+   {
+    "fill": [
+     177,
+     303,
+     219,
+     314
+    ],
+    "color": [
+     188,
+     31,
+     35
+    ]
+   },
+   {
+    "text": "GATCHAMAN",
+    "box": [
+     177,
+     303,
+     219,
+     314
+    ],
+    "size": 9,
+    "color": [
+     191,
+     191,
+     191
+    ]
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/AIRPORT",
+  "pic": "KK5001.TM2",
+  "note": "far departure board: 出発 -> DEPARTURES (labels 2-3 px, left)",
+  "ops": [
+   {
+    "erase": [
+     315,
+     44,
+     331,
+     53
+    ],
+    "match": [
+     [
+      200,
+      200,
+      200
+     ],
+     [
+      110,
+      110,
+      110
+     ]
+    ],
+    "tol": 60,
+    "grow": 1
+   },
+   {
+    "text": "DEPARTURES",
+    "box": [
+     313,
+     45,
+     333,
+     52
+    ],
+    "size": 6,
+    "color": [
+     190,
+     190,
+     190
+    ]
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/AIRPORT",
+  "pic": "KC7002.TM2",
+  "note": "airline name on the fuselage: タツノコエアライン -> TATSUNOKO",
+  "ops": [
+   {
+    "erase": [
+     227,
+     112,
+     283,
+     124
+    ],
+    "match": [
+     [
+      7,
+      41,
+      79
+     ],
+     [
+      41,
+      55,
+      115
+     ],
+     [
+      67,
+      72,
+      97
+     ],
+     [
+      95,
+      118,
+      151
+     ]
+    ],
+    "tol": 50,
+    "grow": 1
+   },
+   {
+    "text": "TATSUNOKO",
+    "box": [
+     228,
+     114,
+     282,
+     123
+    ],
+    "size": 9,
+    "color": [
+     7,
+     41,
+     79
+    ],
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/AIRPORT",
+  "pic": "KC09.TM2",
+  "note": "「CHANCE!!」 -> “CHANCE!!” (Japanese corner brackets -> English quotes)",
+  "ops": [
+   {
+    "fill": [
+     48,
+     1,
+     57,
+     15
+    ],
+    "color": [
+     255,
+     255,
+     255
+    ]
+   },
+   {
+    "text": "“",
+    "box": [
+     48,
+     1,
+     57,
+     9
+    ],
+    "size": 16,
+    "color": [
+     52,
+     52,
+     52
+    ]
+   },
+   {
+    "fill": [
+     149,
+     1,
+     157,
+     15
+    ],
+    "color": [
+     255,
+     255,
+     255
+    ]
+   },
+   {
+    "text": "”",
+    "box": [
+     149,
+     1,
+     157,
+     9
+    ],
+    "size": 16,
+    "color": [
+     52,
+     52,
+     52
+    ]
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/AIRPORT",
+  "pic": "KC09A.TM2",
+  "note": "「CHANCE!!」 -> “CHANCE!!” (Japanese corner brackets -> English quotes)",
+  "ops": [
+   {
+    "fill": [
+     44,
+     0,
+     54,
+     16
+    ],
+    "color": [
+     15,
+     15,
+     15
+    ]
+   },
+   {
+    "text": "“",
+    "box": [
+     44,
+     0,
+     54,
+     9
+    ],
+    "size": 16,
+    "color": [
+     140,
+     140,
+     140
+    ],
+    "outline": [
+     60,
+     60,
+     60
+    ],
+    "ow": 2
+   },
+   {
+    "text": "“",
+    "box": [
+     44,
+     0,
+     54,
+     9
+    ],
+    "size": 16,
+    "color": [
+     226,
+     226,
+     226
+    ],
+    "outline": [
+     170,
+     170,
+     170
+    ],
+    "ow": 1
+   },
+   {
+    "fill": [
+     152,
+     0,
+     161,
+     16
+    ],
+    "color": [
+     15,
+     15,
+     15
+    ]
+   },
+   {
+    "text": "”",
+    "box": [
+     152,
+     0,
+     161,
+     9
+    ],
+    "size": 16,
+    "color": [
+     140,
+     140,
+     140
+    ],
+    "outline": [
+     60,
+     60,
+     60
+    ],
+    "ow": 2
+   },
+   {
+    "text": "”",
+    "box": [
+     152,
+     0,
+     161,
+     9
+    ],
+    "size": 16,
+    "color": [
+     226,
+     226,
+     226
+    ],
+    "outline": [
+     170,
+     170,
+     170
+    ],
+    "ow": 1
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/AIRPORT",
+  "pic": "KC09Z.TM2",
+  "note": "「CHANCE!!」 -> “CHANCE!!” (Japanese corner brackets -> English quotes)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     6,
+     12
+    ],
+    "color": [
+     255,
+     255,
+     255
+    ]
+   },
+   {
+    "text": "“",
+    "box": [
+     0,
+     0,
+     6,
+     7
+    ],
+    "size": 12,
+    "color": [
+     246,
+     246,
+     246
+    ]
+   },
+   {
+    "fill": [
+     99,
+     0,
+     106,
+     12
+    ],
+    "color": [
+     255,
+     255,
+     255
+    ]
+   },
+   {
+    "text": "”",
+    "box": [
+     99,
+     0,
+     106,
+     7
+    ],
+    "size": 12,
+    "color": [
+     246,
+     246,
+     246
+    ]
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/AIRPORT",
+  "pic": "KC09Z2.TM2",
+  "note": "「CHANCE!!」 -> “CHANCE!!” (Japanese corner brackets -> English quotes)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     22,
+     42
+    ],
+    "color": [
+     255,
+     255,
+     255
+    ]
+   },
+   {
+    "text": "“",
+    "box": [
+     0,
+     0,
+     22,
+     25
+    ],
+    "size": 44,
+    "color": [
+     246,
+     246,
+     246
+    ]
+   },
+   {
+    "fill": [
+     367,
+     0,
+     390,
+     42
+    ],
+    "color": [
+     255,
+     255,
+     255
+    ]
+   },
+   {
+    "text": "”",
+    "box": [
+     367,
+     0,
+     390,
+     25
+    ],
+    "size": 44,
+    "color": [
+     246,
+     246,
+     246
+    ]
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/COMMON",
+  "pic": "BB0012.TM2",
+  "note": "digit-set cell 枚 (medals) -> MED",
+  "ops": [
+   {
+    "fill": [
+     1,
+     2,
+     20,
+     27
+    ],
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "text": "MED",
+    "box": [
+     2,
+     9,
+     19,
+     22
+    ],
+    "size": 10,
+    "color": [
+     200,
+     200,
+     200
+    ]
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BODY",
+  "pic": "T_A_03_01_L.TM2",
+  "note": "cabinet warning sticker: リプレイタイムは、規定ゲーム数を消化するか、ボーナスまたは1枚役を揃えると終了します。 -> Replay Time ends after its games, a bonus or a 1-medal win lines up. (BONUS at the right edge is English already; the start of 後 after it is cleared, the lines go on in _R: BONUS then 500G / 1500G Replay Time)",
+  "ops": [
+   {
+    "fill": [
+     59,
+     444,
+     131,
+     474
+    ],
+    "color": [
+     191,
+     191,
+     191
+    ]
+   },
+   {
+    "fill": [
+     506,
+     427,
+     512,
+     437
+    ],
+    "color": [
+     10,
+     10,
+     10
+    ]
+   },
+   {
+    "fill": [
+     506,
+     460,
+     512,
+     470
+    ],
+    "color": [
+     10,
+     10,
+     10
+    ]
+   },
+   {
+    "text": "Replay Time ends",
+    "box": [
+     60,
+     444,
+     130,
+     451
+    ],
+    "size": 7,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "align": "left",
+    "smooth": true
+   },
+   {
+    "text": "after its games, a",
+    "box": [
+     60,
+     451,
+     130,
+     458
+    ],
+    "size": 7,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "align": "left",
+    "smooth": true
+   },
+   {
+    "text": "bonus or a 1-medal",
+    "box": [
+     60,
+     458,
+     130,
+     465
+    ],
+    "size": 7,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "align": "left",
+    "smooth": true
+   },
+   {
+    "text": "win lines up.",
+    "box": [
+     60,
+     465,
+     130,
+     472
+    ],
+    "size": 7,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "align": "left",
+    "smooth": true
+   }
+  ]
+ },
+ {
+  "arc": "P_RT/BODY",
+  "pic": "T_A_03_01_R.TM2",
+  "note": "cabinet pay-table notes: (BONUS)後、500G/1500Gのリプレイタイムに突入 / 346枚以上の払い出しで終了 / 8回の入賞または12回の遊技で終了 / リプレイタイム終了図柄 (the 4 px リプレイ on the three tiny Replay icons next to the English REPLAY: left, unreadable at that size)",
+  "ops": [
+   {
+    "fill": [
+     3,
+     428,
+     80,
+     437
+    ],
+    "color": [
+     10,
+     10,
+     10
+    ]
+   },
+   {
+    "text": "then 500G Replay Time",
+    "box": [
+     3,
+     428,
+     80,
+     437
+    ],
+    "size": 7,
+    "color": [
+     138,
+     138,
+     138
+    ],
+    "align": "left"
+   },
+   {
+    "fill": [
+     3,
+     461,
+     80,
+     470
+    ],
+    "color": [
+     10,
+     10,
+     10
+    ]
+   },
+   {
+    "text": "then 1500G Replay Time",
+    "box": [
+     3,
+     461,
+     80,
+     470
+    ],
+    "size": 7,
+    "color": [
+     138,
+     138,
+     138
+    ],
+    "align": "left"
+   },
+   {
+    "fill": [
+     68,
+     389,
+     139,
+     398
+    ],
+    "color": [
+     10,
+     10,
+     10
+    ]
+   },
+   {
+    "text": "Ends at 346+ medals",
+    "box": [
+     68,
+     389,
+     139,
+     398
+    ],
+    "size": 7,
+    "color": [
+     138,
+     138,
+     138
+    ],
+    "align": "left"
+   },
+   {
+    "fill": [
+     290,
+     390,
+     370,
+     399
+    ],
+    "color": [
+     10,
+     10,
+     10
+    ]
+   },
+   {
+    "text": "Ends: 8 wins or 12 games",
+    "box": [
+     290,
+     390,
+     370,
+     399
+    ],
+    "size": 7,
+    "color": [
+     138,
+     138,
+     138
+    ],
+    "align": "left"
+   },
+   {
+    "fill": [
+     220,
+     450,
+     309,
+     462
+    ],
+    "color": [
+     10,
+     10,
+     10
+    ]
+   },
+   {
+    "text": "Replay Time end symbols",
+    "box": [
+     220,
+     450,
+     309,
+     462
+    ],
+    "size": 9,
+    "color": [
+     184,
+     154,
+     2
+    ],
+    "align": "left"
+   }
+  ]
+ }
+]
