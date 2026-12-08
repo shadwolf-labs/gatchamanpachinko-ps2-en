@@ -190,3 +190,8 @@
   rebuilds the disc from the Redump .bin. Delta Patcher not run (window program on the user's desktop).
 - README.md + screenshots/ (PCSX2 captures). Personal paths removed from tracked files; GitHub gets one fresh
   commit on main (as the Yamato games: decision 19 there).
+- **Published**: github.com/shadwolf-labs/gatchamanpachinko-ps2-en, branch main (one commit c6cf67f), release v1.0
+  with Gatchaman.Pachi-Slot.King.English.v1.0.xdelta (MD5 65c60ba02ad1642bbeba4f74fbca219f) + README.txt;
+  downloaded back: identical, rebuilds the tested disc. Local branch master = full history; work continues on main.
+- Open for the user: SE250 (unclear), SE112 "Roger!" and SE503 "Attention, please." (guesses), Replay Time
+  1500G (cabinet) vs 150 (rules page), REPLAY in upright capitals.
