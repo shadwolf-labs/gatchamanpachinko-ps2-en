@@ -193,5 +193,16 @@
 - **Published**: github.com/shadwolf-labs/gatchamanpachinko-ps2-en, branch main (one commit c6cf67f), release v1.0
   with Gatchaman.Pachi-Slot.King.English.v1.0.xdelta (MD5 65c60ba02ad1642bbeba4f74fbca219f) + README.txt;
   downloaded back: identical, rebuilds the tested disc. Local branch master = full history; work continues on main.
-- Open for the user: SE250 (unclear), SE112 "Roger!" and SE503 "Attention, please." (guesses), Replay Time
+- Open for the user: SE250 (unclear), SE112 "Roger!" and SE503 "Attention, please." (guesses), Replay Time (done 12-08)
   1500G (cabinet) vs 150 (rules page), REPLAY in upright capitals.
+
+## 2026-12-08 - Replay Time 150, Replay lettering, ear-review page
+- Replay Time: the code ($2035A0, at bonus end = 346 medals / 0x15A) sets the RT counter $4CB380 to 500 or 150
+  (0x96); no 1500 anywhere. The original cabinet panel also says 150G (the re-scan helper misread it):
+  our panel text fixed to "then 150G Replay Time". The rules page (150) was right.
+- Replay reel symbol: now written like the original brush katakana (Ink Free, light grey, slanted, rising,
+  lower right of the oval, no outline); picedit text ops take "fontfile", "slant", "rotate". Seen on the
+  reels in PCSX2 (captures/m50 s_94).
+- tools/earreview.py -> work/review/index.html: 19 clips (3 unsure, 5 new lines to confirm, 11 thought not
+  speech), what each model heard, answer buttons, "Copy my answers".
+- Not pushed: will be v1.1 when the user says so (with their ear-review answers).

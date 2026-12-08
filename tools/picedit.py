@@ -11,7 +11,8 @@ OPs (coordinates in the picture, x0,y0,x1,y1 with x1/y1 exclusive):
         refilling them (and grow px around them) from the colours around (for gradients and pictures);
         optional "ellipse": [x0,y0,x1,y1] = only pixels inside that ellipse are removed
   {"text": "English", "box": [x0,y0,x1,y1], "size": 16, "color": [r,g,b], "outline": [r,g,b], "ow": 1,
-   "align": "center"|"left"|"right", "font": "bold"|"mono", "squeeze": true}
+   "align": "center"|"left"|"right", "font": "bold"|"mono", "squeeze": true,
+   "fontfile": "Inkfree.ttf" (a Windows font instead of font), "slant": 0.2, "rotate": 10 (degrees, anticlockwise)}
         squeeze: narrow the text to the box width when it is wider (never wider than drawn)
         smooth (default true): soft edges blended into what is behind (nearest palette colours); false = hard
         Nothing is ever drawn outside the box.
@@ -138,7 +139,10 @@ class Picture:
         bw, bh = x1 - x0, y1 - y0
         ow = op.get("ow", 1 if "outline" in op else 0)
         scale = 4
-        fbig = ImageFont.truetype(FONTS[op.get("font", "bold")], op.get("size", 16) * scale)
+        font = op.get("fontfile") or FONTS[op.get("font", "bold")]
+        if not os.path.isabs(font):
+            font = os.path.join(os.environ.get("WINDIR", "C:/Windows"), "Fonts", font)
+        fbig = ImageFont.truetype(font, op.get("size", 16) * scale)
         l, t, r, b = fbig.getbbox(op["text"], stroke_width=ow * scale)   # measured at 4x: nothing cut off
         W4, H4 = r - l, b - t
         tw, th = -(-W4 // scale), -(-H4 // scale)
@@ -148,6 +152,24 @@ class Picture:
         if ow:
             ImageDraw.Draw(bigo).text((-l, -t), op["text"], font=fbig, fill=255,
                                       stroke_width=ow * scale, stroke_fill=255)
+        if op.get("slant") or op.get("rotate"):                # brush/italic look: shear, then turn
+            pad = th * scale
+            for im_name in ("big", "bigo"):
+                im = locals()[im_name]
+                im2 = Image.new("L", (im.width + 2 * pad, im.height + 2 * pad), 0)
+                im2.paste(im, (pad, pad))
+                sl = op.get("slant", 0)
+                im2 = im2.transform(im2.size, Image.AFFINE, (1, sl, -sl * im2.height / 2, 0, 1, 0), Image.BICUBIC)
+                im2 = im2.rotate(op.get("rotate", 0), Image.BICUBIC)
+                if im_name == "big":
+                    big = im2
+                else:
+                    bigo = im2
+            bb = (bigo if ow else big).getbbox() or (0, 0, 1, 1)
+            big, bigo = big.crop(bb), bigo.crop(bb)
+            tw, th = -(-big.width // scale), -(-big.height // scale)
+            big = big.resize((tw * scale, th * scale))
+            bigo = bigo.resize((tw * scale, th * scale))
         w = tw if not (op.get("squeeze", True) and tw > bw) else bw
         cov = np.array(big.resize((w, th), Image.LANCZOS)).astype(float) / 255
         ocov = np.array(bigo.resize((w, th), Image.LANCZOS)).astype(float) / 255 if ow else None

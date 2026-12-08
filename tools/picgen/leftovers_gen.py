@@ -20,7 +20,7 @@ def ent(arc, pic, note, ops):
 
 # ---------------- リプレイ (Replay) reel symbol: blue oval, dark-blue bird silhouette, white brush katakana
 # in its lower right. The oval's rim is found from its black outline; the letters (near-white) are removed
-# only inside the light inner ring (ellipse limit), then REPLAY is set in white with a dark-blue edge.
+# only inside the light inner ring (ellipse limit), then Replay is written like the original brush lettering (Ink Free, light grey, slanted, rising).
 # k: inside the light ring (measured on KK0039: ring at 0.78-0.82)
 def replay(arc, pic, region=None, size_k=1.0, rim=None, k=0.765):
     p = picedit.Picture(arc, pic + ".TM2")
@@ -34,13 +34,15 @@ def replay(arc, pic, region=None, size_k=1.0, rim=None, k=0.765):
         ox0, oy0, ox1, oy1 = rim
     cx, cy, rx, ry = (ox0 + ox1) / 2, (oy0 + oy1) / 2, (ox1 - ox0) / 2, (oy1 - oy0) / 2
     ell = [round(cx - k * rx), round(cy - k * ry), round(cx + k * rx), round(cy + k * ry)]
-    box = [round(cx - 0.6 * rx), round(cy + 0.1 * ry), round(cx + 0.6 * rx), round(cy + 0.64 * ry)]
+    # like the original brush katakana: light grey, slanted, rising to the right, lower right of the oval
+    box = [round(cx - 0.62 * rx), round(cy - 0.30 * ry), round(cx + 0.74 * rx), round(cy + 0.66 * ry)]
     size = max(6, round(min(0.5 * ry, (box[2] - box[0]) / 4.3) * size_k))
     ow = 1 if size < 20 else 2
     ent(arc, pic, "リプレイ reel symbol: katakana -> REPLAY (oval rim %d,%d,%d,%d)" % (ox0, oy0, ox1, oy1), [
         {"erase": ell, "ellipse": ell, "match": [[230, 230, 230], [250, 250, 250]], "tol": 40, "grow": 1},
-        {"text": "REPLAY", "box": box, "size": size, "color": [250, 250, 250], "outline": [0, 96, 140],
-         "ow": ow}])
+        {"text": "Replay", "box": box, "size": round(size * 1.6), "color": [232, 236, 240],
+         "outline": [232, 236, 240], "ow": max(1, round(size * 1.6 / 18)),
+         "fontfile": "Inkfree.ttf", "slant": 0.2, "rotate": 16}])
 
 
 replay("P_RT/AIRPORT", "KK0039")
@@ -116,16 +118,16 @@ for k, t in enumerate(lines):
                 "align": "left", "smooth": True})
 ent("P_RT/BODY", "T_A_03_01_L", "cabinet warning sticker: リプレイタイムは、規定ゲーム数を消化するか、ボーナスまたは1枚役を"
     "揃えると終了します。 -> Replay Time ends after its games, a bonus or a 1-medal win lines up. "
-    "(BONUS at the right edge is English already; the start of 後 after it is cleared, the lines go on in _R: BONUS then 500G / 1500G Replay Time)", ops)
+    "(BONUS at the right edge is English already; the start of 後 after it is cleared, the lines go on in _R: BONUS then 500G / 150G Replay Time)", ops)
 ops = []
 for (x0, y0, x1, y1), t, col, sz in [((3, 428, 80, 437), "then 500G Replay Time", GREY, 7),
-                                     ((3, 461, 80, 470), "then 1500G Replay Time", GREY, 7),
+                                     ((3, 461, 80, 470), "then 150G Replay Time", GREY, 7),
                                      ((68, 389, 139, 398), "Ends at 346+ medals", GREY, 7),
                                      ((290, 390, 370, 399), "Ends: 8 wins or 12 games", GREY, 7),
                                      ((220, 450, 309, 462), "Replay Time end symbols", [184, 154, 2], 9)]:
     ops += [{"fill": [x0, y0, x1, y1], "color": DARK},
             {"text": t, "box": [x0, y0, x1, y1], "size": sz, "color": col, "align": "left"}]
-ent("P_RT/BODY", "T_A_03_01_R", "cabinet pay-table notes: (BONUS)後、500G/1500Gのリプレイタイムに突入 / 346枚以上の払い出しで終了 / "
+ent("P_RT/BODY", "T_A_03_01_R", "cabinet pay-table notes: (BONUS)後、500G/150Gのリプレイタイムに突入 / 346枚以上の払い出しで終了 / "
     "8回の入賞または12回の遊技で終了 / リプレイタイム終了図柄 (the 4 px リプレイ on the three tiny Replay icons "
     "next to the English REPLAY: left, unreadable at that size)", ops)
 

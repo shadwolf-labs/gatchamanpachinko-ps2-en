@@ -33,25 +33,28 @@
     "grow": 1
    },
    {
-    "text": "REPLAY",
+    "text": "Replay",
     "box": [
-     169,
-     126,
-     345,
-     183
+     166,
+     83,
+     365,
+     185
     ],
-    "size": 41,
+    "size": 74,
     "color": [
-     250,
-     250,
-     250
+     232,
+     236,
+     240
     ],
     "outline": [
-     0,
-     96,
-     140
+     232,
+     236,
+     240
     ],
-    "ow": 2
+    "ow": 4,
+    "fontfile": "Inkfree.ttf",
+    "slant": 0.2,
+    "rotate": 16
    }
   ]
  },
@@ -89,25 +92,28 @@
     "grow": 1
    },
    {
-    "text": "REPLAY",
+    "text": "Replay",
     "box": [
-     48,
-     64,
-     114,
-     83
+     47,
+     50,
+     122,
+     84
     ],
-    "size": 15,
+    "size": 27,
     "color": [
-     250,
-     250,
-     250
+     232,
+     236,
+     240
     ],
     "outline": [
-     0,
-     96,
-     140
+     232,
+     236,
+     240
     ],
-    "ow": 1
+    "ow": 2,
+    "fontfile": "Inkfree.ttf",
+    "slant": 0.2,
+    "rotate": 16
    }
   ]
  },
@@ -145,25 +151,28 @@
     "grow": 1
    },
    {
-    "text": "REPLAY",
+    "text": "Replay",
     "box": [
-     35,
-     43,
-     87,
-     60
+     34,
+     30,
+     94,
+     61
     ],
-    "size": 12,
+    "size": 22,
     "color": [
-     250,
-     250,
-     250
+     232,
+     236,
+     240
     ],
     "outline": [
-     0,
-     96,
-     140
+     232,
+     236,
+     240
     ],
-    "ow": 1
+    "ow": 1,
+    "fontfile": "Inkfree.ttf",
+    "slant": 0.2,
+    "rotate": 16
    }
   ]
  },
@@ -201,25 +210,28 @@
     "grow": 1
    },
    {
-    "text": "REPLAY",
+    "text": "Replay",
     "box": [
-     18,
-     34,
-     68,
+     17,
+     22,
+     74,
      51
     ],
-    "size": 12,
+    "size": 21,
     "color": [
-     250,
-     250,
-     250
+     232,
+     236,
+     240
     ],
     "outline": [
-     0,
-     96,
-     140
+     232,
+     236,
+     240
     ],
-    "ow": 1
+    "ow": 1,
+    "fontfile": "Inkfree.ttf",
+    "slant": 0.2,
+    "rotate": 16
    }
   ]
  },
@@ -257,25 +269,28 @@
     "grow": 1
    },
    {
-    "text": "REPLAY",
+    "text": "Replay",
     "box": [
-     32,
-     74,
-     71,
-     86
+     31,
+     65,
+     76,
+     87
     ],
-    "size": 9,
+    "size": 16,
     "color": [
-     250,
-     250,
-     250
+     232,
+     236,
+     240
     ],
     "outline": [
-     0,
-     96,
-     140
+     232,
+     236,
+     240
     ],
-    "ow": 1
+    "ow": 1,
+    "fontfile": "Inkfree.ttf",
+    "slant": 0.2,
+    "rotate": 16
    }
   ]
  },
@@ -313,25 +328,28 @@
     "grow": 1
    },
    {
-    "text": "REPLAY",
+    "text": "Replay",
     "box": [
      60,
-     62,
-     100,
-     75
+     53,
+     104,
+     76
     ],
-    "size": 9,
+    "size": 16,
     "color": [
-     250,
-     250,
-     250
+     232,
+     236,
+     240
     ],
     "outline": [
-     0,
-     96,
-     140
+     232,
+     236,
+     240
     ],
-    "ow": 1
+    "ow": 1,
+    "fontfile": "Inkfree.ttf",
+    "slant": 0.2,
+    "rotate": 16
    }
   ]
  },
@@ -369,25 +387,28 @@
     "grow": 1
    },
    {
-    "text": "REPLAY",
+    "text": "Replay",
     "box": [
-     53,
-     98,
-     178,
-     141
+     51,
+     66,
+     192,
+     142
     ],
-    "size": 29,
+    "size": 53,
     "color": [
-     250,
-     250,
-     250
+     232,
+     236,
+     240
     ],
     "outline": [
-     0,
-     96,
-     140
+     232,
+     236,
+     240
     ],
-    "ow": 2
+    "ow": 3,
+    "fontfile": "Inkfree.ttf",
+    "slant": 0.2,
+    "rotate": 16
    }
   ]
  },
@@ -425,25 +446,28 @@
     "grow": 1
    },
    {
-    "text": "REPLAY",
+    "text": "Replay",
     "box": [
-     47,
-     245,
-     81,
-     256
+     46,
+     237,
+     85,
+     257
     ],
-    "size": 8,
+    "size": 14,
     "color": [
-     250,
-     250,
-     250
+     232,
+     236,
+     240
     ],
     "outline": [
-     0,
-     96,
-     140
+     232,
+     236,
+     240
     ],
-    "ow": 1
+    "ow": 1,
+    "fontfile": "Inkfree.ttf",
+    "slant": 0.2,
+    "rotate": 16
    },
    {
     "fill": [
@@ -974,7 +998,7 @@
  {
   "arc": "P_RT/BODY",
   "pic": "T_A_03_01_L.TM2",
-  "note": "cabinet warning sticker: リプレイタイムは、規定ゲーム数を消化するか、ボーナスまたは1枚役を揃えると終了します。 -> Replay Time ends after its games, a bonus or a 1-medal win lines up. (BONUS at the right edge is English already; the start of 後 after it is cleared, the lines go on in _R: BONUS then 500G / 1500G Replay Time)",
+  "note": "cabinet warning sticker: リプレイタイムは、規定ゲーム数を消化するか、ボーナスまたは1枚役を揃えると終了します。 -> Replay Time ends after its games, a bonus or a 1-medal win lines up. (BONUS at the right edge is English already; the start of 後 after it is cleared, the lines go on in _R: BONUS then 500G / 150G Replay Time)",
   "ops": [
    {
     "fill": [
@@ -1088,7 +1112,7 @@
  {
   "arc": "P_RT/BODY",
   "pic": "T_A_03_01_R.TM2",
-  "note": "cabinet pay-table notes: (BONUS)後、500G/1500Gのリプレイタイムに突入 / 346枚以上の払い出しで終了 / 8回の入賞または12回の遊技で終了 / リプレイタイム終了図柄 (the 4 px リプレイ on the three tiny Replay icons next to the English REPLAY: left, unreadable at that size)",
+  "note": "cabinet pay-table notes: (BONUS)後、500G/150Gのリプレイタイムに突入 / 346枚以上の払い出しで終了 / 8回の入賞または12回の遊技で終了 / リプレイタイム終了図柄 (the 4 px リプレイ on the three tiny Replay icons next to the English REPLAY: left, unreadable at that size)",
   "ops": [
    {
     "fill": [
@@ -1133,7 +1157,7 @@
     ]
    },
    {
-    "text": "then 1500G Replay Time",
+    "text": "then 150G Replay Time",
     "box": [
      3,
      461,
