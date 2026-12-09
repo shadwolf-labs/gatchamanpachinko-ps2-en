@@ -216,3 +216,9 @@
 - G reel symbols: Gatchaman in the same brush style as Replay (seen on the reels in PCSX2, captures/m51).
 - Disk C: only 5.8 GB free: work/asr/venv + hf (5.5 GB) can be deleted when the voices are settled (ask).
 - v1.1 release: disc MD5 7dc679ed7dc4079249e72deb7e279788 (= tested test_j.bin), patch Gatchaman.Pachi-Slot.King.English.v1.1.xdelta.
+- **Published v1.1** (2026-12-08): github main dfab1a8, release v1.1 (patch MD5 bbc548483d7576e490223a2509c9b728),
+  downloaded back: rebuilds the tested disc (MD5 7dc679ed7dc4079249e72deb7e279788).
+- Cleaned up (user: "delete anything that's not needed after publishing"): test_j.bin/.cue, work/release,
+  work/asr/venv + hf (models), work/review, sheets, picprev, movie/test frames, decoded BGM, every captures
+  folder except pcsx2, scratch files. Kept: original .bin/.cue, work/disc, mma, png, audio, inventory, asr
+  transcripts, captures/pcsx2, out/ (Ghidra). Rebuild: python -X utf8 tools/build.py test_j.bin.
