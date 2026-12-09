@@ -92,13 +92,13 @@ SE500	ふん、とんだ邪魔が入ったわ。	Hmph. What a nuisance.
 SE501	よーし!	All right!	
 SE028	はい?/メカ鉄獣?		not speech (spectrogram: chime/beeps/noise burst; all 4 models output filler)
 SE051	?		not speech (spectrogram: chime/beeps/noise burst; all 4 models output filler)
-SE112	ラジャー!	Roger!	GUESS: models split ラジャー/ラディア; check by ear
+SE112	ラジャー!	Roger!	anime-whisper/large-v2 ラジャー, scoring ラジャー/ランジャー > ラディア; the team's usual reply
 SE150	チーン?/ガッチャマン?		not speech (spectrogram: chime/beeps/noise burst; all 4 models output filler)
 SE156	スタート?/ガッチャマン?		not speech (spectrogram: chime/beeps/noise burst; all 4 models output filler)
 SE171	スタート?		not speech (spectrogram: chime/beeps/noise burst; all 4 models output filler)
 SE201	スタート?/次回予告?		not speech (spectrogram: chime/beeps/noise burst; all 4 models output filler)
-SE224	早くなりなさい、…?		laugh (rhythmic voiced bursts); laughs are not subtitled
-SE250	ニュースか?		Katse? 4 models hear ニュースか, no sense in context: left for the ear
+SE224	早く…(笑い)	Hurry...!	all 6 models start with 早く, then a laugh; only that word subtitled
+SE250	逃がすか!	You won't get away!	6 models: ニュースか; scoring: 逃がすか ties (anime-whisper), only one that fits Katse
 SE258	科学忍法、竜巻ファイター!	Science Ninja Technique:|Tornado Fighter!	4 models (rehear 2026-12-07)
 SE265	スタート?/ガッチャマン?		not speech (spectrogram: chime/beeps/noise burst; all 4 models output filler)
 SE269	科学忍法、火の鳥!	Science Ninja Technique: Firebird!	4 models: シルトリ/披露とり = 火の鳥
@@ -108,4 +108,4 @@ SE433	ジュン、火喰い竜だ!	Jun! It's the Fire-Eating Dragon!	slowed + hi
 SE483	バードラン!	Birdrang!	all models; Ken's weapon
 SE490	スタート?/ガッチャマン?		not speech (spectrogram: chime/beeps/noise burst; all 4 models output filler)
 SE495	スタート?		not speech (spectrogram: chime/beeps/noise burst; all 4 models output filler)
-SE503	アテンションプリーズ。	Attention, please.	large-v3/turbo; airport stage (guess: check by ear)
+SE503	アテンションプリーズ。	Attention, please.	5 of 6 models; airport stage

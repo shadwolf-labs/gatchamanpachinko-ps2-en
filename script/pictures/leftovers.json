@@ -483,19 +483,28 @@
     ]
    },
    {
-    "text": "GATCHAMAN",
+    "text": "Gatchaman",
     "box": [
-     177,
-     250,
-     219,
-     261
+     176,
+     248,
+     220,
+     262
     ],
-    "size": 9,
+    "size": 13,
     "color": [
-     191,
-     191,
-     191
-    ]
+     210,
+     210,
+     210
+    ],
+    "outline": [
+     210,
+     210,
+     210
+    ],
+    "ow": 1,
+    "fontfile": "Inkfree.ttf",
+    "slant": 0.25,
+    "rotate": 4
    },
    {
     "fill": [
@@ -511,19 +520,28 @@
     ]
    },
    {
-    "text": "GATCHAMAN",
+    "text": "Gatchaman",
     "box": [
-     47,
-     303,
-     90,
-     314
+     46,
+     301,
+     91,
+     315
     ],
-    "size": 9,
+    "size": 13,
     "color": [
-     191,
-     191,
-     191
-    ]
+     210,
+     210,
+     210
+    ],
+    "outline": [
+     210,
+     210,
+     210
+    ],
+    "ow": 1,
+    "fontfile": "Inkfree.ttf",
+    "slant": 0.25,
+    "rotate": 4
    },
    {
     "fill": [
@@ -539,19 +557,28 @@
     ]
    },
    {
-    "text": "GATCHAMAN",
+    "text": "Gatchaman",
     "box": [
-     177,
-     303,
-     219,
-     314
+     176,
+     301,
+     220,
+     315
     ],
-    "size": 9,
+    "size": 13,
     "color": [
-     191,
-     191,
-     191
-    ]
+     210,
+     210,
+     210
+    ],
+    "outline": [
+     210,
+     210,
+     210
+    ],
+    "ow": 1,
+    "fontfile": "Inkfree.ttf",
+    "slant": 0.25,
+    "rotate": 4
    }
   ]
  },

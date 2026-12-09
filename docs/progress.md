@@ -206,3 +206,12 @@
 - tools/earreview.py -> work/review/index.html: 19 clips (3 unsure, 5 new lines to confirm, 11 thought not
   speech), what each model heard, answer buttons, "Copy my answers".
 - Not pushed: will be v1.1 when the user says so (with their ear-review answers).
+- Two more speech models (user: "download multiple whisper models"): anime-whisper (trained on anime voice
+  acting) and kotoba-whisper v2.0, via transformers on the CPU in a separate environment work/asr/venv
+  (models in work/asr/hf, 4.3 GB; tools/asr_hf.py). Plus tools/asr_score.py: each model scores candidate
+  sentences against the audio (work/asr/rehear/scores.txt). Results: the 10 "not speech" clips are effects
+  (anime-whisper writes noises: ブゥゥッ, キュウウゥゥッ); SE250 -> 逃がすか! "You won't get away!" (ties with
+  ニュースか in anime-whisper, the only reading that fits Katse); SE224 -> "Hurry...!" (all 6 models start with
+  早く, then a laugh); SE112 ラジャー, SE503 アテンションプリーズ, SE433 ひくりゅう (火喰い竜) confirmed. 99 lines.
+- G reel symbols: Gatchaman in the same brush style as Replay (seen on the reels in PCSX2, captures/m51).
+- Disk C: only 5.8 GB free: work/asr/venv + hf (5.5 GB) can be deleted when the voices are settled (ask).

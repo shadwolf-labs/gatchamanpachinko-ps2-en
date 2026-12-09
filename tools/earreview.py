@@ -21,9 +21,12 @@ REHEAR = os.path.join(ROOT, "work", "asr", "rehear")
 
 # (part, clip, question)
 ITEMS = [
-    (1, "SE250", "Berg Katse, probably (the clips around it are his). Every speech model heard \"nyuusu ka!\" "
-                 "(\"The news?!\"), which makes no sense here. LEFT WITHOUT A SUBTITLE. What is said?"),
-    (1, "SE112", "Probably Ken or Dr. Nambu answering an order. The models were split between \"rajaa!\" "
+    (1, "SE250", "Berg Katse (the clips around it are his). Every model wrote \"nyuusu ka!\" (\"The news?!\"), which "
+                 "makes no sense; when asked to score sentences, anime-whisper rated \"nigasu ka!\" (逃がすか, \"You "
+                 "won't get away!\") exactly as likely. We now use that. Does it sound like \"nigasu ka\"?"),
+    (1, "SE224", "Six models agree it starts with \"hayaku\" (早く, \"Hurry\"), then something like a laugh. We "
+                 "subtitle only \"Hurry...!\". Is more said?"),
+    (1, "SE112", "Probably Ken answering an order. The models were split between \"rajaa!\" "
                  "(\"Roger!\") and \"radia!\" (no meaning). We guessed \"Roger!\". Is that it?"),
     (1, "SE503", "Played in the airport stage. Two models heard \"atenshon puriizu\" (\"Attention, please\"), one "
                  "heard \"omachi shite orimasu\" (\"We are waiting for you\"). We wrote \"Attention, please.\" Right?"),
@@ -35,8 +38,8 @@ ITEMS = [
                  "\"hikuryuu da\"). Right?"),
     (2, "SE483", "We wrote \"Birdrang!\" (バードラン, Ken's throwing weapon). Right?"),
 ]
-NOT_SPEECH = ["SE028", "SE051", "SE150", "SE156", "SE171", "SE201", "SE265", "SE328", "SE490", "SE495", "SE224"]
-MODELS = ["large-v2", "large-v3", "large-v3-turbo", "medium"]
+NOT_SPEECH = ["SE028", "SE051", "SE150", "SE156", "SE171", "SE201", "SE265", "SE328", "SE490", "SE495"]
+MODELS = ["large-v2", "large-v3", "large-v3-turbo", "medium", "anime-whisper", "kotoba-whisper-v2.0"]
 FILLER = re.compile(r"ご視聴|お疲れ|ありがとうございました|チャンネル")
 
 

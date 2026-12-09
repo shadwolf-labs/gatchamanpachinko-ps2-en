@@ -55,12 +55,13 @@ replay("P_RT/FIRE_O", "ZUGARA4")
 replay("P_RT/BODY", "ZUGARA_A", rim=(35, 222, 93, 264))
 # ZUGARA_A also holds the three G reel symbols (grey, blue, red) with ガッチャマン in small light brush
 # katakana (8-10 px) across their lower right: that strip is painted in the symbol's own colour and
-# GATCHAMAN set in the light grey of the G.
+# Gatchaman written over it like the original brush lettering (Ink Free, light grey, slanted, strokes thickened).
 _z = specs.pop()
 for (x0, y0, x1, y1), col in [((177, 250, 219, 261), [110, 78, 99]), ((47, 303, 90, 314), [12, 30, 111]),
                               ((177, 303, 219, 314), [188, 31, 35])]:
     _z["ops"] += [{"fill": [x0, y0, x1, y1], "color": col},
-                  {"text": "GATCHAMAN", "box": [x0, y0, x1, y1], "size": 9, "color": [191, 191, 191]}]
+                  {"text": "Gatchaman", "box": [x0 - 1, y0 - 2, x1 + 1, y1 + 1], "size": 13, "color": [210, 210, 210],
+                   "outline": [210, 210, 210], "ow": 1, "fontfile": "Inkfree.ttf", "slant": 0.25, "rotate": 4}]
 _z["note"] += "; G symbols x3: ガッチャマン -> GATCHAMAN"
 specs.append(_z)
 
