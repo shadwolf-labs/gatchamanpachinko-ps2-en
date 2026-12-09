@@ -6,7 +6,7 @@ PlayStation 2, by **shadwolf-labs**. A pachislot (Japanese slot machine) simulat
 anime *Science Ninja Team Gatchaman* (known in English as *Battle of the Planets* / *G-Force*): Strategy Mode,
 Mission Mode, a Gallery of characters and mecha, and the machine's own animated screen.
 
-**Current version: 1.0** (7 December 2026). Download it from [Releases](../../releases/latest).
+**Current version: 1.1** (8 December 2026). Download it from [Releases](../../releases/latest).
 
 ## Screenshots
 
@@ -23,9 +23,9 @@ Mission Mode, a Gallery of characters and mecha, and the machine's own animated 
 - The rules and data screens, the play-screen panel and counters, the number fonts
 - The Gallery: character and mecha profiles
 - The machine's screen: character profiles, mission titles and briefings, stage captions, bonus and result
-  screens, the reel symbols ("REPLAY", "GATCHAMAN"), the cabinet's stickers and notes, signs and boards in the
+  screens, the reel symbols ("Replay", "Gatchaman", in brush lettering like the original), the cabinet's stickers and notes, signs and boards in the
   backgrounds, and the "Mission Failed" movie
-- The machine's voice lines (97 of them: the team, Dr. Nambu, Berg Katse...), subtitled at the bottom of the
+- The machine's voice lines (99 of them: the team, Dr. Nambu, Berg Katse...), subtitled at the bottom of the
   screen while they play
 - "Translation by shadwolf-labs" on the title screen
 
@@ -38,7 +38,7 @@ The patch applies to the Redump image of the game (a CD image, `.bin` + `.cue`):
 
 | Your copy (Redump) | Patch |
 |---|---|
-| `Pachi-Slot King! Kagaku Ninja-Tai Gatchaman (Japan).bin` | `Gatchaman.Pachi-Slot.King.English.v1.0.xdelta` |
+| `Pachi-Slot King! Kagaku Ninja-Tai Gatchaman (Japan).bin` | `Gatchaman.Pachi-Slot.King.English.v1.1.xdelta` |
 
 Apply it to the `.bin` with [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher) or another xdelta
 patcher, and keep the `.cue` (if you rename the `.bin`, change the file name inside the `.cue` too). The patch
@@ -60,7 +60,8 @@ PCSX2. Every changed sector carries its correct error-correction data, so the im
 - Text only a few pixels tall in distant backgrounds (far-away departure boards, the writing on a flying jet,
   the reel strips in tiny overview pictures) stays as it is: it is unreadable in either language.
 - Shouts, laughs and songs are not subtitled.
-- One short machine voice clip could not be made out and has no subtitle.
+- A few short machine voice clips were transcribed by several speech-recognition models rather than by
+  ear; one Berg Katse line ("You won't get away!") is the best reading of an unclear clip.
 
 Reports are welcome in [Issues](../../issues).
 
@@ -69,7 +70,7 @@ Reports are welcome in [Issues](../../issues).
 The tools in [`tools/`](tools/) rebuild the translation from your own copy of the game (Python 3, Pillow,
 numpy, ffmpeg). No game data is included in this repository. Put the Redump `.bin` + `.cue` in the project
 folder under the name given in [`tools/game.py`](tools/game.py), extract the disc files to `work/disc`
-(`python tools/ps2/disc_extract.py IMAGE.bin work/disc`), then `python -X utf8 tools/release.py v1.0`
+(`python tools/ps2/disc_extract.py IMAGE.bin work/disc`), then `python -X utf8 tools/release.py v1.1`
 builds the translated disc and makes the patch in `work/release/`. [`NOTES.md`](NOTES.md) lists this game's
 formats and addresses.
 
@@ -83,4 +84,7 @@ the original game.
 
 ## Version history
 
+- **1.1** (2026-12-08): two more voice lines subtitled and four unclear ones settled (re-checked with six
+  speech-recognition models); the cabinet panel's Replay Time corrected to 150 games (was 1500); the Replay and
+  Gatchaman reel lettering redrawn in brush style like the original.
 - **1.0** (2026-12-07): first release.

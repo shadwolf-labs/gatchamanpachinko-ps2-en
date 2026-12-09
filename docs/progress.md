@@ -215,3 +215,4 @@
   早く, then a laugh); SE112 ラジャー, SE503 アテンションプリーズ, SE433 ひくりゅう (火喰い竜) confirmed. 99 lines.
 - G reel symbols: Gatchaman in the same brush style as Replay (seen on the reels in PCSX2, captures/m51).
 - Disk C: only 5.8 GB free: work/asr/venv + hf (5.5 GB) can be deleted when the voices are settled (ask).
+- v1.1 release: disc MD5 7dc679ed7dc4079249e72deb7e279788 (= tested test_j.bin), patch Gatchaman.Pachi-Slot.King.English.v1.1.xdelta.
