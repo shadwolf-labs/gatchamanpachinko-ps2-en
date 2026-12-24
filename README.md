@@ -6,7 +6,7 @@ PlayStation 2, by **shadwolf-labs**. A pachislot (Japanese slot machine) simulat
 anime *Science Ninja Team Gatchaman* (known in English as *Battle of the Planets* / *G-Force*): Strategy Mode,
 Mission Mode, a Gallery of characters and mecha, and the machine's own animated screen.
 
-**Current version: 1.1** (8 December 2026). Download it from [Releases](../../releases/latest).
+**Current version: 1.2** (24 December 2026). Download it from [Releases](../../releases/latest).
 
 ## Screenshots
 
@@ -24,7 +24,7 @@ Mission Mode, a Gallery of characters and mecha, and the machine's own animated 
 - The Gallery: character and mecha profiles
 - The machine's screen: character profiles, mission titles and briefings, stage captions, bonus and result
   screens, the reel symbols ("Replay", "Gatchaman", in brush lettering like the original), the cabinet's stickers and notes, signs and boards in the
-  backgrounds, and the "Mission Failed" movie
+  backgrounds; the "Mission Failed" movie is subtitled
 - The machine's voice lines (99 of them: the team, Dr. Nambu, Berg Katse...), subtitled at the bottom of the
   screen while they play
 - "Translation by shadwolf-labs" on the title screen
@@ -38,7 +38,7 @@ The patch applies to the Redump image of the game (a CD image, `.bin` + `.cue`):
 
 | Your copy (Redump) | Patch |
 |---|---|
-| `Pachi-Slot King! Kagaku Ninja-Tai Gatchaman (Japan).bin` | `Gatchaman.Pachi-Slot.King.English.v1.1.xdelta` |
+| `Pachi-Slot King! Kagaku Ninja-Tai Gatchaman (Japan).bin` | `Gatchaman.Pachi-Slot.King.English.v1.2.xdelta` |
 
 Apply it to the `.bin` with [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher) or another xdelta
 patcher, and keep the `.cue` (if you rename the `.bin`, change the file name inside the `.cue` too). The patch
@@ -70,7 +70,7 @@ Reports are welcome in [Issues](../../issues).
 The tools in [`tools/`](tools/) rebuild the translation from your own copy of the game (Python 3, Pillow,
 numpy, ffmpeg). No game data is included in this repository. Put the Redump `.bin` + `.cue` in the project
 folder under the name given in [`tools/game.py`](tools/game.py), extract the disc files to `work/disc`
-(`python tools/ps2/disc_extract.py IMAGE.bin work/disc`), then `python -X utf8 tools/release.py v1.1`
+(`python tools/ps2/disc_extract.py IMAGE.bin work/disc`), then `python -X utf8 tools/release.py v1.2`
 builds the translated disc and makes the patch in `work/release/`. [`NOTES.md`](NOTES.md) lists this game's
 formats and addresses.
 
@@ -84,6 +84,9 @@ the original game.
 
 ## Version history
 
+- **1.2** (2026-12-24): the "Mission Failed" movie is the game's original again, with an English subtitle drawn by
+  the game instead of a re-encoded movie; the patch no longer carries any movie data and is much smaller (4.7 MB, was
+  29 MB). Replaces 1.0 and 1.1.
 - **1.1** (2026-12-08): two more voice lines subtitled and four unclear ones settled (re-checked with six
   speech-recognition models); the cabinet panel's Replay Time corrected to 150 games (was 1500); the Replay and
   Gatchaman reel lettering redrawn in brush style like the original.
