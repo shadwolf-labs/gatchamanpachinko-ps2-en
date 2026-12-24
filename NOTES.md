@@ -73,8 +73,19 @@ formats applies; their PS2 tools (tools/ps2, capture, run.py) and methods do.
   "Deliver the secret documents to Point 777." appear while the voice plays).
 - Clip names for machine-screen movies: table of 32-byte strings "p_rt/cinema/csNNN.sfd" around $4C0B20.
 
-## Machine-screen movie CS047R1 (tools/moviefix.py)
-- Sofdec SFD: MPEG-PS, 0xBE/0xBF CRI packets, MPEG-1 video 320x192 30 fps, 127 pictures, no audio. The
-  only movie with Japanese (任務失敗… fading in from picture ~66). Re-encoded with English and poured back
-  into the original video packets (zero-byte stuffing), file size unchanged; ffmpeg decodes 127 pictures.
-  NOT yet seen in PCSX2 (the demo did not pick a rhino clip in two 5-7 minute runs).
+## Machine-screen movie CS047R1 (subtitle in tools/voicesubs.py; the movie file is original)
+- P_RT/CINEMA/CS047R1.SFD (320x192, 30 fps, 127 pictures, no sound) is the only movie with Japanese writing:
+  任務失敗… fades in from picture 66 and then stays on the machine's screen until the player goes on.
+- Movie record $DE78C0 (slot 0, 0x2C bytes; started by $19F180, run by $19F330): +0 file name pointer, +0x10 mode,
+  +0x11 state (2 loading, 1 playing, 3/4 end, 0 idle), +0x24 pictures shown. Name/size table at $49E340 (8 bytes each).
+- Main scene: pointer $E41C60 -> node (u16 scene number, u8 layer, u8 flags, u8 state: 0 = start it). $241AF0
+  starts scenes through $221930 (number >> 8 = list in the table $2F90E0, low byte = entry -> script). The Mission
+  Failed scene is **0x4260**. Writing number + state 0 into the node starts any scene at will (used for the tests).
+- DRAW hook: scene 0x4260 + this movie + playing + picture >= 66 -> "Mission failed..." for 5 s, ended early when the
+  scene changes. The demo cancels a scene when its next spin starts: test in Strategy Mode, standing still.
+
+## Archives: untouched pieces keep their place (tools/mma.py replace)
+- The game finds pieces only by the directory's offsets ($208930), so gaps and another order are fine. New pieces
+  go into their own old place or into space freed by others. Before (v1.0/v1.1) a changed size moved every later
+  piece, and the patch carried ~21 MB of untouched game data incl. 18 original movies. Now: 4.65 MB, no movie.
+- PCSX2: load a save state only ~12 s after the start (earlier gives a black screen).

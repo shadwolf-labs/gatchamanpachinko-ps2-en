@@ -30,6 +30,31 @@ def sums(b):
                                                         hashlib.sha1(b).hexdigest())
 
 
+def changed_movies(src, tgt):
+    """Names of the movies (.SFD files and .SFD pieces inside archives) that differ from the original disc."""
+    sys.path.insert(0, os.path.join(HERE, "ps2"))
+    import binpatch
+    import mma
+    import ps2disc
+    disc = ps2disc.DiscImage(game.ORIGINAL)
+    recs = binpatch._dir_records(disc)
+    disc.close()
+    out, seen = [], 0
+    for path, lba, size, _, _ in recs:
+        if not path.upper().endswith((".SFD", ".MMA")):
+            continue
+        n = (size + 2047) // 2048
+        a, b = (b"".join(d[(lba + k) * 2352 + 24:(lba + k) * 2352 + 2072] for k in range(n)) for d in (src, tgt))
+        parts = [(path, 0, size)] if path.upper().endswith(".SFD") else [
+            (path + "/" + e["name"], e["abs"], e["size2"]) for e in mma.read(a) if e["name"].upper().endswith(".SFD")]
+        for name, at, ln in parts:
+            seen += 1
+            if a[at:at + ln] != b[at:at + ln]:
+                out.append(name)
+    print("movies checked: %d, changed: %d" % (seen, len(out)))
+    return out
+
+
 def main(argv):
     version = argv[0]
     out = os.path.join(ROOT, "work", "release")
@@ -48,6 +73,9 @@ def main(argv):
     tgt = open(disc, "rb").read()
     assert len(tgt) == len(src)
     print("translated disc:", sums(tgt), flush=True)
+    movies = changed_movies(src, tgt)
+    if movies:                                             # user decision 2026-12-24: no movie data in the patch
+        raise SystemExit("the patch would carry movie data: %s" % movies)
     patch = vcdiff.make(src, tgt)
     assert vcdiff.apply(src, patch) == tgt, "patch does not reproduce the disc"
     pname = "Gatchaman.Pachi-Slot.King.English.%s.xdelta" % version     # the name GitHub shows

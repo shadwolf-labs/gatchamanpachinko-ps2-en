@@ -8,6 +8,9 @@ How it works (worked out 2026-12-07, see NOTES.md "Voice subtitles"):
   while a timer runs, our code builds a GIF packet (font upload into free video memory pages 500-510, a
   translucent box, one sprite per letter, all in drawing context 2 so the game's context 1 is untouched),
   waits for the game's drawing to finish, sends it by DMA channel 2 and waits for it, then jumps on to $13F250.
+- Movie subtitle: DRAW also watches the game's record of the current machine-screen movie; when CS047R1.SFD
+  (the only movie with Japanese writing) reaches its caption, "Mission failed..." starts like a voice line. The
+  movie file itself is not touched.
 - Our block (code, tables, font) is loaded at $E4FC00 (the old end of the program) by the ELF's second,
   empty, program header; the heap start (SetupHeap) and the game's big memory pool ($12DFB8) move up past
   it. The ELF grows on the disc into the sectors of IOP/PADMAN.IRX, which build.py moves to free sectors at
@@ -45,6 +48,13 @@ SND_FN, SND_BACK = 0x1A1DE0, 0x1A1DE8
 FLIP_CALL, FLIP_TARGET = 0x12E98C, 0x13F250
 SYNCPATH = 0x101310
 VBLANKS = 0x25BE18          # +1 every vertical blank (the game's interrupt handler $13EFC8)
+# Movie subtitle. MOVIE = the game's record of the machine-screen movie (slot 0, filled by $19F180, run by $19F330):
+# +0 pointer to the file name, +0x11 state (1 = playing), +0x24 pictures shown so far (0 when a movie is started).
+# SCENE = pointer to the main scene now on the machine's screen (first halfword = its number; $241AF0).
+MOVIE, SCENE, SCENE_ID = 0xDE78C0, 0xE41C60, 0x4260
+MOVIE_NAME = 0x4C0CC0        # "p_rt/cinema/cs047r1.sfd": its caption 任務失敗… fades in at picture 66 of 127
+MOVIE_AT = 66                # subtitle starts at this picture
+MOVIE_TEXT, MOVIE_SECONDS = "Mission failed...", 5      # the caption then stays until the player goes on
 ENVPTR = 0x4D3900            # current draw environment (FRAME_1 at +0, ZBUF_1 at +0x10)
 
 FPS = 60
@@ -251,6 +261,45 @@ snd_out:
 
 draw:
     la    t0, STATE
+    # movie subtitle: starts once, when the movie reaches its caption; ends early if the scene changes
+    lui   t2, %(MOVHI)d
+    addiu t2, t2, %(MOVLO)d
+    lw    t5, 8(t0)                 # 1 = subtitle already started for this showing
+    la    t6, MREC
+    lui   t3, %(SCNHI)d
+    lw    t3, %(SCNLO)d(t3)
+    beq   t3, zero, mv_other        # no scene
+    nop
+    lhu   t3, 0(t3)
+    addiu t4, zero, %(SCENE_ID)d
+    bne   t3, t4, mv_other          # another scene
+    lw    t3, 0(t2)                 # name of the movie
+    la    t4, %(MOVIE_NAME)d
+    bne   t3, t4, mv_other
+    lw    t3, 36(t2)                # pictures shown
+    sltiu t3, t3, %(MOVIE_AT)d
+    bne   t3, zero, mv_other        # not there yet (or started again)
+    nop
+    bne   t5, zero, mv_done
+    lbu   t3, 17(t2)
+    addiu t5, zero, 1
+    bne   t3, t5, mv_done           # only while it is playing
+    nop
+    sw    t5, 8(t0)
+    sw    t6, 0(t0)
+    lhu   t6, 0(t6)
+    lui   t7, %(VBLHI)d
+    lw    t7, %(VBLLO)d(t7)
+    addu  t6, t6, t7
+    b     mv_done
+    sw    t6, 4(t0)
+mv_other:
+    beq   t5, zero, mv_done
+    lw    t3, 0(t0)
+    bne   t3, t6, mv_done           # a voice line has taken over: leave it
+    sw    zero, 8(t0)
+    sw    zero, 0(t0)
+mv_done:
     lw    t1, 0(t0)
     beq   t1, zero, draw_out
     lw    t1, 4(t0)
@@ -398,7 +447,9 @@ draw_end:
     sw    zero, 0(t0)               # finished: no current subtitle
     nop
 """ % dict(L, ENTRIES=ENTRIES, NBYTES=N_ENTRIES * 0x20, SND_BACK=SND_BACK, SYNCPATH=SYNCPATH,
-           FLIP_TARGET=FLIP_TARGET, ENVHI=(ENVPTR + 0x8000) >> 16, ENVLO=((ENVPTR & 0xFFFF) ^ 0x8000) - 0x8000,
+           MOVHI=(MOVIE + 0x8000) >> 16, MOVLO=((MOVIE & 0xFFFF) ^ 0x8000) - 0x8000,
+           SCNHI=(SCENE + 0x8000) >> 16, SCNLO=((SCENE & 0xFFFF) ^ 0x8000) - 0x8000, SCENE_ID=SCENE_ID,
+           MOVIE_NAME=MOVIE_NAME, MOVIE_AT=MOVIE_AT, FLIP_TARGET=FLIP_TARGET, ENVHI=(ENVPTR + 0x8000) >> 16, ENVLO=((ENVPTR & 0xFFFF) ^ 0x8000) - 0x8000,
            CELL_H=CELL_H, VBLHI=(VBLANKS + 0x8000) >> 16, VBLLO=((VBLANKS & 0xFFFF) ^ 0x8000) - 0x8000)
 
 
@@ -425,7 +476,7 @@ def entry_clips(elf):
 
 def build_block(elf, log=print):
     lines = load_lines()
-    chars = sorted({c for _, t in lines for c in t if c != "|"} | {" "})
+    chars = sorted({c for _, t in lines for c in t if c != "|"} | set(MOVIE_TEXT) | {" "})
     bad = [c for c in chars if not (" " <= c <= "~")]
     if bad:
         raise SystemExit("voicesubs: letters outside ASCII: %r" % bad)
@@ -438,19 +489,26 @@ def build_block(elf, log=print):
         by_clip.setdefault(c, []).append(i)
 
     # data
+    def record(text, frames):
+        box, ls = layout(text, place)
+        r = struct.pack("<5H", frames, *box) + struct.pack("<H", len(ls))
+        for x, y, s in ls:
+            r += struct.pack("<3H", x, y, len(s)) + b"".join(struct.pack("<H", gindex[c]) for c in s)
+        return r
+
     recs, mapping = [], bytearray(N_ENTRIES)
     for n, (clip, text) in enumerate(lines, 1):
         if clip not in by_clip:
             log("voicesubs: %s is not played through the sound table, skipped" % clip)
             continue
-        box, ls = layout(text, place)
-        dur = int((max(clip_seconds(clip) + 0.7, 1.6 + 0.03 * len(text))) * FPS)
-        r = struct.pack("<5H", dur, *box) + struct.pack("<H", len(ls))
-        for x, y, s in ls:
-            r += struct.pack("<3H", x, y, len(s)) + b"".join(struct.pack("<H", gindex[c]) for c in s)
+        r = record(text, int((max(clip_seconds(clip) + 0.7, 1.6 + 0.03 * len(text))) * FPS))
         recs.append(r)
         for e in by_clip[clip]:
             mapping[e] = len(recs)
+    voices = len(recs)
+    p = elf.index(b"p_rt/cinema/cs047r1.sfd\0")
+    assert p - 0x80 + 0x100000 == MOVIE_NAME
+    recs.append(record(MOVIE_TEXT, int(MOVIE_SECONDS * FPS)))         # last record: the movie subtitle
     if len(recs) > 255:
         raise SystemExit("too many subtitles")
     gl = b"".join(struct.pack("<4H", *place[c]) for c in chars)
@@ -475,6 +533,7 @@ def build_block(elf, log=print):
         a += 4 * (len(recs) + 1)
         L["RECS"] = a
         a += sum((len(r) + 3) & ~3 for r in recs)
+        L["MREC"] = a - ((len(recs[-1]) + 3) & ~3)
         L["GLYPHS"] = a
         a += len(gl)
         a = (a + 15) & ~15
@@ -506,7 +565,7 @@ def build_block(elf, log=print):
     blob += bytes(L["PKT"] - BLOCK - len(blob))
     blob += pkt + dyn
     assert len(blob) == L["DYN"] - BLOCK + letters
-    info = {"subs": len(recs), "block": L["END"] - BLOCK, "code": len(c), "snd": sym["snd"],
+    info = {"subs": voices, "block": L["END"] - BLOCK, "code": len(c), "snd": sym["snd"],
             "draw": sym["draw"], "labels": L, "chars": len(chars)}
     return bytes(blob), info
 
@@ -514,7 +573,7 @@ def build_block(elf, log=print):
 def elf_bytes(log=print):
     elf = bytearray(open(local_path(BOOT), "rb").read())
     blob, info = build_block(bytes(elf), log)
-    log("voicesubs: %(subs)d subtitles, %(chars)d letters, block %(block)d bytes" % info)
+    log("voicesubs: %(subs)d voice subtitles + 1 movie subtitle, %(chars)d letters, block %(block)d bytes" % info)
 
     def put(addr, w):
         struct.pack_into("<I", elf, addr - 0x100000 + 0x80, w)

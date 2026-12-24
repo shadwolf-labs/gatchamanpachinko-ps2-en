@@ -44,3 +44,9 @@ how to reverse it.
     katakana area becomes a dark grimy plate under the English letters; OP0023's blur is a short + long
     horizontal blur kept as bright as the original (the exact least-squares fit came out much darker). Left: the
     2-3 px copyright under/over the Banpresto box on T_A_03_00. Reverse: drop logos.pieces() from build.py.
+13. **No movie data in the patch** (user, 2026-12-24): movies are never re-encoded; CS047R1's caption gets a subtitle
+    drawn by the program (voice-subtitle style, bottom of the screen, the Japanese stays visible in the movie).
+    release.py refuses to make a patch if any .SFD differs from the original. Reverse: tools/moviefix.py in the
+    git history before this change.
+14. **Untouched archive pieces stay where they were** (mma.replace), so the patch holds only what we changed.
+    111 small untouched pictures still move, to make room. Reverse: the old replace() in the git history.

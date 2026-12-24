@@ -222,3 +222,26 @@
   work/asr/venv + hf (models), work/review, sheets, picprev, movie/test frames, decoded BGM, every captures
   folder except pcsx2, scratch files. Kept: original .bin/.cue, work/disc, mma, png, audio, inventory, asr
   transcripts, captures/pcsx2, out/ (Ghidra). Rebuild: python -X utf8 tools/build.py test_j.bin.
+
+## 2026-12-24 - no movie data in the patch any more (user's request)
+**Finished**
+- CS047R1 (Mission Failed) is the original movie again; the program draws "Mission failed..." under it, voice-subtitle
+  style (tools/voicesubs.py; moviefix.py removed). The other 52 movies never had Japanese.
+- Found on the way: v1.0/v1.1's patch also carried 18 original movies and ~21 MB of untouched game data, because
+  recompressed pictures shifted everything after them. mma.replace now leaves untouched pieces where they are.
+- **Patch 29.13 MB -> 4.65 MB** (4,650,518 bytes; test disc MD5 9754f6a20a52ec999dbe4f33d5f6bb92). 53 movies on the disc,
+  0 with a changed byte (release.py now checks this and refuses otherwise; it finds 19 in v1.1). Every
+  picture identical to v1.1; all changed sectors have right EDC/ECC; the patch rebuilds the disc.
+- PCSX2: Mission Failed scene started through the game's own scene queue in Strategy Mode: subtitle from picture 66,
+  5 s, ends when the scene changes, never shown if cut short, voice lines take over (tools/scenetest/moviesub_cases.py:
+  all pass; captures/m52). All 589 main machine-screen scenes run without a freeze (sweep.py).
+- Builds take ~35 s (was 4 min): finished pictures and compression cached in work/cache.
+
+**Learned**
+- The demo cuts scenes off when its next spin starts. Scene 217A's mirrored title card is mirrored in the original too.
+
+**Not checked**: a real PS2; the scene reached by actually failing a mission (it was started by writing its number).
+
+**Next / for the user**
+- v1.2 release when the user says so (README: "Mission Failed" movie line, version, history). The v1.0 and v1.1 patches on
+  GitHub still contain the movie data: keep or remove them?

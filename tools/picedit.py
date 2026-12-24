@@ -214,20 +214,16 @@ def specs():
     return out
 
 
-def apply_all(log=print):
-    """-> {disc path "DATA/X.MMA": new archive bytes} for every archive with edited pictures."""
-    by_arc = {}
-    for s in specs():
-        by_arc.setdefault(s["arc"], []).append(s)
+def edited(arc=None):
+    """-> {disc path "DATA/X.MMA": {picture name: new plain bytes}} for every archive with edited pictures
+    (or only for archive `arc`)."""
     out = {}
-    for arc, items in by_arc.items():
-        new = {}
-        for s in items:
-            pic = Picture(arc, s["pic"])
-            pic.apply(s["ops"])
-            new[s["pic"]] = pic.packed()
-        out["DATA/" + arc + ".MMA"] = mma.replace(open(archive_path(arc), "rb").read(), new)
-        log("pictures: %s, %d edited" % (arc, len(items)))
+    for s in specs():
+        if arc and s["arc"] != arc:
+            continue
+        pic = Picture(s["arc"], s["pic"])
+        pic.apply(s["ops"])
+        out.setdefault("DATA/" + s["arc"] + ".MMA", {})[s["pic"]] = pic.packed()
     return out
 
 

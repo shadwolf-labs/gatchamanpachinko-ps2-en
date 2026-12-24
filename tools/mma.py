@@ -139,35 +139,94 @@ def layout(items):
 
 
 def replace(data, new):
-    """The archive `data` with pieces replaced: new = {name: plain bytes}. Plain pieces stay plain;
-    a replaced compressed piece is compressed again (bpe_encode). Re-scrambled; padded to the original
-    length when shorter (the disc builder checks that it still fits)."""
+    """The archive `data` with pieces replaced: new = {name: plain bytes}. Plain pieces stay plain; a replaced
+    compressed piece is compressed again (bpe_encode).
+    **Every other piece keeps its place** (the game finds pieces by their offset, so gaps and another order are
+    fine): only bytes we really change differ from the original, and the patch carries no untouched game data
+    (movies above all). A new piece goes in its own old place if it fits, else in space freed by the others or
+    behind the last piece; if there is none, the smallest compressed neighbour of a hole is moved too."""
     ents = read(data)
-    plain = scramble(data, ents)
-    names = sorted(e["name"] for e in ents)
-    if [e["name"] for e in ents] != names:
+    names = [e["name"] for e in ents]
+    if names != sorted(names):
         raise ValueError("archive names not sorted")
-    items = []
+    if set(new) - set(names):
+        raise KeyError("not in archive: %s" % sorted(set(new) - set(names)))
+    plain = scramble(data, ents)
+    limit = (len(data) + 2047) // 2048 * 2048                    # the sectors the file already owns
+    todo = {}
     for e in ents:
-        if e["flag"] if "flag" in e else e["zero"]:
-            stored = plain[e["abs"]:e["abs"] + e["size2"]]
-            if e["name"] in new:
-                stored = bpe_encode(new[e["name"]])
-                size = len(new[e["name"]])
-            else:
-                size = e["size"]
-            items.append({"name": e["name"], "stored": stored, "size": size, "flag": 1})
+        if e["name"] not in new:
+            continue
+        blob = new[e["name"]]
+        if e["zero"]:
+            old = bpe_decode(plain[e["abs"]:e["abs"] + e["size2"]], e["size"])
+            if old != blob:
+                todo[e["name"]] = (e, bpe_encode(blob), len(blob), 1)
         else:
-            blob = new.get(e["name"], plain[e["abs"]:e["abs"] + e["size"]])
-            items.append({"name": e["name"], "stored": blob, "size": len(blob), "flag": 0})
-    unknown = set(new) - set(names)
-    if unknown:
-        raise KeyError("not in archive: %s" % sorted(unknown))
-    out = layout(items)
+            if len(blob) != e["size"]:                         # would also change every later scramble key
+                raise ValueError("%s: plain piece changes size" % e["name"])
+            if plain[e["abs"]:e["abs"] + e["size"]] != blob:
+                todo[e["name"]] = (e, blob + plain[e["abs"] + e["size"]:e["abs"] + e["size2"]], len(blob), 0)
+    where = _place(ents, todo, data_start(len(ents)), limit, plain)
+    out = bytearray(plain) + bytes(limit - len(data))
+    end = len(data)
+    index = {n: i for i, n in enumerate(names)}
+    for name, at in where.items():
+        e, stored, size, flag = todo[name]
+        out[at:at + len(stored)] = stored
+        struct.pack_into("<4I", out, 0x20 + index[name] * ENTRY + 0x100, size, len(stored), flag,
+                         at - data_start(len(ents)))
+        end = max(end, at + len(stored))
+    out = bytes(out[:end])
     out = scramble(out, read(out))
-    if len(out) < len(data):
-        out += data[len(out):] if len(out) >= len(data) - 64 else bytes(len(data) - len(out))
+    # check: every piece reads back right, untouched ones are byte for byte where they were
+    back = {e["name"]: (e, b) for e, b in pieces(out)}
+    spans = sorted((e["abs"], e["abs"] + e["size2"]) for e, _ in back.values() if e["size2"])
+    assert all(x[1] <= y[0] for x, y in zip(spans, spans[1:])), "pieces overlap"
+    for e, b in pieces(data):
+        assert back[e["name"]][1] == new.get(e["name"], b), "bad piece " + e["name"]
+        if e["name"] not in todo:
+            assert out[e["abs"]:e["abs"] + e["size2"]] == data[e["abs"]:e["abs"] + e["size2"]], e["name"]
     return out
+
+
+def _place(ents, todo, base, limit, plain):
+    """{name: absolute offset} for the pieces in todo (may add pieces to todo that have to move)."""
+    pushed = set()                                                # untouched pieces that have to make room
+    while True:
+        fixed = sorted(((e["abs"], e["abs"] + e["size2"], e) for e in ents if e["name"] not in todo and e["size2"]),
+                       key=lambda f: f[0])
+        where, taken = {}, [(a, b) for a, b, _ in fixed]
+        rest = []
+        for name, (e, stored, _, _) in todo.items():              # own old place first
+            if len(stored) <= e["size2"] and name not in pushed:
+                where[name] = e["abs"]
+                taken.append((e["abs"], e["abs"] + len(stored)))
+            else:
+                rest.append(name)
+        failed = False
+        for name in sorted(rest, key=lambda n: -len(todo[n][1])):   # then the smallest hole that is big enough
+            need = len(todo[name][1])
+            holes, p = [], base
+            for a, b in sorted(taken) + [(limit, limit)]:
+                if a - p >= need:
+                    holes.append((a - p, p))
+                p = max(p, b)
+            if not holes:
+                failed = True
+                break
+            at = min(holes)[1]
+            where[name] = at
+            taken.append((at, at + need))
+        if not failed:
+            return where
+        edges = {x for n in todo for x in (todo[n][0]["abs"], todo[n][0]["abs"] + todo[n][0]["size2"])}
+        cand = [e for a, b, e in fixed if e["zero"] and (a in edges or b in edges)]
+        if not cand:
+            raise ValueError("no room in the archive")
+        e = min(cand, key=lambda c: c["size2"])
+        pushed.add(e["name"])
+        todo[e["name"]] = (e, plain[e["abs"]:e["abs"] + e["size2"]], e["size"], 1)
 
 
 def _bpe_block(buf):
@@ -237,7 +296,20 @@ def bpe_encode(data, block=None):
     block=None: tries 2, 4 and 8 KB blocks and keeps the smallest result (never longer blocks than the
     game's own 8 KB; shorter ones occur in the originals as every piece's last block)."""
     if block is None:
-        return min((bpe_encode(data, b) for b in (2048, 4096, 8192)), key=len)
+        import hashlib
+        cache = os.path.join(os.path.dirname(HERE), "work", "cache", "bpe",
+                             hashlib.sha256(bytes(data)).hexdigest())      # slow step: kept between builds
+        if os.path.exists(cache):
+            out = open(cache, "rb").read()
+            if bpe_decode(out, len(data)) == bytes(data):
+                return out
+        out = min((bpe_encode(data, b) for b in (2048, 4096, 8192)), key=len)
+        os.makedirs(os.path.dirname(cache), exist_ok=True)
+        tmp = cache + ".tmp%d" % os.getpid()
+        with open(tmp, "wb") as f:
+            f.write(out)
+        os.replace(tmp, cache)
+        return out
     out = bytearray()
     for i in range(0, len(data), block):
         out += _bpe_block(data[i:i + block])

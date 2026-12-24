@@ -442,13 +442,11 @@ def main(argv):
                 os.path.join(argv[1], "P_RT_FIRE_O_doors_joined_%s.png" % tag))
         print("->", argv[1])
     elif argv and argv[0] == "sizes":
-        edited = picedit.apply_all(log=lambda *a: None)
         for arc, new in pieces().items():
             orig = open(picedit.archive_path(arc[5:-4]), "rb").read()
-            src = edited.get(arc, orig)
-            data = mma.replace(src, new)
-            print(arc, "original", len(orig), "picedit", len(src), "with logos", len(data),
-                  "OK" if len(data) <= len(orig) else "TOO BIG")
+            pics = picedit.edited(arc[5:-4]).get(arc, {})
+            pics.update(new)
+            print(arc, "original", len(orig), "new", len(mma.replace(orig, pics)))      # replace checks the room
     elif argv and argv[0] == "fit23":
         print(fit_op23())
     else:
