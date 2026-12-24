@@ -242,6 +242,9 @@
 
 **Not checked**: a real PS2; the scene reached by actually failing a mission (it was started by writing its number).
 
-**Next / for the user**
-- v1.2 release when the user says so (README: "Mission Failed" movie line, version, history). The v1.0 and v1.1 patches on
-  GitHub still contain the movie data: keep or remove them?
+- **Published v1.2** (2026-12-24, user: "yes release 1.2 and delete the old ones"): patch MD5 fe1f96362f4c82a9fc21369fa52cdb01,
+  downloaded back: rebuilds the tested disc. The v1.0 and v1.1 patch files (they held movie data) were deleted from
+  GitHub; their release pages, README.txt and tags are still there.
+
+**Next**
+- The user's controller review; a real PS2 test.
